@@ -1,0 +1,605 @@
+{
+  "schema": "kusanagi/slm-bridge/0.1",
+  "recovered": "2026-12-07",
+  "classification": "historical comparison; not issuer correction",
+  "entity": "SLM Student Loan Trust 2003-1",
+  "security": "Class A-5C Reset Rate Notes",
+  "cusip": null,
+  "source_lineage": {
+    "prior": {
+      "accession": "0001140361-26-035470",
+      "as_of": "2026-07-31",
+      "memorandum_furnished": "2026-09-02",
+      "filing_acceptance_timestamp": null,
+      "form": "https://www.sec.gov/Archives/edgar/data/1321778/000114036126035470/ef20081500_8k.htm",
+      "exhibit": "https://www.sec.gov/Archives/edgar/data/1321778/000114036126035470/ef20081500_ex99-1.htm"
+    },
+    "current": {
+      "accession": "0001140361-26-047025",
+      "as_of": "2026-10-31",
+      "memorandum_furnished": "2026-12-03",
+      "publication_date_from_existing_seed": "2026-12-04",
+      "filing_acceptance_timestamp": null,
+      "form": "https://www.sec.gov/Archives/edgar/data/1321778/000114036126047025/ef20087109_8k.htm",
+      "exhibit": "https://www.sec.gov/Archives/edgar/data/1321778/000114036126047025/ef20087109_ex99-1.htm"
+    },
+    "locators": "Annex A: guaranty agency, delinquency status, outstanding balance per borrower; introductory paragraph on accrued interest",
+    "original_source_hashes": null,
+    "seed_commit": "5e556bc37b53ea05dde192f54d14668bb52c47d2"
+  },
+  "comparisons": [
+    {
+      "kind": "guaranty",
+      "prior": {
+        "reported_total": 159869941,
+        "reported_count": 4749,
+        "rows": [
+          {
+            "label": "American Student Assistance",
+            "amount": 4258830,
+            "count": 245,
+            "percent": 2.7
+          },
+          {
+            "label": "College Assist",
+            "amount": 281745,
+            "count": 8,
+            "percent": 0.2
+          },
+          {
+            "label": "Educational Credit Management Corporation",
+            "amount": 16239613,
+            "count": 537,
+            "percent": 10.2
+          },
+          {
+            "label": "Great Lakes Higher Education Corporation",
+            "amount": 87281524,
+            "count": 2416,
+            "percent": 54.6
+          },
+          {
+            "label": "Kentucky Higher Education Assistance Authority",
+            "amount": 2005205,
+            "count": 78,
+            "percent": 1.3
+          },
+          {
+            "label": "Michigan Guaranty Agency",
+            "amount": 3012315,
+            "count": 98,
+            "percent": 1.9
+          },
+          {
+            "label": "Oklahoma Guaranteed Student Loan Program",
+            "amount": 3615943,
+            "count": 147,
+            "percent": 2.3
+          },
+          {
+            "label": "Pennsylvania Higher Education Assistance Agency",
+            "amount": 18510967,
+            "count": 509,
+            "percent": 11.6
+          },
+          {
+            "label": "Texas Guaranteed Student Loan Corporation",
+            "amount": 24663801,
+            "count": 711,
+            "percent": 15.4
+          }
+        ],
+        "sum": 159869943,
+        "difference": 2
+      },
+      "current": {
+        "seed_id": "T-001",
+        "reported_total": 155923370,
+        "reported_count": 4568,
+        "rows": [
+          {
+            "label": "American Student Assistance",
+            "count": 233,
+            "amount": 4202161,
+            "percent": 2.7
+          },
+          {
+            "label": "College Assist",
+            "count": 8,
+            "amount": 278730,
+            "percent": 0.2
+          },
+          {
+            "label": "Educational Credit Management Corporation",
+            "count": 2846,
+            "amount": 191143940,
+            "percent": 64.9
+          },
+          {
+            "label": "Great Lakes Higher Education Corporation",
+            "count": null,
+            "amount": null,
+            "percent": null
+          },
+          {
+            "label": "Kentucky Higher Education Assistance Authority",
+            "count": 74,
+            "amount": 1999310,
+            "percent": 1.3
+          },
+          {
+            "label": "Michigan Guaranty Agency",
+            "count": 96,
+            "amount": 3005705,
+            "percent": 1.9
+          },
+          {
+            "label": "Oklahoma Guaranteed Student Loan Program",
+            "count": 144,
+            "amount": 3555326,
+            "percent": 2.3
+          },
+          {
+            "label": "Pennsylvania Higher Education Assistance Agency",
+            "count": 484,
+            "amount": 17895426,
+            "percent": 11.5
+          },
+          {
+            "label": "Texas Guaranteed Student Loan Corporation",
+            "count": 683,
+            "amount": 23844773,
+            "percent": 15.3
+          }
+        ],
+        "sum": 245925371,
+        "difference": 90002001
+      },
+      "conditional": {
+        "row": "Educational Credit Management Corporation",
+        "printed": 191143940,
+        "printed_percent": 64.9,
+        "exact_single_cell_reconciliation": 101141939,
+        "round_digit_change_candidate": 101143940,
+        "remaining_difference_after_round_digit_change": 2001
+      }
+    },
+    {
+      "kind": "delinquency",
+      "prior": {
+        "reported_total": 159869941,
+        "reported_count": 4749,
+        "rows": [
+          {
+            "label": "0–30 days",
+            "amount": 139886810,
+            "count": 4364,
+            "percent": 87.5
+          },
+          {
+            "label": "31–60 days",
+            "amount": 7042459,
+            "count": 119,
+            "percent": 4.4
+          },
+          {
+            "label": "61–90 days",
+            "amount": 4115367,
+            "count": 75,
+            "percent": 2.6
+          },
+          {
+            "label": "91–120 days",
+            "amount": 2481994,
+            "count": 54,
+            "percent": 1.6
+          },
+          {
+            "label": "121–150 days",
+            "amount": 967870,
+            "count": 23,
+            "percent": 0.6
+          },
+          {
+            "label": "151–180 days",
+            "amount": 2260324,
+            "count": 24,
+            "percent": 1.4
+          },
+          {
+            "label": "181–210 days",
+            "amount": 475346,
+            "count": 18,
+            "percent": 0.3
+          },
+          {
+            "label": "Over 210 days",
+            "amount": 2639771,
+            "count": 72,
+            "percent": 1.7
+          }
+        ],
+        "sum": 159869941,
+        "difference": 0
+      },
+      "current": {
+        "seed_id": "T-002",
+        "reported_total": 155923370,
+        "reported_count": 4568,
+        "rows": [
+          {
+            "label": "0–30 days",
+            "count": 4171,
+            "amount": 139216909,
+            "percent": 87.4
+          },
+          {
+            "label": "31–60 days",
+            "count": 131,
+            "amount": 7162263,
+            "percent": 4.6
+          },
+          {
+            "label": "61–90 days",
+            "count": 72,
+            "amount": 2969450,
+            "percent": 1.9
+          },
+          {
+            "label": "91–120 days",
+            "count": 47,
+            "amount": 2774017,
+            "percent": 1.8
+          },
+          {
+            "label": "121–150 days",
+            "count": 36,
+            "amount": 2426864,
+            "percent": 1.6
+          },
+          {
+            "label": "151–180 days",
+            "count": 23,
+            "amount": 1240366,
+            "percent": 0.8
+          },
+          {
+            "label": "181–210 days",
+            "count": 23,
+            "amount": 1027771,
+            "percent": 0.7
+          },
+          {
+            "label": "Over 210 days",
+            "count": 65,
+            "amount": 2105730,
+            "percent": 1.4
+          }
+        ],
+        "sum": 158923370,
+        "difference": 3000000
+      },
+      "conditional": {
+        "row": "0–30 days",
+        "printed": 139216909,
+        "printed_percent": 87.4,
+        "exact_single_cell_reconciliation": 136216909,
+        "round_digit_change_candidate": 136216909,
+        "remaining_difference_after_round_digit_change": 0
+      }
+    },
+    {
+      "kind": "borrower",
+      "prior": {
+        "reported_total": 159869941,
+        "reported_count": 2713,
+        "rows": [
+          {
+            "label": "Below $5,000",
+            "amount": 712423,
+            "count": 317,
+            "percent": 0.4
+          },
+          {
+            "label": "$5,000–$9,999.99",
+            "amount": 1592523,
+            "count": 218,
+            "percent": 1
+          },
+          {
+            "label": "$10,000–$14,999.99",
+            "amount": 2201397,
+            "count": 179,
+            "percent": 1.4
+          },
+          {
+            "label": "$15,000–$19,999.99",
+            "amount": 3255615,
+            "count": 186,
+            "percent": 2
+          },
+          {
+            "label": "$20,000–$24,999.99",
+            "amount": 4629627,
+            "count": 206,
+            "percent": 2.9
+          },
+          {
+            "label": "$25,000–$29,999.99",
+            "amount": 4495152,
+            "count": 164,
+            "percent": 2.8
+          },
+          {
+            "label": "$30,000–$34,999.99",
+            "amount": 4842587,
+            "count": 149,
+            "percent": 3
+          },
+          {
+            "label": "$35,000–$39,999.99",
+            "amount": 4821417,
+            "count": 129,
+            "percent": 3
+          },
+          {
+            "label": "$40,000–$44,999.99",
+            "amount": 3994370,
+            "count": 94,
+            "percent": 2.5
+          },
+          {
+            "label": "$45,000–$49,999.99",
+            "amount": 4141695,
+            "count": 87,
+            "percent": 2.6
+          },
+          {
+            "label": "$50,000–$54,999.99",
+            "amount": 4513320,
+            "count": 86,
+            "percent": 2.8
+          },
+          {
+            "label": "$55,000–$59,999.99",
+            "amount": 3915181,
+            "count": 68,
+            "percent": 2.4
+          },
+          {
+            "label": "$60,000–$64,999.99",
+            "amount": 3874604,
+            "count": 62,
+            "percent": 2.4
+          },
+          {
+            "label": "$65,000–$69,999.99",
+            "amount": 5264772,
+            "count": 78,
+            "percent": 3.3
+          },
+          {
+            "label": "$70,000–$74,999.99",
+            "amount": 4771406,
+            "count": 66,
+            "percent": 3
+          },
+          {
+            "label": "$75,000–$79,999.99",
+            "amount": 3485926,
+            "count": 45,
+            "percent": 2.2
+          },
+          {
+            "label": "$80,000–$84,999.99",
+            "amount": 4029447,
+            "count": 49,
+            "percent": 2.5
+          },
+          {
+            "label": "$85,000–$89,999.99",
+            "amount": 3134040,
+            "count": 36,
+            "percent": 2
+          },
+          {
+            "label": "$90,000–$94,999.99",
+            "amount": 2498738,
+            "count": 27,
+            "percent": 1.6
+          },
+          {
+            "label": "$95,000–$99,999.99",
+            "amount": 4189414,
+            "count": 43,
+            "percent": 2.6
+          },
+          {
+            "label": "$100,000 and above",
+            "amount": 85506286,
+            "count": 424,
+            "percent": 53.5
+          }
+        ],
+        "sum": 159869940,
+        "difference": -1
+      },
+      "current": {
+        "seed_id": "T-003",
+        "reported_total": 155923370,
+        "reported_count": 2610,
+        "rows": [
+          {
+            "label": "Below $5,000",
+            "count": 303,
+            "amount": 679363,
+            "percent": 0.4
+          },
+          {
+            "label": "$5,000–$9,999.99",
+            "count": 209,
+            "amount": 1556866,
+            "percent": 1
+          },
+          {
+            "label": "$10,000–$14,999.99",
+            "count": 168,
+            "amount": 2107518,
+            "percent": 1.4
+          },
+          {
+            "label": "$15,000–$19,999.99",
+            "count": 177,
+            "amount": 3109711,
+            "percent": 2
+          },
+          {
+            "label": "$20,000–$24,999.99",
+            "count": 193,
+            "amount": 4316789,
+            "percent": 2.8
+          },
+          {
+            "label": "$25,000–$29,999.99",
+            "count": 160,
+            "amount": 4382115,
+            "percent": 2.8
+          },
+          {
+            "label": "$30,000–$34,999.99",
+            "count": 127,
+            "amount": 4122477,
+            "percent": 2.6
+          },
+          {
+            "label": "$35,000–$39,999.99",
+            "count": 123,
+            "amount": 4565305,
+            "percent": 2.9
+          },
+          {
+            "label": "$40,000–$44,999.99",
+            "count": 99,
+            "amount": 4207857,
+            "percent": 2.7
+          },
+          {
+            "label": "$45,000–$49,999.99",
+            "count": 85,
+            "amount": 4048192,
+            "percent": 2.6
+          },
+          {
+            "label": "$50,000–$54,999.99",
+            "count": 82,
+            "amount": 4301839,
+            "percent": 2.8
+          },
+          {
+            "label": "$55,000–$59,999.99",
+            "count": 70,
+            "amount": 4038167,
+            "percent": 2.6
+          },
+          {
+            "label": "$60,000–$64,999.99",
+            "count": 64,
+            "amount": 3999105,
+            "percent": 2.6
+          },
+          {
+            "label": "$65,000–$69,999.99",
+            "count": 72,
+            "amount": 4860054,
+            "percent": 3.1
+          },
+          {
+            "label": "$70,000–$74,999.99",
+            "count": 66,
+            "amount": 4752757,
+            "percent": 3
+          },
+          {
+            "label": "$75,000–$79,999.99",
+            "count": 44,
+            "amount": 3394750,
+            "percent": 2.2
+          },
+          {
+            "label": "$80,000–$84,999.99",
+            "count": 47,
+            "amount": 3868211,
+            "percent": 2.5
+          },
+          {
+            "label": "$85,000–$89,999.99",
+            "count": 39,
+            "amount": 3398174,
+            "percent": 2.2
+          },
+          {
+            "label": "$90,000–$94,999.99",
+            "count": 29,
+            "amount": 2686921,
+            "percent": 1.7
+          },
+          {
+            "label": "$95,000–$99,999.99",
+            "count": 41,
+            "amount": 3996179,
+            "percent": 2.6
+          },
+          {
+            "label": "$100,000 and above",
+            "count": 412,
+            "amount": 85531021,
+            "percent": 53.6
+          }
+        ],
+        "sum": 157923371,
+        "difference": 2000001
+      },
+      "conditional": {
+        "row": "$100,000 and above",
+        "printed": 85531021,
+        "printed_percent": 53.6,
+        "exact_single_cell_reconciliation": 83531020,
+        "round_digit_change_candidate": 83531021,
+        "remaining_difference_after_round_digit_change": 1
+      }
+    }
+  ],
+  "transfer": {
+    "effective": "2026-08-01",
+    "source": "https://www.ecmc.org/lenders/updates-to-services-and-processes/",
+    "corroboration": "https://www.ascendiumeducation.org/who-we-are/our-history",
+    "ed_vfa_registry": "https://fsapartners.ed.gov/knowledge-center/topics/financial-partners/voluntary-flexible-agreements",
+    "july_ecmc_plus_great_lakes": 103521137,
+    "july_combined_segments": 2953,
+    "oct_ecmc_segments": 2846,
+    "oct_great_lakes": null,
+    "oct_ecmc_conditional_exact": 101141939,
+    "actual_transfer_balance": null
+  },
+  "interest": {
+    "july_accrued_to_be_capitalized": 1253205,
+    "october_accrued_to_be_capitalized": 1170219,
+    "change": -82986,
+    "actual_capitalization": null,
+    "lawful_capitalization": null
+  },
+  "checks": {
+    "prior_sums_within_rounding": true,
+    "prior_counts_match": true,
+    "current_counts_match": true,
+    "conditional_exact_arithmetic": true,
+    "conditional_percent_rounding": true,
+    "blank_preserved": true
+  },
+  "unresolved": [
+    "Executed assignment schedules and trust-specific guarantee agreements",
+    "Final remarketing memorandum, actual pricing/settlement, CUSIP, recipient correction delivery",
+    "Source-account extracts and original-byte hashes",
+    "Actual collections, guarantees paid, compensation, reserves, capitalizations and borrower remedy; no estimates substituted"
+  ]
+}
