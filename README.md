@@ -1,7 +1,11 @@
-# KUSANAGI — major answers
+# KUSANAGI — factfinding
+
+**Public-record factfinding, source verification, portfolio trends, and reproducible legal-financial analysis.**
+
+This is the evidentiary research layer. Private refinancing, Rule 10b-5 materiality, borrower entitlements and capital structures are priority domains, not limits on its subject matter. [BERSERKER](https://github.com/phillipberetta/berserker) is the separate usability layer: interfaces, account reconciliation, accessible workflows and controlled handoff. Neither interface changes the truth status of a finding. The public research repository is not a record of all personal activity or private correspondence. Signed submissions remain separately authorized.
 
 
-December 7, 2026. Local, public-record workstation. Open `KUSANAGI.html` in a modern browser; no installation, account, API key or network required for core functions. Source links require internet and open only on selection. The app uses browser storage when available; export JSON backups explicitly. An existing ID cannot be overwritten by merging an imported ledger. Corrections require new IDs and references to earlier records. This is an append-oriented workflow, not an immutable or signed audit log. No submission, telemetry, private account collection, or new automation has been configured.
+December 7, 2026. Local, public-record workstation. Open `KUSANAGI.html` in a modern browser; no installation, account, API key or network required for core functions. Source links require internet and open only on selection. The app uses browser storage when available; export JSON backups explicitly. An existing ID cannot be overwritten by merging an imported ledger. Corrections require new IDs and references to earlier records. This is an append-oriented workflow, not an immutable or signed audit log. No automated submission, telemetry or private account collection is configured. The separate hourly factfinding task is documented in [the checkpoint protocol](docs/hourly-checkpoint.md).
 
 ## Contents
 - `KUSANAGI.html`: standalone interface, embedded deterministic engine and source-transcribed seed.
