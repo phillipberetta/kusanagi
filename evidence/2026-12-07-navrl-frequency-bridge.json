@@ -1,0 +1,164 @@
+{
+  "schema": "kusanagi/evidence/0.1",
+  "id": "NAVRL-2026-ABC-PAYMENT-FREQUENCY-01",
+  "reviewed": "2026-12-07",
+  "eventClassification": "historical cross-document recovery; not a December 7 issuer event",
+  "extends": [
+    "F-002"
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "url": "https://www.sec.gov/Archives/edgar/data/2057701/000092963826000538/exhibit99-1.htm",
+      "accession": "0000929638-26-000538",
+      "reportDate": "2026-02-02",
+      "filingDate": null,
+      "cutoff": "2025-12-30",
+      "dataDelivery": "2026-01-03",
+      "locator": "pp. 1, 3–5; Exhibit B, B-1; Exhibit C, C-1",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "B",
+      "url": "https://www.sec.gov/Archives/edgar/data/2057701/000092963826002175/exhibit99-1.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/2057701/000092963826002175/0000929638-26-002175-index.htm",
+      "accession": "0000929638-26-002175",
+      "reportDate": "2026-06-04",
+      "filingDate": "2026-06-08",
+      "cutoff": "2026-05-11",
+      "dataDelivery": "2026-05-14",
+      "locator": "pp. 1, 3–5; Exhibit B, B-1",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "C",
+      "url": "https://www.sec.gov/Archives/edgar/data/2057701/000092963826004239/exhibit99-1.htm",
+      "accession": "0000929638-26-004239",
+      "reportDate": "2026-11-06",
+      "filingDate": null,
+      "cutoff": "2026-10-05",
+      "dataDelivery": "2026-10-16",
+      "frequencySupportDelivery": "2026-11-05",
+      "locator": "pp. 1–5; Exhibit A, A-1–A-3",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "KBRA-P",
+      "url": "https://privatecredit.kbra.com/publications/jDdqyJTp/kbra-assigns-preliminary-ratings-to-navient-refinance-loan-trust-2026-c",
+      "publication": "2026-11-12",
+      "locator": "preliminary rating announcement, transaction size and collateral paragraph",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "KBRA-F",
+      "url": "https://www.kbra.com/publications/HNrmSXPn/kbra-assigns-ratings-to-navient-refinance-loan-trust-2026-c?format=web",
+      "publication": "2026-11-25",
+      "locator": "final rating announcement, transaction size and collateral paragraph",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "DBRS-F",
+      "url": "https://dbrs.morningstar.com/research/494487/morningstar-dbrs-finalizes-provisional-credit-ratings-on-navient-refinance-loan-trust-2026-c",
+      "publication": "2026-11-25",
+      "locator": "class A/B/C principal and rating considerations",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "NAVIENT-CLOSE",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412961/30821/en/navient-completes-912-million-securitization-backed-by-refinance-student-loans.html",
+      "publication": "2026-12-01",
+      "locator": "opening paragraphs and pricing table; closing announcement",
+      "sourceByteSHA256": null
+    }
+  ],
+  "observations": {
+    "sampleComparison": [
+      {
+        "series": "2026-A",
+        "population": 7502,
+        "sample": 332,
+        "reportedPaymentFrequencyExceptions": 1,
+        "expresslyDescribedPostCutoffFrequencyMismatches": null
+      },
+      {
+        "series": "2026-B",
+        "population": 7157,
+        "sample": 333,
+        "reportedPaymentFrequencyExceptions": 0,
+        "expresslyDescribedPostCutoffFrequencyMismatches": null
+      },
+      {
+        "series": "2026-C",
+        "population": 11357,
+        "sample": 359,
+        "reportedPaymentFrequencyExceptions": 0,
+        "expresslyDescribedPostCutoffFrequencyMismatches": 3
+      }
+    ],
+    "reportingThresholds": {
+      "dollars": 1,
+      "firstPaymentDateDays": 2,
+      "remainingTermMonths": 1
+    },
+    "A": {
+      "frequencyDiscrepancy": "one sample observation: tape monthly, comparison source biweekly"
+    },
+    "B": {
+      "frequencyDiscrepancy": "no exceptions reported; no separately described post-cutoff frequency support in the cited instruction"
+    },
+    "C": {
+      "frequencyDiscrepancy": "three initial comparisons did not agree; MOHELA supplied EDW support on November 5 for changes after October 5. Responsible-party instruction treated these as non-exceptions; KPMG reported no exceptions.",
+      "timing": "The support was delivered after the tape delivery and one day before the report. Actual effective timestamps of individual changes are not recovered.",
+      "schoolSourceChange": "C uses November 2026 school code list and retains an internal application-verification fallback. This is not proof of eligibility at loan origination."
+    },
+    "closing": {
+      "prelimNotes": 682800000,
+      "finalNotes": 911980000,
+      "prelimPool": 742000000,
+      "finalPool": 991070000,
+      "poolAmountsApproximate": true,
+      "classes": [
+        {
+          "class": "A",
+          "principal": 841850000,
+          "couponPct": 5.93
+        },
+        {
+          "class": "B",
+          "principal": 31850000,
+          "couponPct": 6.42
+        },
+        {
+          "class": "C",
+          "principal": 38280000,
+          "couponPct": 7.09
+        }
+      ],
+      "reportedAnnualIssuanceApprox": 2300000000,
+      "creditEnhancementPct": {
+        "A": 15.27,
+        "C": 8
+      },
+      "retention": "Issuer announced first refinance deal designed for EU/UK securitization investor requirements, with retained interests; disclaimed suitability guarantee. Actual retention allocation and executed documents not obtained.",
+      "actualClosingDate": null,
+      "cusips": null
+    }
+  },
+  "derived": {
+    "CInitialFrequencyMismatchFraction": 0.008356545961002786,
+    "AReportedFrequencyExceptionFraction": 0.0030120481927710845,
+    "notesIncrease": 229180000,
+    "notesIncreaseFraction": 0.3356473345049795,
+    "poolIncreaseApprox": 249070000,
+    "poolIncreaseFractionApprox": 0.33567385444743936,
+    "weightedCouponPct": 5.995803307090068,
+    "meaning": "Raw C comparison mismatch fraction is not an AUP exception rate, population error estimate, or economic loss. No mapping from preliminary pool to upsized tape proven. Weighted coupon is not a pricing yield or funding spread."
+  },
+  "inference": "The change in treatment of payment-frequency nonagreement across reports changes the meaning of the reported exception statistic. The disclosed later support may correctly explain why contemporaneous servicing screens disagree with cutoff data; it could also reveal a temporal mapping problem if later effective values were used as earlier ones. Underlying records are needed to distinguish the branches. The upsized issuance increases the scale of the disclosure comparison, not the size of any established defect.",
+  "materialityTest": "Match the final note offering and purchase documents to the statistical cutoff, field definitions, actual source values, contemporaneous records, investor delivery and sale. Test whether any representation about payment cadence, loan attributes, audit scope, cash-flow modeling, or retention is materially misleading in context. Neither an exception nor a change in exception handling alone establishes falsity, scienter, reliance, loss causation or liability. No downstream contradictory statement established.",
+  "missing": [
+    "October 5 immutable snapshot and versioned tape; November 5 support with event/effective/recorded timestamps; direction and amounts of three payment changes; final collateral-to-tape mapping and pool substitutions; final offering and sale documents, CUSIPs, timing of investor delivery; pricing benchmark; executed retention, repurchase and servicing agreements; evidence of lawful borrower obligations and actual account performance",
+    "A and C EDGAR filing acceptance dates (report date independently verified); source original bytes not acquired; no document SHA-256 claimed"
+  ],
+  "route": "SEC for transaction-disclosure and diligence-scope comparison; separate borrower account/contract and consumer enforcement review when supported by actual records. No referral submitted."
+}
