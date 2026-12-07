@@ -1,0 +1,7 @@
+snapshots-local/
+private/
+.env
+.env.*
+*.pem
+*.key
+kusanagi-ledger-*.json

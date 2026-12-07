@@ -1,0 +1,111 @@
+{
+  "schema": "kusanagi/spot/0.1",
+  "reviewed": "2026-12-07",
+  "market": [
+    {
+      "id": "DGS10",
+      "label": "10-year Treasury constant maturity yield (H.15)",
+      "value": 5.08,
+      "unit": "percent",
+      "observed": "2026-12-03",
+      "published": "2026-12-04",
+      "source": "https://fred.stlouisfed.org/series/DGS10/downloads",
+      "note": "Latest observation exposed by the retrieved release; not an intraday quote or borrower rate."
+    },
+    {
+      "id": "ACM10",
+      "label": "New York Fed ACM 10-year term premium",
+      "value": null,
+      "unit": "percent",
+      "observed": null,
+      "published": null,
+      "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
+      "note": "Model estimate; current numerical observation not recovered."
+    },
+    {
+      "id": "FACILITY-SPREAD",
+      "label": "Security-specific funding spread",
+      "value": null,
+      "unit": "bp",
+      "observed": null,
+      "published": null,
+      "source": null,
+      "note": "Requires actual pricing, benchmark, date, and instrument terms."
+    }
+  ],
+  "policy": {
+    "effective": "2026-07-01",
+    "published": "2026-05-01",
+    "source": "https://www.federalregister.gov/d/2026-08556",
+    "limits": [
+      {
+        "cohort": "Graduate Direct Unsubsidized",
+        "annual": 20500,
+        "aggregate": 100000
+      },
+      {
+        "cohort": "Professional Direct Unsubsidized",
+        "annual": 50000,
+        "aggregate": 200000
+      },
+      {
+        "cohort": "Parent PLUS",
+        "annual": 20000,
+        "aggregate": 65000
+      }
+    ],
+    "lifetime": 257500,
+    "scope": "Subject to statutory exceptions, existing borrowing history, cost of attendance and other applicable limitations. Parent PLUS aggregate cap is per dependent student. Grad PLUS generally eliminated for new borrowing periods; preserve qualifying interim exception, not a $200,000 PLUS cap.",
+    "limitsSource": "https://www.ed.gov/about/news/press-release/fact-sheet-trump-administration-making-college-more-affordable",
+    "guidance": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-29/update-list-professional-degree-programs-due-court-order-updated-oct-30-2026",
+    "guidancePublished": "2026-06-29",
+    "guidanceUpdated": "2026-10-30",
+    "orderDate": "2026-06-24",
+    "cases": [
+      "D.D.C. 26-1780",
+      "D.D.C. 26-1941"
+    ],
+    "caseDocket": "https://dockets.justia.com/docket/district-of-columbia/dcdce/1%3A2026cv01780/292690",
+    "docketCoverage": "Reproduced docket last retrieved November 12; December 18 reply due per November 4 order; current docket completeness unverified.",
+    "programs": [
+      {
+        "cip": "51.0203",
+        "credential": "SLP",
+        "field": "Speech-language pathology",
+        "scope": "Credential specified in interim list"
+      },
+      {
+        "cip": "51.0202",
+        "credential": "AuD",
+        "field": "Audiology",
+        "scope": "Credential specified in interim list"
+      },
+      {
+        "cip": "51.3801",
+        "credential": "MSN",
+        "field": "Registered nursing",
+        "scope": "Same four-digit CIP group if same credential"
+      },
+      {
+        "cip": "51.3804",
+        "credential": "DNAP",
+        "field": "Nurse anesthetist",
+        "scope": "Credential specified in interim list"
+      },
+      {
+        "cip": "51.3818",
+        "credential": "DNP",
+        "field": "Nursing practice",
+        "scope": "Same four-digit CIP group if same credential"
+      }
+    ],
+    "allocation": {
+      "eligibility": "Court-dependent interim administrative designations; not final merits or permanent classification.",
+      "institutional": "ED guidance permits program-level limits and suggests considering graduate-level caps during litigation.",
+      "originations": null,
+      "actualDisbursements": null,
+      "refinanceTakeup": null,
+      "source": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-29/update-list-professional-degree-programs-due-court-order-updated-oct-30-2026"
+    }
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "schema": "kusanagi/0.1",
+  "created": "2026-12-07",
+  "sources": [
+    {
+      "id": "SEC-03-1",
+      "title": "SLM 2003-1 · Exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321778/000114036126047025/ef20087109_ex99-1.htm",
+      "publication": "2026-12-04",
+      "verified": "2026-12-07",
+      "locator": "Annex A: borrower balance, delinquency and guaranty agency tables"
+    },
+    {
+      "id": "SEC-03-1-8K",
+      "title": "SLM 2003-1 · Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321778/000114036126047025/ef20087109_8k.htm",
+      "publication": "2026-12-04",
+      "verified": "2026-12-07",
+      "locator": "Item 8.01; preliminary remarketing memorandum furnished December 3"
+    },
+    {
+      "id": "SEC-03-7",
+      "title": "SLM 2003-7 · Exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321755/000114036126047048/ef20087108_ex99-1.htm",
+      "publication": "2026-12-04",
+      "verified": "2026-12-07",
+      "locator": "Annex A: delinquency and guaranty agency tables"
+    },
+    {
+      "id": "FSA-26-74",
+      "title": "FSA · GENERAL-26-74",
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center",
+      "publication": "2026-12-02",
+      "verified": "2026-12-07",
+      "locator": "Quarterly portfolio overview, September 30"
+    },
+    {
+      "id": "FR-24677",
+      "title": "ED · Rescission of guidance documents",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/html/2026-24677.htm",
+      "publication": "2026-12-04",
+      "verified": "2026-12-07",
+      "locator": "91 FR 79690–79702, Table 2, GEN-21-03"
+    },
+    {
+      "id": "NAVRL-26C-AUP",
+      "title": "NAVRL 2026-C · KPMG agreed-upon procedures",
+      "url": "https://www.sec.gov/Archives/edgar/data/2057701/000092963826004239/exhibit99-1.htm",
+      "publication": "2026-11-06",
+      "verified": "2026-12-07",
+      "locator": "Procedures A–B; Exhibit A, current principal balance instructions"
+    }
+  ],
+  "tables": [
+    {
+      "id": "T-001",
+      "source": "SEC-03-1",
+      "entity": "SLM Student Loan Trust 2003-1",
+      "security": "Class A-5C",
+      "kind": "Guaranty agency",
+      "asOf": "2026-10-31",
+      "unit": "USD",
+      "total": 155923370,
+      "totalCount": 4568,
+      "percentDigits": 1,
+      "rows": [
+        {
+          "label": "American Student Assistance",
+          "count": 233,
+          "amount": 4202161,
+          "percent": 2.7
+        },
+        {
+          "label": "College Assist",
+          "count": 8,
+          "amount": 278730,
+          "percent": 0.2
+        },
+        {
+          "label": "Educational Credit Management Corporation",
+          "count": 2846,
+          "amount": 191143940,
+          "percent": 64.9
+        },
+        {
+          "label": "Great Lakes Higher Education Corporation",
+          "count": null,
+          "amount": null,
+          "percent": null
+        },
+        {
+          "label": "Kentucky Higher Education Assistance Authority",
+          "count": 74,
+          "amount": 1999310,
+          "percent": 1.3
+        },
+        {
+          "label": "Michigan Guaranty Agency",
+          "count": 96,
+          "amount": 3005705,
+          "percent": 1.9
+        },
+        {
+          "label": "Oklahoma Guaranteed Student Loan Program",
+          "count": 144,
+          "amount": 3555326,
+          "percent": 2.3
+        },
+        {
+          "label": "Pennsylvania Higher Education Assistance Agency",
+          "count": 484,
+          "amount": 17895426,
+          "percent": 11.5
+        },
+        {
+          "label": "Texas Guaranteed Student Loan Corporation",
+          "count": 683,
+          "amount": 23844773,
+          "percent": 15.3
+        }
+      ],
+      "locator": "Annex A, distribution by guaranty agency",
+      "scope": "Transcribed published table; not verified underlying account data."
+    },
+    {
+      "id": "T-002",
+      "source": "SEC-03-1",
+      "entity": "SLM Student Loan Trust 2003-1",
+      "security": "Class A-5C",
+      "kind": "Delinquency status",
+      "asOf": "2026-10-31",
+      "unit": "USD",
+      "total": 155923370,
+      "totalCount": 4568,
+      "percentDigits": 1,
+      "rows": [
+        {
+          "label": "0–30 days",
+          "count": 4171,
+          "amount": 139216909,
+          "percent": 87.4
+        },
+        {
+          "label": "31–60 days",
+          "count": 131,
+          "amount": 7162263,
+          "percent": 4.6
+        },
+        {
+          "label": "61–90 days",
+          "count": 72,
+          "amount": 2969450,
+          "percent": 1.9
+        },
+        {
+          "label": "91–120 days",
+          "count": 47,
+          "amount": 2774017,
+          "percent": 1.8
+        },
+        {
+          "label": "121–150 days",
+          "count": 36,
+          "amount": 2426864,
+          "percent": 1.6
+        },
+        {
+          "label": "151–180 days",
+          "count": 23,
+          "amount": 1240366,
+          "percent": 0.8
+        },
+        {
+          "label": "181–210 days",
+          "count": 23,
+          "amount": 1027771,
+          "percent": 0.7
+        },
+        {
+          "label": "Over 210 days",
+          "count": 65,
+          "amount": 2105730,
+          "percent": 1.4
+        }
+      ],
+      "locator": "Annex A, distribution by delinquency status",
+      "scope": "Transcribed published table; not verified underlying account data."
+    },
+    {
+      "id": "T-003",
+      "source": "SEC-03-1",
+      "entity": "SLM Student Loan Trust 2003-1",
+      "security": "Class A-5C",
+      "kind": "Borrower balance",
+      "asOf": "2026-10-31",
+      "unit": "USD",
+      "total": 155923370,
+      "totalCount": 2610,
+      "percentDigits": 1,
+      "rows": [
+        {
+          "label": "Below $5,000",
+          "count": 303,
+          "amount": 679363,
+          "percent": 0.4
+        },
+        {
+          "label": "$5,000–$9,999.99",
+          "count": 209,
+          "amount": 1556866,
+          "percent": 1
+        },
+        {
+          "label": "$10,000–$14,999.99",
+          "count": 168,
+          "amount": 2107518,
+          "percent": 1.4
+        },
+        {
+          "label": "$15,000–$19,999.99",
+          "count": 177,
+          "amount": 3109711,
+          "percent": 2
+        },
+        {
+          "label": "$20,000–$24,999.99",
+          "count": 193,
+          "amount": 4316789,
+          "percent": 2.8
+        },
+        {
+          "label": "$25,000–$29,999.99",
+          "count": 160,
+          "amount": 4382115,
+          "percent": 2.8
+        },
+        {
+          "label": "$30,000–$34,999.99",
+          "count": 127,
+          "amount": 4122477,
+          "percent": 2.6
+        },
+        {
+          "label": "$35,000–$39,999.99",
+          "count": 123,
+          "amount": 4565305,
+          "percent": 2.9
+        },
+        {
+          "label": "$40,000–$44,999.99",
+          "count": 99,
+          "amount": 4207857,
+          "percent": 2.7
+        },
+        {
+          "label": "$45,000–$49,999.99",
+          "count": 85,
+          "amount": 4048192,
+          "percent": 2.6
+        },
+        {
+          "label": "$50,000–$54,999.99",
+          "count": 82,
+          "amount": 4301839,
+          "percent": 2.8
+        },
+        {
+          "label": "$55,000–$59,999.99",
+          "count": 70,
+          "amount": 4038167,
+          "percent": 2.6
+        },
+        {
+          "label": "$60,000–$64,999.99",
+          "count": 64,
+          "amount": 3999105,
+          "percent": 2.6
+        },
+        {
+          "label": "$65,000–$69,999.99",
+          "count": 72,
+          "amount": 4860054,
+          "percent": 3.1
+        },
+        {
+          "label": "$70,000–$74,999.99",
+          "count": 66,
+          "amount": 4752757,
+          "percent": 3
+        },
+        {
+          "label": "$75,000–$79,999.99",
+          "count": 44,
+          "amount": 3394750,
+          "percent": 2.2
+        },
+        {
+          "label": "$80,000–$84,999.99",
+          "count": 47,
+          "amount": 3868211,
+          "percent": 2.5
+        },
+        {
+          "label": "$85,000–$89,999.99",
+          "count": 39,
+          "amount": 3398174,
+          "percent": 2.2
+        },
+        {
+          "label": "$90,000–$94,999.99",
+          "count": 29,
+          "amount": 2686921,
+          "percent": 1.7
+        },
+        {
+          "label": "$95,000–$99,999.99",
+          "count": 41,
+          "amount": 3996179,
+          "percent": 2.6
+        },
+        {
+          "label": "$100,000 and above",
+          "count": 412,
+          "amount": 85531021,
+          "percent": 53.6
+        }
+      ],
+      "locator": "Annex A, distribution by outstanding principal balance per borrower",
+      "scope": "Transcribed published table; not verified underlying account data."
+    },
+    {
+      "id": "T-004",
+      "source": "SEC-03-7",
+      "entity": "SLM Student Loan Trust 2003-7",
+      "security": "Class A-5B (historical lead; confirm current class)",
+      "kind": "Guaranty agency",
+      "asOf": "2026-10-31",
+      "unit": "USD",
+      "total": 189572614,
+      "totalCount": 7995,
+      "percentDigits": 1,
+      "rows": [
+        {
+          "label": "American Student Assistance",
+          "count": 168,
+          "amount": 2485857,
+          "percent": 1.3
+        },
+        {
+          "label": "College Assist",
+          "count": 2,
+          "amount": 184390,
+          "percent": 0.1
+        },
+        {
+          "label": "Educational Credit Management Corporation",
+          "count": 6099,
+          "amount": 153086352,
+          "percent": 80.8
+        },
+        {
+          "label": "Kentucky Higher Education Assistance Authority",
+          "count": 251,
+          "amount": 5148031,
+          "percent": 2.7
+        },
+        {
+          "label": "Michigan Guaranty Agency",
+          "count": 79,
+          "amount": 1442701,
+          "percent": 0.8
+        },
+        {
+          "label": "Oklahoma Guaranteed Student Loan Program",
+          "count": 96,
+          "amount": 1942432,
+          "percent": 1
+        },
+        {
+          "label": "Pennsylvania Higher Education Assistance Agency",
+          "count": 356,
+          "amount": 7272552,
+          "percent": 3.8
+        },
+        {
+          "label": "Texas Guaranteed Student Loan Corporation",
+          "count": 944,
+          "amount": 18010299,
+          "percent": 9.5
+        }
+      ],
+      "locator": "Annex A, distribution by guaranty agency",
+      "scope": "Transcribed published table; not verified underlying account data."
+    },
+    {
+      "id": "T-005",
+      "source": "SEC-03-7",
+      "entity": "SLM Student Loan Trust 2003-7",
+      "security": "Class A-5B (historical lead; confirm current class)",
+      "kind": "Delinquency status",
+      "asOf": "2026-10-31",
+      "unit": "USD",
+      "total": 189572614,
+      "totalCount": 7995,
+      "percentDigits": 1,
+      "rows": [
+        {
+          "label": "0–30 days",
+          "count": 7447,
+          "amount": 170386568,
+          "percent": 89.9
+        },
+        {
+          "label": "31–60 days",
+          "count": 167,
+          "amount": 5326389,
+          "percent": 2.8
+        },
+        {
+          "label": "61–90 days",
+          "count": 97,
+          "amount": 3374587,
+          "percent": 1.8
+        },
+        {
+          "label": "91–120 days",
+          "count": 66,
+          "amount": 3170146,
+          "percent": 1.7
+        },
+        {
+          "label": "121–150 days",
+          "count": 44,
+          "amount": 1434264,
+          "percent": 0.8
+        },
+        {
+          "label": "151–180 days",
+          "count": 37,
+          "amount": 1266295,
+          "percent": 0.7
+        },
+        {
+          "label": "181–210 days",
+          "count": 39,
+          "amount": 1287685,
+          "percent": 0.7
+        },
+        {
+          "label": "Over 210 days",
+          "count": 98,
+          "amount": 3326679,
+          "percent": 1.8
+        }
+      ],
+      "locator": "Annex A, distribution by delinquency status",
+      "scope": "Transcribed published table; not verified underlying account data."
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Federal portfolio",
+      "value": 1700000000000,
+      "unit": "USD",
+      "qualifier": "greater than",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "All federal loans; parent scope"
+    },
+    {
+      "label": "Federally managed portfolio",
+      "value": 1670000000000,
+      "unit": "USD",
+      "qualifier": "approximately",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "Subset of federal portfolio"
+    },
+    {
+      "label": "Recipients",
+      "value": 42800000,
+      "unit": "people",
+      "qualifier": "approximately",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "All federal loans"
+    },
+    {
+      "label": "Defaulted balances",
+      "value": 250000000000,
+      "unit": "USD",
+      "qualifier": "greater than",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "Federally managed; subset"
+    },
+    {
+      "label": "FY2026 nondefaulted borrower payments",
+      "value": 66800000000,
+      "unit": "USD",
+      "qualifier": "reported",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "Flow during FY2026; not stock"
+    },
+    {
+      "label": "Forbearance balances",
+      "value": 414000000000,
+      "unit": "USD",
+      "qualifier": "approximately",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "Federally managed; subset"
+    },
+    {
+      "label": "Repayment balances",
+      "value": 687000000000,
+      "unit": "USD",
+      "qualifier": "approximately",
+      "source": "FSA-26-74",
+      "asOf": "2026-09-30",
+      "scope": "Federally managed; subset"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-001",
+      "title": "SLM 2003-1: three non-reconciling tables",
+      "category": "Disclosure",
+      "status": "Documented discrepancy",
+      "entity": "SLM Student Loan Trust 2003-1",
+      "asset": "FFEL SLABS / A-5C",
+      "sourceIds": [
+        "SEC-03-1",
+        "SEC-03-1-8K"
+      ],
+      "eventDate": "2026-12-03",
+      "publicationDate": "2026-12-04",
+      "effectiveDate": null,
+      "observation": "Published populated row balances exceed their table totals in three distributions of the same pool. Navient Solutions furnished preliminary tables for remarketing.",
+      "inference": "The differences are overlapping arithmetic contradictions, not additive exposure or proven loss. Test corrected memorandum delivery before purchase/sale.",
+      "missing": "Original source-account extract; corrected tables; final remarketing memorandum; current CUSIP and actual transaction date; recipient delivery; knowledge and responsibility records.",
+      "remedy": "Request reconciliation, preservation of originals, and documented correction to recipients; assess SEC referral if warranted.",
+      "route": "SEC",
+      "lawfulCashFlow": null,
+      "operationalCashFlow": null
+    },
+    {
+      "id": "F-002",
+      "title": "NAVRL 2026-C: scope of principal-balance AUP",
+      "category": "Audit scope",
+      "status": "Verified scope; inference open",
+      "entity": "Navient Refinance Funding, LLC / NAVRL 2026-C",
+      "asset": "Private refinance SLABS",
+      "sourceIds": [
+        "NAVRL-26C-AUP"
+      ],
+      "eventDate": "2026-10-05",
+      "publicationDate": "2026-11-06",
+      "effectiveDate": null,
+      "observation": "11,357 intended collateral loans; 359 selected. Responsible-party instructions prescribe priority and stop when an attribute agrees. Principal recomputation includes fees, capitalized interest, adjustments, retro-processing and payment timing.",
+      "inference": "Source concordance is not independent validation of legal eligibility or account performance. No contrary downstream representation established.",
+      "missing": "Final offering and purchase documents, final collateral mapping, downstream statements, source transaction records, retention and recourse terms.",
+      "remedy": "Compare exact downstream statements to AUP scope and original source records.",
+      "route": "SEC",
+      "lawfulCashFlow": null,
+      "operationalCashFlow": null
+    },
+    {
+      "id": "F-003",
+      "title": "GEN-21-03 rescission and residual remedial obligations",
+      "category": "Authority / performance",
+      "status": "Documented policy change",
+      "entity": "Department of Education / FFEL guaranty agencies",
+      "asset": "FFEL",
+      "sourceIds": [
+        "FR-24677"
+      ],
+      "eventDate": "2026-12-03",
+      "publicationDate": "2026-12-04",
+      "effectiveDate": "2026-12-04",
+      "observation": "Federal Register Table 2 rescinds GEN-21-03. ED will no longer rely on the guidance as its current policy or enforcement position.",
+      "inference": "Rescission alone neither proves past required remediation complete nor authorizes every future collection.",
+      "missing": "Antecedent adjustment and refund records; individual VFA terms; written current collection authorizations; actual payments; lawful basis of residual claims.",
+      "remedy": "Reconcile outstanding adjustments and retained authority; route systemic evidence to ED/OIG.",
+      "route": "ED / OIG",
+      "lawfulCashFlow": null,
+      "operationalCashFlow": null
+    },
+    {
+      "id": "F-004",
+      "title": "Quarterly federal portfolio baseline",
+      "category": "Portfolio",
+      "status": "Verified aggregate; cohort effects open",
+      "entity": "Federal Student Aid",
+      "asset": "Direct / ED-held FFEL / Perkins / federal total",
+      "sourceIds": [
+        "FSA-26-74"
+      ],
+      "eventDate": "2026-09-30",
+      "publicationDate": "2026-12-02",
+      "effectiveDate": null,
+      "observation": "Federal portfolio exceeds $1.7T; federally managed subset $1.67T; defaulted balances exceed $250B. FY2026 nondefaulted borrower payments $66.8B.",
+      "inference": "Stock, subset and flow quantities cannot be added; aggregates do not identify matched borrower outcomes.",
+      "missing": "Matched plan × PSLF × milestone × lane transitions, eligibility, notices, refunds, correction and queue histories.",
+      "remedy": "Seek cohort and reconciliation records; maintain separate legal and operational cash flows.",
+      "route": "ED / GAO / Congress",
+      "lawfulCashFlow": null,
+      "operationalCashFlow": null
+    }
+  ],
+  "queue": [
+    {
+      "lane": "Γ / litigation",
+      "scope": "SAVE, RAP, §1082, standing, stay and finality",
+      "source": "https://www.courtlistener.com/",
+      "need": "Latest docket entries, mandates, relief scope; distinguish operative orders and claims",
+      "state": "Open — not covered by seed"
+    },
+    {
+      "lane": "ED/FSA",
+      "scope": "IDR, PSLF, hardship, account transition, hiring and delegations",
+      "source": "https://fsapartners.ed.gov/knowledge-center/",
+      "need": "Matched cohort data, contracts, COR/IAA authority, completed corrections",
+      "state": "Open — not covered by seed"
+    },
+    {
+      "lane": "FFEL",
+      "scope": "Guarantee transfer, VFA support, waivers, actual payments",
+      "source": "https://fsapartners.ed.gov/",
+      "need": "Executed VFA versions and assignment schedules; reconciliation and actual compensation",
+      "state": "Open — not covered by seed"
+    },
+    {
+      "lane": "Private refinance",
+      "scope": "School, lender, referral and purchase relationships; AUPs",
+      "source": "https://www.sec.gov/edgar/search/",
+      "need": "Final transaction docs, source hierarchy, specific representation and sale; historical SoFi licensing",
+      "state": "Open — not covered by seed"
+    },
+    {
+      "lane": "SLABS / ABCP",
+      "scope": "Trust, security, cash flow, support and funding",
+      "source": "https://www.sec.gov/edgar/search/",
+      "need": "CUSIP, asset owner, guarantees, waterfall, recourse, applicable capital regime",
+      "state": "Open — not covered by seed"
+    },
+    {
+      "lane": "Macro",
+      "scope": "Treasury curve, term premium, funding spreads",
+      "source": "https://fred.stlouisfed.org/",
+      "need": "Dated r10 and spreads; separate from servicing and borrower burden",
+      "state": "Open — not covered by seed"
+    },
+    {
+      "lane": "Independent oversight",
+      "scope": "Public evidence from OIG, GAO, borrower organizations",
+      "source": "https://oig.ed.gov/",
+      "need": "Underlying audits, declarations, responses, remedial performance; state enforcement records",
+      "state": "Open — not covered by seed"
+    }
+  ],
+  "attachments": [],
+  "events": []
+}
