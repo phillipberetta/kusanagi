@@ -1,16 +1,16 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-08",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
       "value": 5.01,
       "unit": "percent",
-      "observed": "2026-12-04",
-      "published": "2026-12-07",
+      "observed": "2026-12-07",
+      "published": "2026-12-08",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED updated Dec 7 at 3:16 PM CST; Board H.15 Dec 7 release, nominal 10-year row, confirms 5.01%. Released daily observation, not an intraday quote or borrower rate."
+      "note": "FRED updated Dec 8 at 3:16 PM CST; Board H.15 Dec 8 release, nominal 10-year row, confirms 5.01%. New dated observation, unchanged level; not an intraday quote or borrower rate."
     },
     {
       "id": "ACM10",
