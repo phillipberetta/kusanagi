@@ -1,0 +1,720 @@
+{
+  "schema": "kusanagi/evidence/0.1",
+  "id": "KS-GOOD-BP-2026-12-08-01",
+  "reviewed": "2026-12-08",
+  "reviewTimezone": "America/Chicago",
+  "recordedUTCDate": "2026-12-09",
+  "parentCheckpoint": "31706cbe1bd5bd7529ed84928469d6bb64b62841",
+  "eventClassification": "historical public-record synthesis and scenario calculation; no new December judicial disposition",
+  "extends": [
+    "evidence/2026-12-07-mohela-immunity-recourse-bridge.md",
+    "evidence/2026-12-07-servicer-notice-payment-routing.md"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-992.html",
+      "title": "Supreme Court 24-992 docket",
+      "locator": "Proceedings and Orders; Kansas counsel and state list",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2026-03-23",
+      "retrievalMethod": "live_primary_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S2",
+      "url": "https://www.supremecourt.gov/DocketPDF/24/24-992/355924/20250417160017276_24-992_Amicus%20Brief.pdf",
+      "title": "Kansas-led amicus in Good",
+      "locator": "Cover; printed pp. 10, 16-23",
+      "publicationOrFilingDate": "2025-04-17",
+      "decisionDate": null,
+      "retrievalMethod": "live_primary_pdf_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S3",
+      "url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2024cv1057-68=",
+      "title": "Kansas SAVE ECF 68",
+      "locator": "Printed pp. 37-42, 46",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2024-06-07",
+      "retrievalMethod": "live_primary_pdf_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S4",
+      "url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2024cv1057-113=",
+      "title": "Kansas/Alaska SAVE ECF 113",
+      "locator": "Printed pp. 2-5",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2025-02-13",
+      "retrievalMethod": "live_primary_pdf_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S5",
+      "url": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/010111143328.pdf",
+      "title": "Good, Tenth Circuit 22-3286",
+      "locator": "Printed pp. 2-4, 28-31, 76-82",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2024-11-12",
+      "retrievalMethod": "live_primary_pdf_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S6",
+      "url": "https://www.supremecourt.gov/opinions/25pdf/24-1021_p860.pdf",
+      "title": "Galette, Supreme Court 24-1021",
+      "locator": "Opinion pp. 10-13, 22-23",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2026-03-04",
+      "retrievalMethod": "live_primary_pdf_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S7",
+      "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-student-loan-interest-rate-reduction",
+      "title": "ED interest reduction announcement",
+      "locator": "Auto-pay benefit and incremental reduction",
+      "publicationOrFilingDate": "2026-06-18",
+      "decisionDate": null,
+      "retrievalMethod": "primary_publication_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S8",
+      "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-extends-enrollment-period-student-loan-interest-rate-reduction",
+      "title": "ED enrollment extension",
+      "locator": "Eligibility, adjusted-rate representation, dates",
+      "publicationOrFilingDate": "2026-09-29",
+      "decisionDate": null,
+      "retrievalMethod": "indexed_primary_publication_text_direct_open_unavailable",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S9",
+      "url": "https://www.scag.gov/about-the-office/news/consumer-alert-act-now-to-lower-your-student-loan-interest-rate-deadline-is-december-31-2026/",
+      "title": "South Carolina AG auto-pay consumer alert",
+      "locator": "Eligible Direct Loans and deadline",
+      "publicationOrFilingDate": null,
+      "decisionDate": null,
+      "retrievalMethod": "primary_publication_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S10",
+      "url": "https://mohela.studentaid.gov/DL/resourceCenter/AutoPayInterestRateReduction.aspx",
+      "title": "MOHELA auto-pay terms",
+      "locator": "Nonrepayment restrictions and temporary benefit",
+      "publicationOrFilingDate": null,
+      "decisionDate": null,
+      "retrievalMethod": "live_primary_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S11",
+      "url": "https://mohela.studentaid.gov/DL/resourceCenter/StudentLoanInterest.aspx",
+      "title": "MOHELA interest explanation",
+      "locator": "How is interest calculated? 365.25 divisor",
+      "publicationOrFilingDate": null,
+      "decisionDate": null,
+      "retrievalMethod": "live_primary_text",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S12",
+      "url": "https://docs.justia.com/cases/federal/district-courts/missouri/moedce/4%3A2023cv01590/208239/73",
+      "title": "Joy, E.D. Mo. 4:23-cv-01590 ECF 73",
+      "locator": "Printed pp. 4, 13-18",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2026-09-29",
+      "retrievalMethod": "court_opinion_reproduced_by_Justia",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S13",
+      "url": "https://aidvantage.studentaid.gov/notices",
+      "title": "Aidvantage notices",
+      "locator": "Indexed Payment Address Update",
+      "publicationOrFilingDate": null,
+      "decisionDate": null,
+      "retrievalMethod": "indexed_primary_text_live_open_navigation_only",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    },
+    {
+      "id": "S14",
+      "url": "https://www.law.cornell.edu/supremecourt/text/22-1165",
+      "title": "Macquarie v. Moab, Supreme Court",
+      "locator": "Part II",
+      "publicationOrFilingDate": null,
+      "decisionDate": "2024-04-12",
+      "retrievalMethod": "court_opinion_reproduced_by_Cornell",
+      "retrievedLocalDate": "2026-12-08",
+      "retrievedUTCDate": "2026-12-09",
+      "sourceByteSHA256": null
+    }
+  ],
+  "observations": {
+    "counsel": {
+      "name": "Anthony J. Powell",
+      "role": "Kansas Solicitor General; counsel of record for Kansas-led amici",
+      "filingDate": "2025-04-17",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "truthStatus": "documented_litigating_position"
+    },
+    "coalitions": {
+      "originalKansasSAVE": [
+        "Alabama",
+        "Alaska",
+        "Idaho",
+        "Iowa",
+        "Kansas",
+        "Louisiana",
+        "Montana",
+        "Nebraska",
+        "South Carolina",
+        "Texas",
+        "Utah"
+      ],
+      "goodKansasLed": [
+        "Alabama",
+        "Alaska",
+        "Arkansas",
+        "Florida",
+        "Georgia",
+        "Idaho",
+        "Indiana",
+        "Iowa",
+        "Kansas",
+        "Louisiana",
+        "Montana",
+        "Nebraska",
+        "Ohio",
+        "Oklahoma",
+        "South Carolina",
+        "Tennessee",
+        "Texas",
+        "Utah",
+        "Virginia"
+      ],
+      "missouriGoodFiling": "separate amicus, outside the nineteen-state Kansas list",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    "good": {
+      "tenthCircuitDecision": "2024-11-12",
+      "eleventhAmendmentImmunity": "MOHELA held not entitled",
+      "certDenied": "2026-03-23",
+      "meritsLiabilityEstablished": false,
+      "damagesDetermined": false,
+      "sourceIds": [
+        "S1",
+        "S5"
+      ]
+    },
+    "saveRecruitment": {
+      "assertedTheory": "Reduced borrower indebtedness reduces relative public-employment attraction",
+      "courtTreatment": "Rejected as an inadequately supported standing theory; no concrete affected employee shown",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    "galette": {
+      "decisionDate": "2026-03-04",
+      "directHoldingEntity": "NJ Transit",
+      "directHoldingContext": "interstate sovereign immunity",
+      "useHere": "arm-of-state reasoning on corporate separation and formal judgment liability; not a MOHELA-specific holding",
+      "sourceIds": [
+        "S6"
+      ]
+    },
+    "joy": {
+      "decisionDate": "2026-09-29",
+      "eleventhAmendmentDefense": "withdrawn following Galette",
+      "otherGates": "state-law immunity; third-party beneficiary status; federal monetary jurisdiction",
+      "dismissal": "without prejudice",
+      "powellCausalLink": null,
+      "sourceIds": [
+        "S12"
+      ]
+    },
+    "autoPay": {
+      "priorReductionBP": 25,
+      "incrementalReductionBP": 75,
+      "totalReductionBP": 100,
+      "benefitStart": "2026-07-01",
+      "enrollmentDeadline": "2026-12-31",
+      "benefitEnd": "2028-06-30",
+      "eligibility": "Qualifying Direct Loans disbursed on or after 2012-07-01; effective auto-pay participation, eligible repayment status, and all applicable conditions must be verified by interval",
+      "sourceIds": [
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ]
+    },
+    "routing": {
+      "priorPublishedEffectiveDate": "2026-11-12",
+      "revisedPublishedEffectiveDate": "2026-12-02",
+      "eventType": "public mailed-payment routing instruction revision",
+      "sourceIds": [
+        "S13"
+      ],
+      "retrievalCaveat": "Indexed official text recovered; live extraction returned navigation only",
+      "actualOperationalCutover": null
+    },
+    "mohelaForwarding": {
+      "promise": "Payments at old address forwarded for six months and posted effective date received",
+      "actualPerformance": null,
+      "sourceIds": [
+        "S10"
+      ],
+      "scope": "MOHELA notice; not an Aidvantage promise"
+    }
+  },
+  "derived": {
+    "coalitionIntersection": [
+      "Alabama",
+      "Alaska",
+      "Idaho",
+      "Iowa",
+      "Kansas",
+      "Louisiana",
+      "Montana",
+      "Nebraska",
+      "South Carolina",
+      "Texas",
+      "Utah"
+    ],
+    "intersectionCount": 11,
+    "goodStateCount": 19,
+    "additionalGoodStates": [
+      "Arkansas",
+      "Florida",
+      "Georgia",
+      "Indiana",
+      "Ohio",
+      "Oklahoma",
+      "Tennessee",
+      "Virginia"
+    ],
+    "publicRoutingDateDifferenceDays": 20,
+    "conditionalRateShortfalls": [
+      {
+        "entitledTotalReductionBP": 100,
+        "implementedTotalReductionBP": 0,
+        "annualShortfallBP": 100,
+        "status": "conditional_arithmetic_not_observed"
+      },
+      {
+        "entitledTotalReductionBP": 100,
+        "implementedTotalReductionBP": 25,
+        "annualShortfallBP": 75,
+        "status": "conditional_arithmetic_not_observed"
+      },
+      {
+        "entitledTotalReductionBP": 100,
+        "implementedTotalReductionBP": 75,
+        "annualShortfallBP": 25,
+        "status": "conditional_arithmetic_not_observed"
+      },
+      {
+        "entitledTotalReductionBP": 100,
+        "implementedTotalReductionBP": 100,
+        "annualShortfallBP": 0,
+        "status": "conditional_arithmetic_not_observed"
+      }
+    ],
+    "formulas": {
+      "annualDiscrepancyBP": "10000 * (postedAnnualRateDecimal - dueAnnualRateDecimal)",
+      "directRateAmountUSD": "sum(principalUSD * annualDiscrepancyBP / 10000 * coveredDays / applicableDayCountDivisor)",
+      "principalYearExposure": "sum(principalUSD * coveredDays / applicableDayCountDivisor)",
+      "weightedAnnualDiscrepancyBP": "10000 * directRateAmountUSD / principalYearExposure",
+      "delayedPrincipalAmountUSD": "principalReductionActuallyDeferredUSD * applicableAnnualRateDecimal * delayDays / applicableDayCountDivisor"
+    },
+    "scenarios": [
+      {
+        "id": "SCENARIO-0",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 25,
+        "convention": "normalized_year",
+        "days": null,
+        "dayCountDivisor": null,
+        "normalizedYears": 1,
+        "amountUSDExactFraction": {
+          "numerator": "5",
+          "denominator": "2"
+        },
+        "amountUSDApprox": 2.5,
+        "amountUSDCents": "2.50",
+        "amountUSDThreeSignificantFigures": "2.50",
+        "cumulativeValueBPApprox": 25
+      },
+      {
+        "id": "SCENARIO-1",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 25,
+        "convention": "Actual/365",
+        "days": 20,
+        "dayCountDivisor": 365,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "10",
+          "denominator": "73"
+        },
+        "amountUSDApprox": 0.136986301369863,
+        "amountUSDCents": "0.14",
+        "amountUSDThreeSignificantFigures": "0.137",
+        "cumulativeValueBPApprox": 1.36986301369863
+      },
+      {
+        "id": "SCENARIO-2",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 25,
+        "convention": "Actual/365.25",
+        "days": 20,
+        "dayCountDivisor": 365.25,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "200",
+          "denominator": "1461"
+        },
+        "amountUSDApprox": 0.13689253935660506,
+        "amountUSDCents": "0.14",
+        "amountUSDThreeSignificantFigures": "0.137",
+        "cumulativeValueBPApprox": 1.3689253935660506
+      },
+      {
+        "id": "SCENARIO-3",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 75,
+        "convention": "normalized_year",
+        "days": null,
+        "dayCountDivisor": null,
+        "normalizedYears": 1,
+        "amountUSDExactFraction": {
+          "numerator": "15",
+          "denominator": "2"
+        },
+        "amountUSDApprox": 7.5,
+        "amountUSDCents": "7.50",
+        "amountUSDThreeSignificantFigures": "7.50",
+        "cumulativeValueBPApprox": 75
+      },
+      {
+        "id": "SCENARIO-4",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 75,
+        "convention": "Actual/365",
+        "days": 20,
+        "dayCountDivisor": 365,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "30",
+          "denominator": "73"
+        },
+        "amountUSDApprox": 0.410958904109589,
+        "amountUSDCents": "0.41",
+        "amountUSDThreeSignificantFigures": "0.411",
+        "cumulativeValueBPApprox": 4.10958904109589
+      },
+      {
+        "id": "SCENARIO-5",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 75,
+        "convention": "Actual/365.25",
+        "days": 20,
+        "dayCountDivisor": 365.25,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "200",
+          "denominator": "487"
+        },
+        "amountUSDApprox": 0.4106776180698152,
+        "amountUSDCents": "0.41",
+        "amountUSDThreeSignificantFigures": "0.411",
+        "cumulativeValueBPApprox": 4.1067761806981515
+      },
+      {
+        "id": "SCENARIO-6",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 100,
+        "convention": "normalized_year",
+        "days": null,
+        "dayCountDivisor": null,
+        "normalizedYears": 1,
+        "amountUSDExactFraction": {
+          "numerator": "10",
+          "denominator": "1"
+        },
+        "amountUSDApprox": 10,
+        "amountUSDCents": "10.00",
+        "amountUSDThreeSignificantFigures": "10.0",
+        "cumulativeValueBPApprox": 100
+      },
+      {
+        "id": "SCENARIO-7",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 100,
+        "convention": "Actual/365",
+        "days": 20,
+        "dayCountDivisor": 365,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "40",
+          "denominator": "73"
+        },
+        "amountUSDApprox": 0.547945205479452,
+        "amountUSDCents": "0.55",
+        "amountUSDThreeSignificantFigures": "0.548",
+        "cumulativeValueBPApprox": 5.47945205479452
+      },
+      {
+        "id": "SCENARIO-8",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000,
+        "annualRateDifferenceBP": 100,
+        "convention": "Actual/365.25",
+        "days": 20,
+        "dayCountDivisor": 365.25,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "800",
+          "denominator": "1461"
+        },
+        "amountUSDApprox": 0.5475701574264202,
+        "amountUSDCents": "0.55",
+        "amountUSDThreeSignificantFigures": "0.548",
+        "cumulativeValueBPApprox": 5.475701574264202
+      },
+      {
+        "id": "SCENARIO-9",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 25,
+        "convention": "normalized_year",
+        "days": null,
+        "dayCountDivisor": null,
+        "normalizedYears": 1,
+        "amountUSDExactFraction": {
+          "numerator": "2500",
+          "denominator": "1"
+        },
+        "amountUSDApprox": 2500,
+        "amountUSDCents": "2500.00",
+        "amountUSDThreeSignificantFigures": "2.50e+3",
+        "cumulativeValueBPApprox": 25
+      },
+      {
+        "id": "SCENARIO-10",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 25,
+        "convention": "Actual/365",
+        "days": 20,
+        "dayCountDivisor": 365,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "10000",
+          "denominator": "73"
+        },
+        "amountUSDApprox": 136.986301369863,
+        "amountUSDCents": "136.99",
+        "amountUSDThreeSignificantFigures": "137",
+        "cumulativeValueBPApprox": 1.36986301369863
+      },
+      {
+        "id": "SCENARIO-11",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 25,
+        "convention": "Actual/365.25",
+        "days": 20,
+        "dayCountDivisor": 365.25,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "200000",
+          "denominator": "1461"
+        },
+        "amountUSDApprox": 136.89253935660506,
+        "amountUSDCents": "136.89",
+        "amountUSDThreeSignificantFigures": "137",
+        "cumulativeValueBPApprox": 1.3689253935660506
+      },
+      {
+        "id": "SCENARIO-12",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 75,
+        "convention": "normalized_year",
+        "days": null,
+        "dayCountDivisor": null,
+        "normalizedYears": 1,
+        "amountUSDExactFraction": {
+          "numerator": "7500",
+          "denominator": "1"
+        },
+        "amountUSDApprox": 7500,
+        "amountUSDCents": "7500.00",
+        "amountUSDThreeSignificantFigures": "7.50e+3",
+        "cumulativeValueBPApprox": 75
+      },
+      {
+        "id": "SCENARIO-13",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 75,
+        "convention": "Actual/365",
+        "days": 20,
+        "dayCountDivisor": 365,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "30000",
+          "denominator": "73"
+        },
+        "amountUSDApprox": 410.958904109589,
+        "amountUSDCents": "410.96",
+        "amountUSDThreeSignificantFigures": "411",
+        "cumulativeValueBPApprox": 4.10958904109589
+      },
+      {
+        "id": "SCENARIO-14",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 75,
+        "convention": "Actual/365.25",
+        "days": 20,
+        "dayCountDivisor": 365.25,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "200000",
+          "denominator": "487"
+        },
+        "amountUSDApprox": 410.6776180698152,
+        "amountUSDCents": "410.68",
+        "amountUSDThreeSignificantFigures": "411",
+        "cumulativeValueBPApprox": 4.106776180698152
+      },
+      {
+        "id": "SCENARIO-15",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 100,
+        "convention": "normalized_year",
+        "days": null,
+        "dayCountDivisor": null,
+        "normalizedYears": 1,
+        "amountUSDExactFraction": {
+          "numerator": "10000",
+          "denominator": "1"
+        },
+        "amountUSDApprox": 10000,
+        "amountUSDCents": "10000.00",
+        "amountUSDThreeSignificantFigures": "1.00e+4",
+        "cumulativeValueBPApprox": 100
+      },
+      {
+        "id": "SCENARIO-16",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 100,
+        "convention": "Actual/365",
+        "days": 20,
+        "dayCountDivisor": 365,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "40000",
+          "denominator": "73"
+        },
+        "amountUSDApprox": 547.945205479452,
+        "amountUSDCents": "547.95",
+        "amountUSDThreeSignificantFigures": "548",
+        "cumulativeValueBPApprox": 5.47945205479452
+      },
+      {
+        "id": "SCENARIO-17",
+        "status": "illustrative_not_observed",
+        "principalUSD": 1000000,
+        "annualRateDifferenceBP": 100,
+        "convention": "Actual/365.25",
+        "days": 20,
+        "dayCountDivisor": 365.25,
+        "normalizedYears": null,
+        "amountUSDExactFraction": {
+          "numerator": "800000",
+          "denominator": "1461"
+        },
+        "amountUSDApprox": 547.5701574264202,
+        "amountUSDCents": "547.57",
+        "amountUSDThreeSignificantFigures": "548",
+        "cumulativeValueBPApprox": 5.475701574264202
+      }
+    ]
+  },
+  "measuredOutcomes": {
+    "observedBorrowerRateShortfallBP": null,
+    "actualOveraccrualUSD": null,
+    "cashOvercollectionUSD": null,
+    "completedRestitutionUSD": null,
+    "affectedCohortCount": null,
+    "securityLevelLossUSD": null,
+    "powellAttributableLossUSD": null,
+    "successfulGoodImmunityExpansion": false
+  },
+  "inference": "The shared states sought to preserve institutional advantages associated with borrower indebtedness and reduce exposure to borrower litigation. This is a supported economic interpretation of the positions; it does not establish corrupt intent, account misconduct, or realized financial transfer.",
+  "materialityTest": "Trace entitlement, interval, authorized actor, account transition, contractual recipient, specific security and representation, and liability bearer. Evaluate Macquarie for Rule 10b-5(b). Do not equate borrower accrual with servicing revenue or securities loss.",
+  "missing": [
+    "Account or cohort exposure with eligibility by interval",
+    "Actual rates and effective dates",
+    "Applicable contractual day-count and rounding",
+    "Payment receipt and value dates",
+    "Subsidies, permitted capitalization, corrections and refunds",
+    "Matched private-credit offers or pricing rule",
+    "Specific security and disclosure if investor materiality is asserted",
+    "Causal connection between identified conduct and measured harm",
+    "Original source bytes and source-byte hashes"
+  ],
+  "route": "Public research entry only. ED/FSA implementation, servicing operations, state oversight and securities disclosure are distinct evidentiary routes; no external submission is made.",
+  "artifactHashScope": "Separate SHA-256 manifest fingerprints authored memo and evidence JSON only, not linked source documents."
+}
+

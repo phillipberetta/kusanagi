@@ -34,3 +34,8 @@ December 7, 2026. Local, public-record workstation. Open `KUSANAGI.html` in a mo
 
 ## Round 7 / spot extension
 Open [spot.html](spot.html) for the dated market-input and court-dependent professional-degree snapshot; the structured record is `spot.json`. DGS10 is a released daily observation, not a live quote. Missing values remain null. See [public review protocol](docs/major-answers.md). The existing MIT license is retained. The original local release was reconstructed from the standalone file; no claim of byte-for-byte archive identity. No personal correspondence, account files or health data are part of this commit. The new spot view is not yet browser-tested.
+
+## Kansas coalition and basis-point accountability
+
+[December 8 coalition memo](evidence/2026-12-08-kansas-good-basis-point-accountability.md) extends the existing MOHELA and payment-routing records with the eleven-state SAVE / nineteen-state Good overlap, claim-specific recourse, and the 25 + 75 = 100 bp reconciliation. [Structured evidence and scenario arithmetic](evidence/2026-12-08-kansas-good-basis-point-accountability.json) retain unknown outcomes as null and distinguish annual rate bp from cumulative value bp. [Authored-file fingerprints](evidence/2026-12-08-kansas-good-basis-point-accountability.sha256) cover this memo and JSON, not original source documents.
+
