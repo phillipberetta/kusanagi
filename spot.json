@@ -1,16 +1,16 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-10",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 5.01,
+      "value": 4.92,
       "unit": "percent",
-      "observed": "2026-12-08",
-      "published": "2026-12-09",
+      "observed": "2026-12-09",
+      "published": "2026-12-10",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED updated Dec 9 at 3:16 PM CST; Board H.15 Dec 9 release, nominal 10-year row, and ALFRED Dec 9 vintage confirm 5.01%. New dated observation, unchanged level; not an intraday quote or borrower rate."
+      "note": "FRED updated Dec 10 at 3:16 PM CST; Board H.15 Dec 10 nominal 10-year row confirms 4.92%, down 9 bp from Dec 8. ALFRED release view still displayed Dec 9 vintage when checked. Daily release, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
@@ -20,7 +20,7 @@
       "observed": "2026-12-09",
       "published": "2026-12-09",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
-      "note": "Treasury page reports publication 20:51 UTC; Dec 8 5.01%, Dec 9 4.92% (-9 bp). Same underlying par-curve concept as DGS10, distinct release vintage; do not add or substitute. Indicative bid-side curve, not executable quote or borrower rate. DGS10 Dec 9 observation not yet released."
+      "note": "Treasury Dec 9 publication 20:51 UTC; Dec 8 5.01%, Dec 9 4.92% (-9 bp). Dec 10 numerical row not recovered on review Dec 10; this is the last recovered Treasury release, not a forward fill. Same underlying par-curve concept as DGS10, not additive or a substitute. Indicative bid-side curve, not executable quote or borrower rate."
     },
     {
       "id": "ACM10",
