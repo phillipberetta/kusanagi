@@ -13,6 +13,16 @@
       "note": "FRED updated Dec 9 at 3:16 PM CST; Board H.15 Dec 9 release, nominal 10-year row, and ALFRED Dec 9 vintage confirm 5.01%. New dated observation, unchanged level; not an intraday quote or borrower rate."
     },
     {
+      "id": "TREASURY-CMT10",
+      "label": "Treasury daily 10-year par curve (CMT; separate release)",
+      "value": 4.92,
+      "unit": "percent",
+      "observed": "2026-12-09",
+      "published": "2026-12-09",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
+      "note": "Treasury page reports publication 20:51 UTC; Dec 8 5.01%, Dec 9 4.92% (-9 bp). Same underlying par-curve concept as DGS10, distinct release vintage; do not add or substitute. Indicative bid-side curve, not executable quote or borrower rate. DGS10 Dec 9 observation not yet released."
+    },
+    {
       "id": "ACM10",
       "label": "New York Fed ACM 10-year term premium",
       "value": null,
