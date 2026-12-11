@@ -1,0 +1,419 @@
+{
+  "schema": "kusanagi/event-study/0.1",
+  "id": "synthetic-industry-drift",
+  "dataKind": "synthetic",
+  "returnBasis": "total",
+  "currency": "USD",
+  "series": {
+    "target": {
+      "id": "synthetic-target",
+      "title": "Constructed target series"
+    },
+    "market": {
+      "id": "synthetic-market",
+      "title": "Constructed market series"
+    },
+    "industry": {
+      "id": "synthetic-industry",
+      "title": "Constructed industry series"
+    }
+  },
+  "estimationCutoff": "2026-12-09T12:00:00Z",
+  "reportAsOf": "2026-12-11T12:00:00Z",
+  "sources": [
+    {
+      "id": "constructed-example",
+      "kind": "synthetic",
+      "title": "Constructed market-industry example; no market observations",
+      "url": null,
+      "locator": "Eight estimation rows: alpha=0.001, beta=1.2, gamma=0.8; orthogonal residuals +/-0.0005. Event adds assumed gamma drift 0.4 and constructed residual 0.01."
+    }
+  ],
+  "event": {
+    "firstPublic": {
+      "status": "observed",
+      "at": "2026-12-10T12:00:00Z",
+      "knownAt": "2026-12-10T12:00:00Z",
+      "sourceIds": [
+        "constructed-example"
+      ]
+    },
+    "legalEffective": {
+      "status": "scheduled",
+      "at": "2026-12-20T00:00:00Z",
+      "knownAt": "2026-12-10T12:00:00Z",
+      "sourceIds": [
+        "constructed-example"
+      ]
+    },
+    "operational": {
+      "status": "unknown",
+      "at": null,
+      "knownAt": null,
+      "sourceIds": []
+    }
+  },
+  "estimationRows": [
+    {
+      "id": "estimate-1",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": -0.0265,
+        "start": "2026-12-01T00:00:00Z",
+        "end": "2026-12-02T00:00:00Z",
+        "availableAt": "2026-12-02T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": -0.03,
+        "start": "2026-12-01T00:00:00Z",
+        "end": "2026-12-02T00:00:00Z",
+        "availableAt": "2026-12-02T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": 0.01,
+        "start": "2026-12-01T00:00:00Z",
+        "end": "2026-12-02T00:00:00Z",
+        "availableAt": "2026-12-02T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-2",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": -0.0315,
+        "start": "2026-12-02T00:00:00Z",
+        "end": "2026-12-03T00:00:00Z",
+        "availableAt": "2026-12-03T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": -0.02,
+        "start": "2026-12-02T00:00:00Z",
+        "end": "2026-12-03T00:00:00Z",
+        "availableAt": "2026-12-03T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": -0.01,
+        "start": "2026-12-02T00:00:00Z",
+        "end": "2026-12-03T00:00:00Z",
+        "availableAt": "2026-12-03T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-3",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": -0.0035,
+        "start": "2026-12-03T00:00:00Z",
+        "end": "2026-12-04T00:00:00Z",
+        "availableAt": "2026-12-04T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": -0.01,
+        "start": "2026-12-03T00:00:00Z",
+        "end": "2026-12-04T00:00:00Z",
+        "availableAt": "2026-12-04T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": 0.01,
+        "start": "2026-12-03T00:00:00Z",
+        "end": "2026-12-04T00:00:00Z",
+        "availableAt": "2026-12-04T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-4",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": -0.0065,
+        "start": "2026-12-04T00:00:00Z",
+        "end": "2026-12-05T00:00:00Z",
+        "availableAt": "2026-12-05T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": 0,
+        "start": "2026-12-04T00:00:00Z",
+        "end": "2026-12-05T00:00:00Z",
+        "availableAt": "2026-12-05T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": -0.01,
+        "start": "2026-12-04T00:00:00Z",
+        "end": "2026-12-05T00:00:00Z",
+        "availableAt": "2026-12-05T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-5",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": -0.0065,
+        "start": "2026-12-05T00:00:00Z",
+        "end": "2026-12-06T00:00:00Z",
+        "availableAt": "2026-12-06T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": 0,
+        "start": "2026-12-05T00:00:00Z",
+        "end": "2026-12-06T00:00:00Z",
+        "availableAt": "2026-12-06T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": -0.01,
+        "start": "2026-12-05T00:00:00Z",
+        "end": "2026-12-06T00:00:00Z",
+        "availableAt": "2026-12-06T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-6",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": 0.0205,
+        "start": "2026-12-06T00:00:00Z",
+        "end": "2026-12-07T00:00:00Z",
+        "availableAt": "2026-12-07T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": 0.01,
+        "start": "2026-12-06T00:00:00Z",
+        "end": "2026-12-07T00:00:00Z",
+        "availableAt": "2026-12-07T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": 0.01,
+        "start": "2026-12-06T00:00:00Z",
+        "end": "2026-12-07T00:00:00Z",
+        "availableAt": "2026-12-07T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-7",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": 0.0165,
+        "start": "2026-12-07T00:00:00Z",
+        "end": "2026-12-08T00:00:00Z",
+        "availableAt": "2026-12-08T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": 0.02,
+        "start": "2026-12-07T00:00:00Z",
+        "end": "2026-12-08T00:00:00Z",
+        "availableAt": "2026-12-08T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": -0.01,
+        "start": "2026-12-07T00:00:00Z",
+        "end": "2026-12-08T00:00:00Z",
+        "availableAt": "2026-12-08T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    },
+    {
+      "id": "estimate-8",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": 0.0455,
+        "start": "2026-12-08T00:00:00Z",
+        "end": "2026-12-09T00:00:00Z",
+        "availableAt": "2026-12-09T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": 0.03,
+        "start": "2026-12-08T00:00:00Z",
+        "end": "2026-12-09T00:00:00Z",
+        "availableAt": "2026-12-09T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": 0.01,
+        "start": "2026-12-08T00:00:00Z",
+        "end": "2026-12-09T00:00:00Z",
+        "availableAt": "2026-12-09T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    }
+  ],
+  "eventRows": [
+    {
+      "id": "event-1",
+      "target": {
+        "seriesId": "synthetic-target",
+        "value": 0.071,
+        "start": "2026-12-10T00:00:00Z",
+        "end": "2026-12-11T00:00:00Z",
+        "availableAt": "2026-12-11T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "market": {
+        "seriesId": "synthetic-market",
+        "value": 0.02,
+        "start": "2026-12-10T00:00:00Z",
+        "end": "2026-12-11T00:00:00Z",
+        "availableAt": "2026-12-11T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      },
+      "industry": {
+        "seriesId": "synthetic-industry",
+        "value": 0.03,
+        "start": "2026-12-10T00:00:00Z",
+        "end": "2026-12-11T00:00:00Z",
+        "availableAt": "2026-12-11T00:00:00Z",
+        "unit": "decimal",
+        "returnKind": "simple",
+        "returnBasis": "total",
+        "currency": "USD",
+        "sourceId": "constructed-example"
+      }
+    }
+  ],
+  "sensitivity": {
+    "label": "ASSUMED",
+    "reason": "Constructed sensitivity only: industry gamma increases by 0.4 during the event interval.",
+    "deltaAlpha": 0,
+    "deltaBeta": 0,
+    "deltaGamma": 0.4
+  },
+  "ledgerLinks": []
+}

@@ -39,3 +39,16 @@ Open [spot.html](spot.html) for the dated market-input and court-dependent profe
 
 [December 8 coalition memo](evidence/2026-12-08-kansas-good-basis-point-accountability.md) extends the existing MOHELA and payment-routing records with the eleven-state SAVE / nineteen-state Good overlap, claim-specific recourse, and the 25 + 75 = 100 bp reconciliation. [Structured evidence and scenario arithmetic](evidence/2026-12-08-kansas-good-basis-point-accountability.json) retain unknown outcomes as null and distinguish annual rate bp from cumulative value bp. [Authored-file fingerprints](evidence/2026-12-08-kansas-good-basis-point-accountability.sha256) cover this memo and JSON, not original source documents.
 
+## Market–industry event study (experimental)
+
+[The model and input contract](docs/event-study.md) describe a standalone research module in [event-study.js](event-study.js). It fits a frozen pre-event market–industry baseline, preserves EF91 beta as the market loading and gamma as the industry loading, and reports conditional abnormal returns plus an optional, explicitly assumed coefficient-drift sensitivity. Each series carries its own identity, interval, units and availability time. Information, legal effectiveness and operational performance have distinct timeline records; ledger links remain references requiring substantive review.
+
+Run the constructed example and its regression tests with Node 18 or newer:
+
+```sh
+node event-study.js examples/event-study.synthetic.json
+node --test event-study.test.js
+node test.js
+```
+
+The [synthetic fixture](examples/event-study.synthetic.json) contains no market observations or borrower data. It produces a 220 bp conditional residual; an assumed industry-loading increase accounts for 120 bp, leaving a 100 bp adjusted residual. The calculation demonstrates sensitivity arithmetic, not an estimate of an actual event. Null inputs remain explicit, incomplete event intervals prevent a complete cumulative result, and collinear factors fail identification. Return bp are distinct from annual interest-rate bp and monetary incidence. This module does not supply causal estimates, inferential statistics or legal findings, and it is not yet integrated into the standalone browser interface.
