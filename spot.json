@@ -1,16 +1,16 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-10",
+  "reviewed": "2026-12-11",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 4.92,
+      "value": 4.93,
       "unit": "percent",
-      "observed": "2026-12-09",
-      "published": "2026-12-10",
+      "observed": "2026-12-10",
+      "published": "2026-12-11",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED updated Dec 10 at 3:16 PM CST; Board H.15 Dec 10 nominal 10-year row confirms 4.92%, down 9 bp from Dec 8. ALFRED release view still displayed Dec 9 vintage when checked. Daily release, not intraday quote or borrower rate."
+      "note": "FRED displayed Dec 11 update at 3:16 PM CST (21:16 UTC); Board H.15 release dated Dec 11, nominal Treasury constant maturities 10-year row, confirms 4.93% for Dec 10 versus 4.92% Dec 9 (+1 bp). Exact first availability not independently established. Daily release, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
@@ -20,7 +20,7 @@
       "observed": "2026-12-10",
       "published": "2026-12-10",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
-      "note": "Dec 11 review: Treasury's indexed daily table displays Dec 10 4.93% and publication metadata Dec 10 20:48 UTC (14:48 CST); Dec 9 4.92% (+1 bp). Prior Dec 10 review lacked this metadata; direct HTML rendering still did not expose the row and original XML/first availability are unverified. DGS10 separately remains Dec 9 observation. Daily indicative par curve, not executable quote or borrower rate."
+      "note": "Dec 11 review: Treasury's indexed daily table displays Dec 10 4.93% and publication metadata Dec 10 20:48 UTC (14:48 CST); Dec 9 4.92% (+1 bp). Prior Dec 10 review lacked this metadata; direct HTML rendering still did not expose the row and original XML/first availability are unverified. At that earlier review DGS10 was still the Dec 9 observation; the Dec 11 H.15 release now separately confirms Dec 10 at 4.93%. Daily indicative par curve, not executable quote or borrower rate."
     },
     {
       "id": "ACM10",
