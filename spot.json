@@ -20,7 +20,7 @@
       "observed": "2026-12-10",
       "published": "2026-12-10",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
-      "note": "Treasury Dec 10 indexed daily table and homepage both show 4.93%; secondary Fed Gazette reports retrieval Dec 10 at 2:22 PM PT. Direct table renderer did not expose numerical rows; exact Treasury posting time and XML not recovered. Dec 9 4.92% (+1 bp). DGS10 separately remains Dec 9 observation. Indicative daily par curve, not executable quote or borrower rate."
+      "note": "Dec 11 review: Treasury's indexed daily table displays Dec 10 4.93% and publication metadata Dec 10 20:48 UTC (14:48 CST); Dec 9 4.92% (+1 bp). Prior Dec 10 review lacked this metadata; direct HTML rendering still did not expose the row and original XML/first availability are unverified. DGS10 separately remains Dec 9 observation. Daily indicative par curve, not executable quote or borrower rate."
     },
     {
       "id": "ACM10",
