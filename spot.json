@@ -15,12 +15,12 @@
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 4.93,
+      "value": 4.88,
       "unit": "percent",
-      "observed": "2026-12-10",
-      "published": "2026-12-10",
-      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0",
-      "note": "Dec 11 review: Treasury's indexed daily table displays Dec 10 4.93% and publication metadata Dec 10 20:48 UTC (14:48 CST); Dec 9 4.92% (+1 bp). Prior Dec 10 review lacked this metadata; direct HTML rendering still did not expose the row and original XML/first availability are unverified. At that earlier review DGS10 was still the Dec 9 observation; the Dec 11 H.15 release now separately confirms Dec 10 at 4.93%. Daily indicative par curve, not executable quote or borrower rate."
+      "observed": "2026-12-11",
+      "published": "2026-12-11",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=22&type=daily_treasury_yield_curve",
+      "note": "Dec 11 indexed Treasury December table: 10 Yr 4.88%, prior Dec 10 4.93% (-5 bp), displayed publication metadata 20:46 UTC (14:46 CST). Treasury homepage Data Center indexed snapshot agrees; direct rendered table and XML not recovered. Exact first availability unverified. DGS10 separately remains Dec 10 at 4.93% in Dec 11 release. Daily indicative par curve, not executable quote or borrower rate."
     },
     {
       "id": "ACM10",

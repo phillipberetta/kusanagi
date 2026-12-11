@@ -31,3 +31,7 @@ Use test fixtures to falsify arithmetic claims. Route evidence by competence (ED
 - [Institutional nonpayment evidence](../evidence/2026-12-09-fsa-institutional-nonpayment-vintages.md) labels its ACA International corroboration December 7. The [ACA article](https://www.acainternational.org/news/federal-student-loan-defaults-reach-9-8-million-recipients/) currently displays December 8, 2026, 1:00 P.M. (timezone unspecified). Correct the displayed publication date to December 8; prior page vintage and first availability are unrecovered. Its nonpayment count and comparison remain unchanged; ACA is a secondary report of FSA data, not a separate measurement. Preserve the historical evidence file and this correction together.
 
 No underlying numerical values, operative rights, or market inputs changed. Review date is not the event date; no source-byte fingerprints recovered.
+
+## Source-date recovery — 2026-12-11
+
+The [December 8 Kansas coalition memo](../evidence/2026-12-08-kansas-good-basis-point-accountability.md), source S9, left the South Carolina AG alert's publication date unrecovered. Its [article header](https://www.scag.gov/about-the-office/news/consumer-alert-act-now-to-lower-your-student-loan-interest-rate-deadline-is-december-31-2026/) now confirms November 30, 2026. Exact first availability remains unknown. See [registration-clock reconciliation](../evidence/2026-12-11-autopay-registration-clock-and-treasury-release.md) for separate application, activation and performance gates. No prior rate arithmetic or legal outcome changed.
