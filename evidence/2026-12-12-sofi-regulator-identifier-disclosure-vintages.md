@@ -1,0 +1,36 @@
+# SoFi Digital Assets — pre-exit regulator identifier and disclosure-vintage crosswalk
+
+Historical recovery, reviewed 2026-12-12. Parent 112ecf3fbf26bc5c8c30964ea69e1c3c1c90eb3c. Supplements [pre-exit authority](2026-12-07-sofi-pre-exit-entity-authority.md), [limited-license vintages](2026-12-09-sofi-limited-license-cessation-vintages.md) and [NYDFS original announcement](2026-12-10-sofi-nydfs-original-grant-announcement.md). Not a new license or enforcement event.
+
+## Original regulator records
+
+| Jurisdiction / register date | Identifier as printed | Status as printed | Expiry as printed | Locator |
+|---|---|---|---|---|
+| Delaware 2020-05-21 | 027270 | Current - Licensed | 2020-12-31 | [Check Seller, Money Transmitter, p.7](https://banking.delaware.gov/wp-content/uploads/sites/73/2020/05/WEB-MAY-21-Check-Seller-and-Money-Transmitter.pdf#page=7) |
+| Delaware 2020-06-04 | 1770414 | Current - Licensed | 2020-12-31 | [same category, p.7](https://banking.delaware.gov/wp-content/uploads/sites/73/2020/06/WEB-June-4-Check-Seller-and-Money-Transmitter.pdf#page=7) |
+| Delaware 2020-06-11 | 1770414 | Current - Licensed | 2020-12-31 | [all nondepository institutions, p.14](https://banking.delaware.gov/wp-content/uploads/sites/73/2020/06/WEB-June-11-All-Non-Depository-Institutions.pdf#page=14) |
+| Delaware 2020-10-22 | 027270 | Current - Licensed | 2020-12-31 | [p.15, previously recovered](https://banking.delaware.gov/wp-content/uploads/sites/73/2020/10/WEB-OCT-22-All-Non-Depository-Institutions.pdf#page=15) |
+| Washington 2023-11 (day unknown) | 1770414 (NMLS) | listed, no separate status field | null | [DFI virtual-currency licensee list, p.2](https://dfi.wa.gov/sites/default/files/documents/virtual-currency-licensee-list.pdf#page=2) |
+
+New Delaware and Washington page images checked against extracted text. All rows name SoFi Digital Assets LLC, with the May Delaware row additionally showing a trade name. No personal contact fields or addresses retained. Washington's explicit NMLS heading independently identifies the second Delaware number as the same entity's NMLS identifier. Delaware's generic license-number heading uses both numbers at different report vintages; analogous number changes appear for other firms between May 21 and June 4. This supports a registry identifier crosswalk, not two Delaware grants or a demonstrated license lapse. Retain 027270 as a separate reported identifier (leading zero significant); do not replace original values. The instrument, identifier migration mechanism, actual effective/renewal/surrender dates and first public availability of reports remain unrecovered. Delaware report timestamps are printed as report times, not filing or effective times; Washington gives only November 2023. See Washington DFI [May 13, 2021 guidance, reposted December 1, 2021](https://dfi.wa.gov/sites/default/files/virtual-currency-money-transmission-laws.pdf) on money-transmission treatment of virtual currency (indexed text; original instrument scope remains unresolved).
+
+## Earlier disclosure vintage
+
+- [Form S-4/A amendment 1](https://www.sec.gov/Archives/edgar/data/1818874/000162828021001825/ipoe-20210210.htm), cover dated and filed February 10, 2021, registration 333-252009, accession 0001628281-21-001825, risk factors around pp.59–60 and Government Regulation around p.216: reports 31 states plus DC for Digital's money-transmission or equivalent licenses. Both sections agree. [SEC directory](https://www.sec.gov/Archives/edgar/data/1818874/000162828021001825/) displays last-modified date February 10.
+- [Later S-4/A](https://www.sec.gov/Archives/edgar/data/1818874/000162828021006294/ipoe-20210401.htm), preliminary prospectus dated March 31, 2021, accession 0001628281-21-006294, risk factors around p.59, reports 32 states plus DC; [SEC directory](https://www.sec.gov/Archives/edgar/data/1818874/000162828021006294/) displays last-modified date March 31. Same count in [later 424B3](https://www.sec.gov/Archives/edgar/data/1818874/000162828021009507/ipoe-424b3.htm), accession 0001628281-21-009507, p.59, and [June 2021 filing](https://www.sec.gov/Archives/edgar/data/1818874/000162828021012188/ipoe-20210614.htm), accession 0001628281-21-012188, pp.50–51. Counts represent issuer statements, not independently verified totals. Exact acceptance/first availability and underlying count measurement dates unrecovered.
+- The reported count changes from 32 to 33 jurisdictions including DC between these disclosure vintages. Net increase one; actual gross additions/removals, identity of changed jurisdiction and legal effective dates unknown. This is not evidence of an unlawful transaction, a specific license grant or a correction of an erroneous statement. The [March 10 FR Y-3 public exhibit index, tab 12](https://www.federalreserve.gov/foia/files/application-materials-sofi.pdf) still identifies the missing original List of Current Licenses; indexed document ends before that exhibit's rows, direct PDF and page image requests unsuccessful. No claim of full schedule recovery.
+
+## Deterministic reproduction
+
+```js
+const d=(a,b)=>(Date.parse(b)-Date.parse(a))/86400000;
+const rows=[["2020-05-21","027270"],["2020-06-04","1770414"],["2020-06-11","1770414"],["2020-10-22","027270"]];
+const tests=[d(rows[0][0],rows[1][0])===14,d(rows[1][0],rows[2][0])===7,new Set(rows.map(r=>r[1])).size===2,rows[1][1]==="1770414",31+1===32,32+1===33,33-32===1,d("2021-02-10","2021-03-31")===49];
+if(!tests.every(Boolean))throw Error("test failed");
+```
+
+Eight assertions passed. Calendar gaps between record dates, not operative licensing intervals. No source-byte fingerprints recovered.
+
+HPK–GER / HM87 / JM76 / GH83 Î_N / rights-first Delta Bingo / Round 7: preserve entity identity, contemporaneous authority, actual authorized activity, owner/servicer, funding security, beneficiary and remedy as distinct branches. State money-transmission authority is not student-loan origination, servicing, ownership, recourse or bank conformance. No CUSIP, actual payment, interest capitalization, exposure, loss or legal liability established. Washington DFI and Delaware OSBC have state licensing competence; federal bank and SEC disclosure oversight are distinct. Exact Exhibit 12 and six-state original license instruments remain gates. No external action.
+
+Coverage: README, protocol/corrections, spot JSON/HTML, evidence tree and recent commits inspected. Targeted public Havens/Missouri, Supreme Court, FSA, SEC/issuer, GAO and borrower-organization searches plus institutional six-state queries did not verify a further urgent change. Sweet December 10 coverage already recorded in [prior hearing record](2026-12-11-sweet-dec10-hearing-performance-posture.md); primary minute/order still unrecovered, no new deadline established. A-6C result unrecovered. Not exhaustive docket or state coverage. [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) observed December 10 4.93%, updated December 11 15:16 CST, next release December 14; [H.15](https://www.federalreserve.gov/releases/h15/) dated December 11. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) separately checked, numeric observation and release unrecovered. No spot changes or task changes.
