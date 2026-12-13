@@ -1,0 +1,29 @@
+# NY Fed reserve management — authorization, scheduling and performance
+
+Reviewed December 12, 2026; parent c0cdc4c92bb25ad1d003356bdf09bf5bb2e4d137. Extends [December 9 FOMC release separation](2026-12-09-fomc-treasury-release-separation.md) and [December 11 model boundaries](2026-12-11-term-premium-model-and-release-boundaries.md). December 11 event newly recorded here, not an event occurring since the immediately preceding checkpoint. Public institutional data only.
+
+## Authority and announcement
+
+- [Board implementation note, December 9](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm), directive to Desk: conditional authority for reserve maintenance via bills and, if needed, Treasury securities with remaining maturities up to three years; agency principal payments reinvested in bills. This is a separate operational instruction from the 25 bp target change effective December 10.
+- [NY Fed Treasury Securities Operational Details](https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details), Planned Operation Amount rows for November 16–December 11 and December 14–January 14, retrieved December 12. [Reuters December 11](https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/), first paragraphs, independently corroborates the December 11 announcement and the two amounts; [syndicated contemporaneous wire](https://www.fidelity.com/news/article/default/202612111513RTRSNEWSCOMBINED_S0N45M029_1) displays 15:13 ET December 11, not independent of Reuters. Original official posting time and first availability unknown. No operation-level schedule contents recovered; the linked schedule returned the landing page.
+
+| Operation period | Planned reinvestment ($m) | Planned reserve management ($m) | Inferred combined plan ($m) | Actual accepted / settled |
+|---|---:|---:|---:|---|
+| 2026-11-16 to 2026-12-11 | 14,000 | 0 (explicit no RMP planned) | 14,000 | null / null |
+| 2026-12-14 to 2027-01-14 | 12,400 | 10,000 | 22,400 | null / null |
+
+Published amounts approximate; combined amounts inferred, not a separately reported measure. Changes: +8,400 gross planned secondary-market purchases, -1,600 reinvestment, +10,000 reserve management, in $m. Distinguish gross purchase volume from change in SOMA assets and bank reserves; latter depend on settlement, maturities and other balance-sheet items. No inferred $22.4bn net liquidity addition.
+
+## Mechanism and record gates
+
+[Desk FAQ, June 17, 2026](https://www.newyorkfed.org/markets/reserve-management-reinvestment-purchases-faq), questions on monthly sizing, eligible securities, auctions, reporting and settlement: reserves demand and seasonal projections determine RMP sizing; primary dealers submit competitive propositions; per-issue accepted amounts are published following operation, prices later, detailed counterparties on a longer statutory lag; settlement typically T+1 via Fedwire. FAQ's illustrative bill-sector weights are 75% (1–4 months) and 25% (4–12 months), subject to change. If all $22.4bn were allocated under those weights, conditional amounts would be $16.8bn and $5.6bn; not recovered actual schedule or actual security assignments. No CUSIPs or beneficiary incidence inferred.
+
+Required chain: FOMC directive → dated Desk tentative operation → submitted and accepted propositions by eligible counterparties → per-issue pricing → Fedwire settlement → SOMA/H.4.1 and reserve reconciliation → separate instrument-specific pricing and contractual benchmark. No substitution of NY Fed purchase plan for borrower payment, student-loan guarantee, issuer support, credit spread, or Treasury term-premium shock. HM87/JM76 information and authorization remain distinct; Round 7 contemporaneous data only. HPK–GER lawful contingent claims, market claims and operational payments separate; GH83/Î_N not imputed; no θ-stripping or γ allocation inferred.
+
+Deterministic check (integer USD millions): `[12400+10000===22400,14000+0===14000,22400-14000===8400,12400-14000===-1600,10000-0===10000,22400*75/100===16800,22400*25/100===5600].every(Boolean)`. All seven passed. Approximate inputs limit inference precision.
+
+## Coverage and open branches
+
+[FRED DGS10](https://fred.stlouisfed.org/series/DGS10) and [Board H.15 December 11](https://www.federalreserve.gov/releases/H15/) agree: December 10 observation 4.93%, release December 11; next FRED release December 14. [ALFRED release vintage](https://alfred.stlouisfed.org/release?rd=2026-12-14&rid=18) also displays December 11 as last available. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) accessed separately; numerical primary observation and workbook not recovered this run, remains null. No spot-file changes or silent forward-fill.
+
+README, major-answers correction ledger, evidence inventory, spot files and recent commits inspected. Targeted public searches for Havens, Supreme Court, ED/FSA, SEC, DOJ, GAO/OIG, selected borrower organizations and the six state domains did not verify additional urgent developments. Search coverage incomplete, not full current docket/registry access. PSLF December 10 prospective restart already recorded in [oversight window](2026-12-10-pslf-restart-oversight-window.md); not a new result. SLM 2006-7 December 7 [8-K Item 8.01](https://www.sec.gov/Archives/edgar/data/1370218/000114036126047249/ef20087246_8k.htm) remains intention, no verified December 11 A-6C actual result. No new entitlement or private facility exposure; no changes to independent tasks. Source bytes and hashes not recovered. Next useful market evidence is actual Desk per-issue awards and settlement, plus independently dated ACM primary rows. No external action.
