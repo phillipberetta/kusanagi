@@ -1,0 +1,38 @@
+# FFEL — cured-claim capitalization exclusion and reinsurance provenance
+
+Reviewed 2026-12-13; historical regulatory recovery, not a new directive, default or payment. Parent 113298564cda9756c5f2d0de1d00b1099343745e. Extends [assignment denominator](2026-12-13-ffel-assignment-recovery-denominator.md), [SLM 2003-1 cure and recourse](2026-12-13-slm-2003-1-cure-clock-recourse.md) and [VFA collection authority](2026-12-08-ffel-guidance-rescission-authority.md). No prior records replaced.
+
+## Sources and legal predicates
+
+- [34 CFR 682.406(a)(3), (5)–(10), (b)–(d)](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-682/subpart-D/section-682.406), eCFR displayed Title 34 vintage December 8, 2026, last section amendment listed November 1, 2013. [Cornell reproduction](https://www.law.cornell.edu/cfr/text/34/682.406) independently agrees. Distinguish 90-day lender filing from default; 60-day documented resubmission following a return solely for documentation; separate 30-day post-return interest coverage restriction; 90-day agency disposition from filing or applicable additional documentation, with 60-day interest coverage limit from original filing; and 30-day agency reimbursement request following claim payment. These clocks have different actors and triggers. The Secretary may waive refusal/recoupment under (b); Appendix D describes policy for due diligence and timely filing violations. Subsection (c) separately provides a subsequent court-determined unenforceability recoupment branch for missing MPN confirmation evidence; (d) bars payment in the specified improper-inducement branch. No underlying violation inferred.
+- [34 CFR part 682 Appendix D](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-682/appendix-Appendix%20D%20to%20Part%20682), Bulletin 88-G-138, I.B.1–4,7 and I.C/I.E; eCFR displayed November 12, 2026 title vintage, corroborated by [official 2025 CFR edition, pp.220–221](https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol4/xhtml/CFR-2025-title34-vol4.html), I.B.7. December 8 point-in-time URL failed; exact later availability and source-byte fingerprints not recovered. For a qualifying cure under I.C or I.E, the interest accruing during the specified unexcused-violation-to-reinstatement interval is ineligible for federal reimbursement even if capitalized into the loan. A subsequent reinsurance claim must exclude that capitalized component. Not all cures restore coverage. Scope, historical date limitations and three-year window for loss of reinsurance on or after December 1, 1992 under I.B.4 matter; strict enforcement discretion under I.B.2 remains. Billing resumption under I.B.1 does not restore reimbursement for the excluded interval. Do not generalize this historical policy to Direct Loans, every FFEL loan, or a specific VFA absent operative instruments.
+- [34 CFR 682.404(a)(1)(i), (a)(2)(i), (b)](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-682/subpart-D/section-682.404), displayed December 8, 2026 title vintage; [Cornell reproduction](https://www.law.cornell.edu/cfr/text/34/682.404) agrees. Ordinary 95% reinsurance loss rate for first disbursement on or after October 1, 1998 is conditional on exclusions and reduction tiers; the definition of losses nets specified post-default borrower-originated payments before ED reimbursement. The rate does not describe the lender's guarantee, an actual VFA claim rate, security haircut or Basel weight.
+
+## Exact synthetic control
+
+Assume a qualifying reinstated cure, $10,000 prior principal, $300 capitalized excluded-period interest and $200 otherwise eligible accrued interest. Assume guarantor paid the full modeled gross claim, no intervening payments, no other deductions, ordinary 95% reinsurance branch applicable. Illustrative amounts only. Borrower accounting and claim enforceability require their own authority.
+
+| Variable | USD |
+|---|---:|
+| Principal including excluded capitalized interest | 10,300 |
+| Gross modeled payment by guarantor | 10,500 |
+| Reinsurance calculation base after Appendix D exclusion | 10,200 |
+| Modeled federal reimbursement at 95% | 9,690 |
+| Incorrect modeled reimbursement ignoring exclusion | 9,975 |
+| Incremental federal reimbursement difference | 285 |
+
+The $300 excluded base is not the $285 hypothetical federal reimbursement difference. Neither is an observed loss or a borrower refund. In this fixture the gross payment less correct federal reimbursement is $810 (versus $525 without exclusion); do not assign ultimate incidence without guarantee, indemnity, servicing and actual remittance records.
+
+```js
+const P=10000,I=300,J=200,rate=95,gross=P+I+J,baseClaim=gross-I,correct=baseClaim*rate/100,naive=gross*rate/100;
+const checks=[P+I===10300,gross===10500,baseClaim===10200,correct===9690,naive===9975,naive-correct===285,gross-correct===810,gross-naive===525,810-525===285,correct+810===gross];
+if(!checks.every(Boolean))throw Error("fixture");
+```
+
+Ten deterministic assertions executed and passed. All arithmetic exact whole dollars for this fixture. Original source amounts not changed; actual affected population, excluded accrual, claim, reimbursements, correction, facility and security exposure remain null.
+
+## Accountability and missing records
+
+GH83/Î_N: retain original principal, dated interest accrual, excluded-interest tag through capitalization and subsequent claim calculation. HM87 pp.312–313/JM76 Figs.2/4: an apparently restored coverage indicator does not identify reimbursable amounts. HPK–GER, rights-first Delta Bingo and Round 7: preserve dated entitlement, collection and payment history, violation and cure evidence, guarantor acceptance, ED recognition/waiver, loan owner and actual disbursement/remittance, claim-level deduction, any indemnity or reimbursement and subsequent correction; no backdating, no market gamma from the regulatory gate. The SLM servicing contract's reimbursement of capitalized interest upon later default when unpaid by guarantor is a separate possible allocation branch, not proof that Appendix D applies to that trust or that an amount is due. No CUSIP attribution or blanket exposure. ED/FSA and OIG oversight: obtain actual applicable guarantee/VFA and waiver authority, prior and corrected claim forms, interest-vintage ledger and actual remittances, enforceability and any contractual recourse record. SEC disclosure review only after asset/representation and materiality mapping; scienter, standing, reliance, loss causation and consumer/contract elements not established. No allegation or external action.
+
+Coverage: README, major-answers and corrections, both spot files, evidence directory and related evidence, recent commits and main head inspected. Supreme Court December 11 orders visually checked: unrelated TPS stay and previously recorded HISA grant among matters; no fresh student-loan order identified. Havens Justia docket remains November 18; targeted circuit/SG, FSA, issuer, OIG/GAO, advocacy and six-state AG searches did not establish additional urgent disposition. FSA What's New through December 11 checked. Actual SLM 2006-7 A-6C settlement unrecovered; December 7 SEC notice is intent only. Direct dockets and enforcement coverage incomplete. [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) December 10 4.93%, December 11 update 15:16 CST, next release December 14; [Board H.15](https://www.federalreserve.gov/releases/h15/) confirms release/observation. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) separately checked; attempted numerical workbook retrieval failed, observation/release null. No spot changes or independent-task changes.
