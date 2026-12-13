@@ -1,0 +1,34 @@
+# RAP — borrower-level principal matching and qualifying-month separation
+
+Reviewed 2026-12-13; historical regulatory crosswalk, not new rulemaking or account findings. Base 1a6f0426846c12a557d57f3836c7272bd55f79a4. Supplements [SAVE notice and PSLF remedy](2026-12-07-save-notice-pslf-remedy-bridge.md) and [IBR implementation](2026-12-08-ibr-change-request-implementation-bridge.md). No prior data overwritten.
+
+## Operative predicates and vintages
+
+- [20 USC 1087e(q)(1)(A–C), (2)(A–B), (4)(B)](https://uscode.house.gov/us/usc/t20/s1087e/): RAP begins July 1, 2026; payment is defined across RAP loans of a borrower; interest, fees and then principal are the payment ordering. Monthly unpaid interest is not charged when the applicable on-time payment is insufficient. The principal match is borrower-wide, not $50 per loan: the lesser of $50 or the monthly payment, less the amount applied to principal, subject to the on-time and no-deferment/forbearance conditions. The minimum payment is ordinarily $10, with a smaller final-payment exception. No universal $50 reduction for a $10 payment.
+- [Final rule 91 FR 23768, May 1, 2026, document 2026-08556](https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08556.htm), especially 23894, 34 CFR 685.209(o)(2)–(3), and (h)(4), (j): defines on-time receipt after prior due date and no later than current due date; future-paid installments can count as qualifying monthly payments under (k)(8)(C) and toward the PSLF payment criterion under 685.219(c)(2) while months without a due date do not receive principal/interest subsidies. Employment and other PSLF predicates still apply. Electronic payment election not to advance the due date and disclosure of consequences are expressly specified. Accrued interest charged in a nonsubsidized period is not automatically capitalized; (j) references 685.202(b). See also preamble 23843 and [January 30 proposed rule, 91 FR 4254, document 2026-01912, p.4289](https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01912.htm) for the due-date rationale. Proposal is historical context, not the operative rule. Statutory start, rule publication, actual receipt, payment application, servicing release and source availability remain distinct.
+- [MOHELA payment application](https://mohela.studentaid.gov/DL/resourceCenter/HowPaymentsAreApplied.aspx), Additional Payments & Paying Ahead and Payment Matching sections, independently corroborates current-month versus future-month subsidy distinction and borrower-wide match; its Auto Pay section indicates automatic drafts may continue in paid-ahead status. [Edfinancial RAP](https://edfinancial.studentaid.gov/income-driven-repaymentinformation-center/rap), Matching Principal Payment and Interest Subsidy, corroborates the payment-dependent cap. [CRS IF13075](https://www.everycrsreport.com/reports/IF13075.html), comparison table, independently summarizes the statutory match. Servicer pages are undated as retrieved Dec 13; not proof of implementation or borrower notice. First availability and original byte hashes not recovered.
+
+## Reproducible synthetic controls
+
+Assume known eligibility, full on-time monthly payment, sufficient principal, no deferment/forbearance, no fees or prior unpaid interest. Two RAP loans each receive $60, of which $20 reduces principal. Correct borrower-wide match = $10 (total payment $120, principal $40); total principal reduction $50. An erroneous per-loan application would yield $30 twice, or $60 match, a $50 difference. This is a falsification fixture only, not observed error or loss. A separate $10 full payment and $100 current interest yields $90 uncharged interest and $10 principal match, not $50. These are different benefit objects, not cash refunds. No allocation of the match among loans is assumed.
+
+A future installment credited under (o)(3)(ii) can count toward the payment criterion without a subsidy for a month with no due date; no assumption of an actual qualifying employment month, advance or cash posting. Keep future-credit coverage and subsidy eligibility separate rather than infer from a single repayment count.
+
+```js
+function match(p,b,g){return g===null?null:g?Math.max(0,Math.min(50,p)-b):0}
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const checks=[match(10,0,true)===10,match(120,40,true)===10,
+match(60,20,true)*2===60,match(60,20,true)*2-match(120,40,true)===50,
+match(120,50,true)===0,match(120,80,true)===0,
+match(120,40,false)===0,match(120,40,null)===null,
+sum([60,60])===120,sum([20,20])===40,100-10===90,40+10===50];
+if(!checks.every(Boolean))throw Error("fixture");
+```
+
+Twelve checks executed and passed. Gate g represents known satisfaction of the match predicates; false means a known disqualifying condition, not missing evidence. Synthetic inputs are whole dollars, not actual portfolio amounts.
+
+## Accountability
+
+HPK–GER / HM87 pp.312–313 / JM76 Figs.2/4: payment election and disclosure → dated due-date schedule and receipt → authorized servicing transition → allocation across eligible RAP loans → principal match, interest not charged, and qualifying-month record → reconciliation and any remedy. GH83/Î_N: retain accrued, charged, uncharged, paid and lawfully capitalized amounts separately; no inference of capitalization from accrual. Round 7: distinguish contemporaneous election from later correction; no backdating. No security/CUSIP, private refinance, guarantee, funding spread, market loss or actual federal subsidy cost inferred. Required next evidence: approved change request, actual versioned election UI and delivery logs, matched aggregate payment allocation, principal/interest subsidy postings, qualification counts and corrected transactions; all unknown. FSA contract oversight and OIG/GAO competence, no outreach. No allegation of failure.
+
+Coverage: current README, protocol and corrections, spot JSON/HTML, evidence inventory, recent commits and related evidence inspected. Targeted Supreme Court, Havens, Missouri, FSA, SEC, DOJ, OIG/GAO, advocacy and six-state searches did not verify a new urgent disposition. Not full docket or institutional coverage; Havens reproduced docket last retrieved Nov 18, A-6C auction outcome unrecovered (SEC 0001140361-26-047249 reports intentions). [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) Dec 10 4.93%, published Dec 11, displayed update 15:16 CST, next release Dec 14; [H.15](https://www.federalreserve.gov/releases/h15/) corroborates. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) checked separately; primary numerical release unrecovered. Secondary [yieldcurve.pro](https://www.yieldcurve.pro/premia/10-year) displays 239 bp as of Dec 11; unaccepted pending primary observation and availability confirmation. No spot updates or independent-task changes.
