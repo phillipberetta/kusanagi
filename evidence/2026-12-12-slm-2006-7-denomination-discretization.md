@@ -1,0 +1,43 @@
+# SLM 2006-7 — denomination, auction rounding and range-proof boundary
+
+Reviewed December 12, 2026; parent e35d94e8b92f29c8d3c078639beba5bd1caa3c73. Historical contract recovery and deterministic extension of [December 8 affiliate notice](2026-12-08-slm-2006-7-affiliate-auction.md) and [December 11 fixing vintage](2026-12-11-slm-2006-7-fixing-vintage-bridge.md). Not a new auction result, correction by issuer, or finding of misconduct.
+
+## Operative units
+
+- [Executed indenture Exhibit 4.4](https://www.sec.gov/Archives/edgar/data/1370218/000119312506173488/dex44.htm), accession 0001193125-06-173488, dated August 1, 2006, section 2.2 printed p.3 and Appendix A-2 definitions p.2: auction-rate notes have $50,000 authorized denomination and integer multiples. Appendix A-2 section 2.02(a)(ii)(B),(C),(G),(H),(J), pp.11–13: bid rates with more than three decimal places in percentage units round upward to the next 0.001 percentage point; uncovered existing-owner positions are deemed hold orders; an existing owner bidding for more is treated as potential owner for that bid; nonconforming buy bids are rejected and nonconforming existing-owner bids/sell orders become holds; submitted orders are irrevocable before deadline. Sections (iii)(A)–(C), (iv)(A)(5),(C)–(E), pp.13–17: distinguish available notes, sufficient bids, all-hold, cap and discretionary allocation/rounding to authorized denominations. Section (v) determines delivery obligations after auction; (vii) restricts auctions in specified payment-default/funding conditions.
+- [Original prospectus supplement](https://www.sec.gov/Archives/edgar/data/949114/000119312506167086/d424b5.htm), accession 0001193125-06-167086, printed S-5, S-7–8, S-59–60: confirms denomination and separate principal-allocation/distribution timing. For principal redemption the administrator selects lots, with residual amount below a full lot retained for future distribution; this is not the auction agent's discretionary rounding of bids. Both public original instrument and offering disclosure agree on unit size; current conformed instrument remains unrecovered.
+- [December 7 event notice](https://www.sec.gov/Archives/edgar/data/1370218/000114036126047249/ef20087246_ex99-1.htm), [EDGAR index](https://www.sec.gov/Archives/edgar/data/1370218/000114036126047249/0001140361-26-047249-index.htm), accession 0001140361-26-047249, accepted Dec 7 17:47:49 displayed, filed Dec 8, exact first availability and holdings measurement date unknown. CUSIP 78443GAG0 A-6B: $27,050,000 outstanding, same reported affiliate holding; CUSIP 78443GAH8 A-6C: $27,050,000 outstanding, $27,000,000 affiliate holding. Scheduled Dec 9/11 auctions respectively. Affiliate buy intention for remaining A-6C, not evidence of actual orders or transfers.
+
+| Reported amount basis | Outstanding lots | Affiliate lots | Inferred other lots |
+|---|---:|---:|---:|
+| A-6B | 541 | 541 | 0 |
+| A-6C | 541 | 540 | 1 |
+
+Inferred quantity units under original contract, not registered/beneficial owner count or actual auction supply. A-6C reported outside principal is one minimum denomination (0.184843% of class). It need not be offered for sale. If both existing positions are entirely held or deemed held, all-hold branch applies; an affiliate buy bid cannot itself establish a transfer. If exactly one lot is sold and two potential buyers each bid for one lot at the clearing rate, under the sufficient-bids branch and assuming caps do not bind, the pro-rata intermediate allocation is $25,000 each; it is not an authorized denomination. Agent allocation under (iv)(D) must resolve this to permitted lots; no actual recipient or arbitrary fractional ownership is inferred. Auction supply, award, settlement, payment and subsequent ownership all remain null.
+
+## Price-grid control
+
+The prior conditional A-6C unrounded buy-bid expression was 5.55151% (Dec 10 released benchmark candidate, not actual fixing). Original Appendix A-2 section 2.02(a)(ii)(B) would round this bid upward to 5.552%, if that rule still governs and the expression were submitted. Difference 0.00049 percentage point = 0.049 bp. This is a bid normalization illustration, not final coupon rounding, cap determination, correction to original disclosure or measured cost. Exact current benchmark, bid order, cap and auction result remain unknown.
+
+## Mechanism and encoding — distinct domains
+
+[Milgrom, Putting Auction Theory to Work, 2000, JPE 108(2) 245–272](https://doi.org/10.1086/262118) publisher abstract and [Stanford publication record](https://www.gsb.stanford.edu/faculty-research/publications/putting-auction-theory-work-simultaneous-ascending-auction) verify bibliographic identity. Exact final journal pp.265–267 not recovered. Earlier version [World Bank WPS1986, September 1998](https://documents1.worldbank.org/curated/en/907601468761716209/pdf/multi_page.pdf), printed p.18, section 5, PDF page 22 (one-based), explicitly counts nonempty license packages as 2^|L|-1 and identifies elicitation/computation burden; printed pp.8 and 19 contrast finite price increments and discrete rounds with alternatives. Parsed text recovered; page-image requests failed, so no claim of verifying final journal pagination or exact typography. This is a spectrum-auction comparator, not the SLM contract or a claim that SLM uses a simultaneous ascending auction.
+
+[Bünz et al., Bulletproofs, 2018](https://cs.stanford.edu/people/dabo/pubs/abstracts/bulletproofs.html), authors' abstract: logarithmic proof size in bit length for committed-value range proof, linear generation and verification in bit length. Eight binary positions encode integers 0–255 (256 values); eight independently selectable distinct items have 255 nonempty subsets. These are different semantics even when the cardinality corresponds. At $50,000 per lot, an unsigned 8-bit quantity covers at most $12,750,000. The class's 541 lots require at least ten bits in a direct unsigned integer encoding; particular range-proof implementations may use a padded width. Neither the 8-bit bound nor the subset count is a contract term. An individual valid proof does not establish that aggregate quantities reconcile, claims are distinct/nonduplicated, prices use the authorized grid, rights are held, orders are contemporaneous or actual delivery occurred. No cryptographic implementation or proof generation claimed.
+
+HPK–GER / HM87 pp.312–313 / JM76 Figs.2/4: keep the quantity grid, price grid, choice architecture and actual control rights separate; BIC or sequential equilibrium is not established by a range proof. Rights-first Delta Bingo and Round 7: preserve original notice, dated authority, applicable caps, broker order, agent result, trustee delivery and actual settlement. GH83/Î_N capitalized borrower interest is not note lot quantity or note coupon; lawful contingent claims, market claims and operational payments remain separate. No inferred θ-stripping, γ allocation, scienter, loss, standing or universal portfolio rule. Small float may matter qualitatively to auction price discovery, but does not prove manipulation. SEC structured-finance disclosure and Delaware trust-contract analysis require the actual conformed documents and results. No external action.
+
+Reproduction (integer dollars and 0.00001 percentage-point units):
+```js
+const checks=[27050000/50000===541,27000000/50000===540,
+ (27050000-27000000)/50000===1,2**8-1===255,
+ 255*50000===12750000,Math.ceil(Math.log2(541+1))===10,
+ Math.ceil(555151/100)*100===555200,555200-555151===49,
+ 50000/2===25000,25000%50000!==0,540+1===541];
+if(!checks.every(Boolean))throw Error("fixture");
+```
+Eleven assertions passed. No application code changed.
+
+## Coverage
+
+README, major-answers/corrections, evidence inventory, recent main commits and both spot files inspected. Targeted Havens, Missouri §1082, ED/FSA, DOJ, GAO, SEC, PPSL and six state AG searches did not establish an additional urgent student-loan development; sparse search returns, not full docket or enforcement coverage. Supreme Court Dec 11 order image confirms HISA cert grant already in [private nondelegation record](2026-12-12-private-nondelegation-vfa-notice.md); second Dec 11 order link inaccessible, scope unrecovered. No repeat event notification. SLM A-6C outcome still unrecovered. [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) confirms Dec 10 4.93%, updated Dec 11 15:16 CST, next release Dec 14. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) checked separately, no primary numerical vintage recovered; third-party as-of figure not accepted. No spot change. Original source bytes/hashes and actual auction-agent records unrecovered. No private records or independent task changes.
