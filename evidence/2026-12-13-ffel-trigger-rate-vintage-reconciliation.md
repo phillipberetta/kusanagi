@@ -1,0 +1,47 @@
+# FFEL reinsurance trigger reports — rate-vintage and state-guarantor reconciliation
+
+Reviewed 2026-12-13; historical recovery, not a newly occurring claim or collection event. Parent 210205e1511bb5eb9cf848dc74911ba8154ed1a9. Extends [GAFR compensation reconciliation](2026-12-07-ecmc-gafr-compensation-reconciliation.md) and clarifies scope of [conditional cured-claim 95% fixture](2026-12-13-ffel-cured-claim-capitalization-exclusion.md); prior arithmetic retained.
+
+## Operative rate versus regulatory text
+
+[20 USC 1078(c)(1)(A)–(C), amendment note for 2015](https://uscode.house.gov/us/usc/119-118/t20/s1078/): Pub. L. 114-113 div. H title III §311, December 18, 2015, 129 Stat. 2638, changed ordinary federal reimbursement from 95% to 100%, subject to applicable exceptions. [FSA GAFR Guide](https://fsapartners.ed.gov/sites/default/files/2024-12/GAFRGuide.pdf), visually inspected printed pp.13–15: November 2026 pp.13–14 explicitly confirm higher rate for new default claims beginning December 2015 GAFR and original reinsurance rate for supplemental claims on previously paid defaults; p.15 is visibly marked November 2024 and refers to earlier VFA §10(c), not current §7(c). The mixed page vintages warrant retention, not a silent replacement. Exact guide release and page availability unknown. GA-to-lender insurance percentage and ED-to-GA reinsurance are different layers. For example, the guide's July 2006–June 2010 ordinary lender insurance illustration pays $970 on $1,000 and ED reimburses the $970, not $1,000. Nonreinsured GA interest remains excluded even if payable to lender.
+
+[34 CFR 682.404(a)–(c)](https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-682/subpart-D/section-682.404) and [official 2025 CFR](https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol4/xhtml/CFR-2025-title34-vol4-sec682-404.html) still display older vintage rates and 5%/9% thresholds; do not mechanically apply them in lieu of subsequent statute and operative waiver. [ECMC August 1, 2026 VFA](https://fsapartners.ed.gov/sites/default/files/2026-10/EducationalCreditManagementCorporation%28ECMC%29Redacted2026.pdf), printed p.3 §7(c) visually verified, expressly waives regulatory trigger reductions. Term contingent under §8, no later termination or actual claim record recovered. [FSA publications index](https://fsapartners.ed.gov/knowledge-center/topics/financial-partners/publications), August 5, 2026 heading: FY21–25 trigger reports will not be published because of successive waivers. GEN-21-03 (May 12, 2021, updated May 24) and GEN-22-16 (December 2, 2022) waiver sections corroborate historical mechanism. Not evidence of zero defaults or zero trigger values. FY26 observed rate and actual payment data unknown.
+
+Scope clarification to prior 95% fixture: keep $285 as the hypothetical difference at stipulated 95%, not current ordinary new-claim rate. Under otherwise identical synthetic assumptions and a qualifying 100% reimbursement branch, gross $10,500 less excluded $300 yields $10,200 reimbursement, not $10,500; difference $300. No actual claim or loss. No generic 95% haircut or market exposure.
+
+## Original historical reported USD, selected rows
+
+[2019 Trigger Report](https://fsapartners.ed.gov/sites/default/files/attachments/2020-09/TriggerReportFY2019.pdf), one page, as of September 30, 2019; exact publication/first availability not recovered. [2020 Trigger Report](https://fsapartners.ed.gov/sites/default/files/2021-11/TriggerReport2020.pdf), one page, as of September 30, 2020, index dates November 5, 2021. Both images and extracted tables inspected. D is displayed loans in repayment, P dollars paid, F refund applied, R rehab applied, B trigger basis; rate in basis points (original percentage converted exactly). The grand total rate/requests-percentage cells are visually unpopulated/blocked; extracted hidden numbers are not accepted as displayed observations. No assumption that aggregate of agency percentages is a valid rate.
+
+| FY | GA code | D | P | F | R | B | Rate bp |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 2019 | 712 | 454833470 | 40533456 | 889910 | 7419262 | 35657754 | 784 |
+| 2020 | 712 | 217503655 | 34543169 | 1195177 | 3247678 | 28887923 | 1328 |
+| 2019 | 729 | 1098362339 | 47164409 | 1131159 | 31567063 | 14466188 | 132 |
+| 2020 | 729 | 924728078 | 22627831 | 813687 | 24951488 | -3137343 | -34 |
+| 2019 | 731 | 3251499490 | 151145519 | 16620 | 54710734 | 96418165 | 297 |
+| 2020 | 731 | 2696376474 | 91507238 | 6608 | 40899762 | 50600869 | 188 |
+| 2019 | 755 | 22035509563 | 2016200521 | 509055 | 1041813311 | 973878155 | 442 |
+| 2020 | 755 | 54118679304 | 1828747153 | 477526 | 1073288807 | 754980820 | 140 |
+| 2019 | 951 | 18428396846 | 818931760 | 294201 | 599606889 | 219030670 | 119 |
+| 2020 | 951 | 15820845513 | 655419701 | 260871 | 452531954 | 202626876 | 128 |
+
+The empirical comparator P−F−R (not asserted as a complete legal or accounting formula) agrees within $1 for the eight selected non-Florida rows. Florida code 712 has displayed basis exceeding the comparator by $3,433,470 in FY19 and below it by $1,212,391 in FY20. Grand-total comparator residuals are respectively $3,433,471 and −$1,212,391 using original published totals (FY19 P 5,263,353,989; F 70,466,198; R 2,930,319,527; B 2,266,001,735; FY20 P 4,219,126,106; F 65,881,776; R 2,535,319,023; B 1,616,712,916). These are overlapping reconciliation observations, not additive losses. All selected published rates reproduce from B/D at displayed precision, including negative Missouri FY20. Florida's displayed rates are 7.84% and 13.28%; comparator rates would be about 7.08% and 13.84%, respectively. Neither comparator changes the year-end threshold band; no contemporaneous crossing date or applied claim rate inferred. Potential omitted adjustments, statutory exclusions, timing, population, data or reporting errors remain competing explanations. No correction to original B or claim of fraud.
+
+Footnotes 4–5 of both reports designate Kansas, Iowa and Arkansas under Ascendium (755) and South Carolina under ECMC (951); Missouri 729 and Nebraska 731 have separate agency rows. State-specific values not identifiable from aggregated agency rows. [ECMC lender update](https://www.ecmc.org/lenders/updates-to-services-and-processes) describes later Florida (April 1, 2026) and Ascendium (August 1, 2026) portfolio designations; it corroborates changes in institutional perimeter, not completion of each asset's transfer or assumption of historical liability. Do not assign current code 951 to historical 712/755. Original claim owner, recourse, remittance and security mapping unknown.
+
+## Reproduction (whole dollars; no null imputation)
+
+```js
+const rows=[[2019,712,454833470,40533456,889910,7419262,35657754,784],[2020,712,217503655,34543169,1195177,3247678,28887923,1328],[2019,729,1098362339,47164409,1131159,31567063,14466188,132],[2020,729,924728078,22627831,813687,24951488,-3137343,-34],[2019,731,3251499490,151145519,16620,54710734,96418165,297],[2020,731,2696376474,91507238,6608,40899762,50600869,188],[2019,755,22035509563,2016200521,509055,1041813311,973878155,442],[2020,755,54118679304,1828747153,477526,1073288807,754980820,140],[2019,951,18428396846,818931760,294201,599606889,219030670,119],[2020,951,15820845513,655419701,260871,452531954,202626876,128]];
+const expected=[3433470,-1212391,1,1,0,1,0,0,0,0];
+const tests=rows.flatMap(([y,c,d,p,f,r,b,t],i)=>[b-(p-f-r)===expected[i],Math.round(b/d*10000)===t]);
+tests.push(2266001735-(5263353989-70466198-2930319527)===3433471,1616712916-(4219126106-65881776-2535319023)===-1212391,10500-300===10200,10500-10200===300,10500*95/100-10200*95/100===285);
+if(!tests.every(Boolean))throw Error("fixture");
+```
+25 assertions executed and passed. Original report values kept; comparator is inferred. No code changes.
+
+HPK–GER, HM87 pp.312–313/JM76 Figs.2/4, GH83/Î_N: separate rights and actual borrower payments/refunds, eligible claim base, applicable federal reimbursement rate, guarantee, agency fiscal-year trigger and assignment. Round 7 no-backdating, rights-first Delta Bingo. Next gates: contemporaneous FMS/GAFR formula and adjustment ledger for 712, actual chronological reimbursement records, waiver and transfer instruments, signed claim vintage and remittances. ED/FSA financial oversight and OIG, with Florida OSFA historical accounting and ECMC successor operational records, are distinct review lanes. No CUSIP mapping, borrower injury, securities loss, scienter or other legal elements established. No external enforcement action.
+
+Coverage: inspected README, major-answers corrections, evidence directory and related records, spot JSON/HTML and recent commits. Targeted federal docket, DOJ/SG, FSA, SEC, OIG/GAO, advocacy and six-state institutional searches yielded no independently verified urgent new disposition; direct docket and enforcement coverage incomplete. Havens reproduced docket still November 18, FSA index latest December 11 already covered. OIG report landing and Oversight.gov direct render unavailable; previously recorded SAR93 metadata reappeared, not fresh event. A-6C actual settlement unrecovered. [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) Dec 10 4.93%, Dec 11 15:16 CST update, next Dec 14. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) checked separately, primary numerical observation and release unrecovered; null remains. No spot input changed, no independent-task changes, no source byte fingerprints.
