@@ -1,0 +1,35 @@
+# Jefferson Capital — reported closing, contractual timing and ownership reconciliation
+
+Review 2026-12-14. Append-only follow-up to [conditional equity/collection bridge](2026-12-14-jefferson-capital-cert-and-equity-bridge.md), commit c1627c9a289e259ae301ff0b6ecf4eb044a78a13. Historical discovery, not a Dec 14 transaction or fresh enforcement finding. Common stock Nasdaq JCAP, issuer CIK 2046042; no mapping to a student-loan security.
+
+## Chronology and original values
+
+- [Dec 3 8-K, accession 0001104659-26-134372, Item 1.01](https://www.sec.gov/Archives/edgar/data/2046042/000110465926134372/tm2631062d2_8k.htm): agreement dated Dec 2; expected closing Dec 4, subject to conditions. [Executed Exhibit 1.1](https://www.sec.gov/Archives/edgar/data/2046042/000110465926134372/tm2631062d2_ex1-1.htm), §§2(b), 2(e)–(f), printed pp. 16–17: scheduled Dec 4 delivery against immediately available funds, with contemplated postponements. §§6(d)–(i), (n)–(p), pp. 26–27: closing-date opinions, certificates, auditor bring-down comfort with procedure date no more than three business days before closing, and substantially concurrent issuer repurchase as a closing condition. §11 allows a limited postponement in the specified underwriter-default circumstances; §20 similarly addresses seller failure. No evidence that either contingency occurred.
+- [Dec 3 424B7, accession 0001104659-26-134360, cover, S-9–10, S-18](https://www.sec.gov/Archives/edgar/data/2046042/000110465926134360/tm2631062-3_424b7.htm): forecast 32,721,807 institutional seller shares before, 26,721,807 after base sale; 60,595,658 projected outstanding after issuer repurchase. Offering price $19.25; seller receives $18.48 per share before expenses; issuer has no secondary proceeds.
+- [Dec 8 Form 4, accession 0001193125-26-491285, box 3, Table I, footnotes 1–2](https://www.sec.gov/Archives/edgar/data/2046042/000119312526491285/xslF345X06/ownership.xml): box 3 retains Dec 4 as earliest transaction date, but the sale row records Dec 8, 6,000,000 shares disposed at $18.48, with 26,721,808 after. Footnote 1 expressly identifies Dec 8 as the secondary offering's closing date. Footnote 2 attributes the holdings directly to JCF IV JCAP Holding L.P. even though the joint filing's row is coded I. Do not multiply holdings across reporting entities. [Independent reproduction](https://www.publicnow.com/view/619B310CBAC6E4E46ECF50CD6915B402075E5AA4) agrees on closing footnote and signed date; [Cite Filings](https://citefilings.com/companies/JCAP/filings/0001193125-26-491285) agrees on date, quantity and remaining shares; issuer [filing index](https://investors.jcap.com/financial-information/sec-filings) search excerpt agrees on filing date (direct page fetch failed). These are reproductions, not independent settlement ledgers. EDGAR acceptance timestamp and first availability not recovered.
+
+## Reconciliation and limits
+
+Reported seller closing is now supported, four calendar days after forecast. Box 3 vs Table I and footnote 1 remain unreconciled; no silent correction. Contract expressly contemplates rescheduling, and a difference from an expected date is not evidence of breach. Obtain any postponement notice, waiver/amendment and dated closing deliverables before attributing cause. The one-share difference from the prospectus projection is quantitatively negligible (both yield 44.1% on the projected post-repurchase denominator); updated underlying register and actual outstanding denominator not recovered. A changed holding or clerical error are possible, not established. No misstatement materiality, scienter, reliance, loss causation or investor injury established.
+
+Seller sale consideration implied by reported quantity and price = $110,880,000; bank wire and actual receipt unrecovered. Issuer repurchase is an express concurrent closing condition, providing strong indirect support, but actual $18,480,000 remittance, DTC delivery/retirement, cash/revolver split and any waiver remain unverified. The 900,000-share option exercise is not established. No change to borrower entitlement, collection authority, student-only ERC, GH83/Î_N or security-specific recourse. The issuer and seller cash flows are separate; no double counting.
+
+[Prospectus governance disclosures](https://www.sec.gov/Archives/edgar/data/2046042/000110465926134360/tm2631062-3_424b7.htm), corporate governance/controlled company discussion, and [Nasdaq FAQ 112](https://listingcenter.nasdaq.com/Material_Search.aspx?cid=108&mcd=LQ): if controlled-company status ceased Dec 8, 90-day phase-in date calculates to March 8, 2027, rather than March 4 from the prior expected date. This remains conditional on the actual cessation date, not a verified deadline or noncompliance finding. Obtain current voting denominator, repurchase confirmation, governance certification and board/committee records. SEC/Nasdaq corporate disclosure and listing competence distinct from CFPB collection oversight; no external action.
+
+## Reproduction
+
+```js
+const checks=[6000000*1848===11088000000,26721808-26721807===1,
+32721807-6000000===26721807,26721808+6000000===32721808,
+(Date.parse("2026-12-08")-Date.parse("2026-12-04"))/86400000===4,
+Math.round(1000*26721808/60595658)===441,
+Math.round(1000*26721807/60595658)===441,1000000*1848===1848000000,
+new Date(Date.parse("2026-12-08")+90*86400000).toISOString().slice(0,10)==="2027-03-08"];
+if(!checks.every(Boolean))throw Error("check failed");
+```
+
+Nine deterministic checks passed in this review. HM87 pp.312–313/JM76 Figs.2/4: report of completion, actual payment and closing-date information quality differ; dated bring-down requirement creates an explicit independent observability gate. Round 7: no backdating of strike, closing or knowledge. Rights-first Delta Bingo: no inference from equity disposition to borrower remedy. Unknown branches retained.
+
+## Coverage
+
+README, major-answers and correction ledger, evidence listing, recent commits, prior record and spot files inspected. Targeted searches for Havens, Missouri, professional degree, SCOTUS orders, ED/FSA, SEC, DOJ, advocacy and the six state AG domains; no additional urgent disposition recovered; complete live dockets, state records, OIG/GAO and circuit coverage not established. [FSA GENERAL-26-77](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-08/december-2026-fsa-training-conference-full-agenda-now-available) and [Dec 14–16 agenda](https://fsapartners.ed.gov/training/federal-student-aid-fsa-training-conference/program/agenda): future recording source for policy implementation (GS05), default management (GS07) and defaulted-loan support (BO03); agenda not proof of instruction or performance. [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) still displays Dec 10 4.93%, Dec 11 15:16 CST update, next release Dec 14; no new observation. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) reached separately; numerical release unrecovered. Spot files unchanged, no forward fill. No other tasks modified.
