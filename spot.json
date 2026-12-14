@@ -1,26 +1,26 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-14",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 4.93,
+      "value": 4.88,
       "unit": "percent",
-      "observed": "2026-12-10",
-      "published": "2026-12-11",
+      "observed": "2026-12-11",
+      "published": "2026-12-14",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED displayed Dec 11 update at 3:16 PM CST (21:16 UTC); Board H.15 release dated Dec 11, nominal Treasury constant maturities 10-year row, confirms 4.93% for Dec 10 versus 4.92% Dec 9 (+1 bp). Exact first availability not independently established. Daily release, not intraday quote or borrower rate."
+      "note": "FRED displayed Dec 14 update at 3:16 PM CST (21:16 UTC); Board H.15 Dec 14 release, nominal Treasury constant maturities 10-year row, independently retrieved and agrees. Dec 10 4.93% to Dec 11 4.88% (-5 bp). Exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 4.88,
+      "value": 4.86,
       "unit": "percent",
-      "observed": "2026-12-11",
-      "published": "2026-12-11",
+      "observed": "2026-12-14",
+      "published": "2026-12-14",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=22&type=daily_treasury_yield_curve",
-      "note": "Dec 11 indexed Treasury December table: 10 Yr 4.88%, prior Dec 10 4.93% (-5 bp), displayed publication metadata 20:46 UTC (14:46 CST). Treasury homepage Data Center indexed snapshot agrees; direct rendered table and XML not recovered. Exact first availability unverified. DGS10 separately remains Dec 10 at 4.93% in Dec 11 release. Daily indicative par curve, not executable quote or borrower rate."
+      "note": "Two indexed Treasury December table variants agree: Dec 14 10 Yr 4.86%, Dec 11 4.88% (-2 bp), displayed publication metadata 20:53 UTC. Direct page shell had no loaded data and XML inaccessible; no independent same-day confirmation or exact first availability. Indicative par curve, not executable quote or borrower rate."
     },
     {
       "id": "ACM10",
@@ -30,7 +30,7 @@
       "observed": null,
       "published": null,
       "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "note": "Model estimate; current numerical observation not recovered."
+      "note": "Model estimate; NY Fed landing page and indexed method description checked Dec 14; latest numerical observation, workbook vintage and release time not recovered."
     },
     {
       "id": "FACILITY-SPREAD",
