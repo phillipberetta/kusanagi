@@ -1,0 +1,33 @@
+# Missouri FFEL closeout — collection-payment transfer reconciliation
+Reviewed 2026-12-15. Historical recovery, not a new payment or enforcement event. Base 6f853e6fc6cfc98a696ba0ce9ea503ccae2b2d86. Extends [conversion/receipt reconciliation](2026-12-08-ecmc-conversion-receipt-reconciliation.md) and [ECMC lost-revenue receivables](2026-12-15-ecmc-lost-revenue-receivable-vintages.md). No prior source values overwritten.
+
+## State budget vintages
+[Missouri FY2026 Governor's recommended appropriations book](https://oa.mo.gov/sites/default/files/FY_2026_%20Dept_of_Higher_Education_and_Workforce_Development_Gov%20Rec_Appropriations_Book.pdf), printed pp.177,180 (PDF pp.183,186); [FY2027 department request](https://oa.mo.gov/sites/default/files/FY27%20DHEWD%20Appropriation%20Book.pdf), printed pp.184–185,188 (PDF pp.190–191,194). Budget unit 150055B, bill §03.120. Page images checked. Exact document publication and first availability dates unknown; FY26 book reports FY25 current-year data as of February 5, 2025; FY27 request shows FY25 actuals and FY26 current-year data as of August 31, 2025. [Missouri Senate FY2027 HB2003 budget notes](https://senate.mo.gov/26info/Comm/BudgetNotes/FY2027_BudgetNotes/HB%202003%20Dept%20of%20Higher%20Edu%20%26%20workforce%20dev%20%281of2%29.pdf), printed p.29 (PDF p.59, image checked), independently corroborates the reported FY25 transfer total, not an independent bank settlement measurement.
+
+| FY | Appropriation USD | Reported actual expenditure USD | Unexpended USD |
+|---|---:|---:|---:|
+| 2022 | 20000000 | 14597690 | 5402310 |
+| 2023 | 25000000 | 9071541 | 15928459 |
+| 2024 | 0 | 0 | 0 |
+| 2025 | 5000000 | 4423955 | 576045 |
+
+FY26 book p.177 prints N/A for FY25 aggregate expenditure and unexpended fields, while p.180 reports 4,423,955 in the appropriated-transfer-out account as of Feb 5. Preserve both originals; not a zero and not a contradiction requiring silent substitution. FY27 p.185 subsequently reports the same total as FY25 actual. Both books' financial-history notes separately report a completed FY25 remaining-funds transfer of $4,247,620.18. FY27 p.184 describes the FY25 transfer as lost-collection revenue for Q3 2022 based on the ECMC servicer methodology under GEN-21-03, and reports removal of $5m transfer authority. Distinguish Q3 2022 measurement, FY25 reported transfer, and FY27 budget presentation. No exact payment date, destination transaction ID or federal settlement independently recovered.
+
+The FY25 expenditure total exceeds the specifically described remaining-funds transfer by $176,334.82 at displayed precision. This is an unreconciled scope bridge, not a demonstrated accounting error: additional transfer items, timing, classifications or a reporting correction may explain it. $576,045 unexpended authority is not cash on hand. No reason to add the described transfer to the aggregate transfer total or to ECMC's separate corporate reimbursement. FY22/23/25 aggregate expenditures sum to $28,093,186, solely a sum of this budget line across years, not borrower refunds or loss.
+
+## Guarantee / authorization context
+[Missouri FY23 Single Audit 2024-063, September 2024, note 6 pp.29–30](https://auditor.mo.gov/AuditReport/ViewReport?report=2024063) images checked, independently confirms previously recorded original principal outstanding $524,732,720 as of Sep 30 2022 and defaulted balance including accrued interest $178,847,367 transferred in connection with the Oct 1 guarantor exit. These are different bases and not transfer consideration. [June 16 2020 FAQ](https://www.ecmc.org/media/pwkdlymj/missouri-newsbreak-faq.pdf) pp.1–2 (images checked) describes third-party servicing with guarantor code 729 unchanged, claims redirected July 20 and held pending cutover. [July 15 2022 joint notice](https://www.ecmc.org/media/t1zd1rqo/mdhewd-ecmc-transition-announcement.pdf) p.1 and [Aug 15 2022 FAQ](https://www.ecmc.org/media/fmhatsyr/mdhewd-newsbreak-faq.pdf) pp.1–3 (images checked) distinguish Oct 1 guarantor change to 951, continuous claim processing representation and planned assignment notices for existing bankruptcy claims. Do not equate operational continuity promises with observed performance. [34 CFR 682.401(b)(8)–(9)](https://www.law.cornell.edu/cfr/text/34/682.401) distinguishes loan assignment and guarantee transfer; ordinary guarantee transfer requires specified approvals, subject to applicable exceptions/authority. The notices report ED direction/approval; original approval, applicable contemporaneous agreement and holder approvals or other authority unrecovered.
+
+## Reproduction
+```js
+const checks=[20000000-14597690===5402310,
+25000000-9071541===15928459,5000000-4423955===576045,
+442395500-424762018===17633482,
+14597690+9071541+4423955===28093186];
+if(!checks.every(Boolean))throw Error("reconciliation");
+```
+Five assertions executed and passed. Cents arithmetic treats the whole-dollar aggregate as displayed, not an exact underlying cent measurement.
+
+HPK–GER / HM87 pp.312–313 / JM76 Figs.2/4: separate counterfactual revenue calculation, state budget authorization, actual reported transfer, federal approval, recipient ledger and borrower remedy. Rights-first Delta Bingo: preserve actual refund, claim and cancellation performance separately. GH83/Î_N: no imputed capitalization; Round 7: no backdating knowledge. No inferred MOHELA obligation, security/CUSIP, borrower loss, fraud or violation. Materiality and legal elements require separate representations and evidence. Next gate: Missouri DHEWD/OA transaction ledger for unit 150055B, Federal Reserve Fund and operating fund counterpart entries, ED/FSA approval and final reconciliation under GEN-21-03, actual refund and claim completion. Missouri State Auditor and ED/FSA/OIG have distinct state fiscal and federal program oversight competence.
+
+Coverage: main head, README, major-answers/corrections, hourly protocol, evidence inventory and related entries, spot JSON/HTML and recent commit list inspected. Targeted Supreme Court order index (latest Dec 14), SAVE/Havens/Missouri, FSA, DOJ, OIG/GAO, SEC/SLM, advocacy and combined six-state searches yielded no additional verified urgent event; not full docket or state-by-state coverage. [FRED](https://fred.stlouisfed.org/series/DGS10) Dec 11 4.88%, updated Dec 14 15:16 CST; next release Dec 15, no newer value recovered. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) separately reached, latest numerical vintage and release unavailable. No spot change. Source byte fingerprints unavailable. No external action or changes to independent tasks.
