@@ -1,16 +1,16 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 4.86,
+      "value": 4.84,
       "unit": "percent",
-      "observed": "2026-12-14",
-      "published": "2026-12-15",
+      "observed": "2026-12-15",
+      "published": "2026-12-16",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED displayed Dec 15 update at 3:16 PM CST (21:16 UTC); Board H.15 Dec 15 release, nominal Treasury constant maturities 10-year row, separately retrieved and agrees. Dec 11 4.88% to Dec 14 4.86% (-2 bp). ALFRED release index still returned Dec 14 at review; exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
+      "note": "FRED displayed Dec 16 update at 3:16 PM CST (21:16 UTC); Board H.15 Dec 16 release, nominal Treasury constant maturities 10-year row, separately agrees. Dec 14 4.86% to Dec 15 4.84% (-2 bp). Exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
@@ -20,7 +20,7 @@
       "observed": "2026-12-15",
       "published": "2026-12-15",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?%3Bfield_tdr_date_value=2025&page=29&type=daily_treasury_yield_curve",
-      "note": "Indexed Treasury December table, Dec 15 10 Yr column 4.84%, Dec 14 4.86% (-2 bp); displayed Dec 15 publication 20:46 UTC. Annual index corroborates publication metadata; independent market report near 4.84% is a different measurement. Direct monthly shell and XML unavailable; exact CMT row not independently replicated and first availability unknown. Indicative par curve, not executable quote or borrower rate."
+      "note": "Indexed Treasury December table, Dec 15 10 Yr column 4.84%, Dec 14 4.86% (-2 bp); displayed Dec 15 publication 20:46 UTC. Annual index corroborates publication metadata; independent market report near 4.84% is a different measurement. Direct monthly shell and XML unavailable; exact CMT row not independently replicated and first availability unknown. Indicative par curve, not executable quote or borrower rate. Dec 16 review: Treasury home page Data Center independently retrieved with Dec 15 date and 4.84% 10-year value; Board H.15 Dec 16 agrees for same observation date. Not a facility spread. Dec 16 Treasury observation not recovered."
     },
     {
       "id": "ACM10",
@@ -30,7 +30,7 @@
       "observed": null,
       "published": null,
       "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "note": "Model estimate; NY Fed landing page and indexed method description checked Dec 14; latest numerical observation, workbook vintage and release time not recovered."
+      "note": "Model estimate; NY Fed landing page and daily ACMTermPremium.xls checked separately Dec 16; workbook inaccessible, latest numerical observation, workbook vintage and release time not recovered."
     },
     {
       "id": "FACILITY-SPREAD",
