@@ -1,0 +1,33 @@
+# Nebraska nursing faculty fund closure and surviving recourse provisions — reviewed 2026-12-15
+
+## Notice and distinct dates
+
+- Nebraska SOS [proposed rules docket](https://rules.nebraska.gov/docket), indexed row Title 183 chapter 6: notice received 2026-12-08; hearing 2027-01-14. Direct docket rendered a JavaScript shell, so use the independent [December 10 published notice reproduction](https://www.noticeregistry.com/nebraska/notice/public-hearing-lincoln-789635) and [DHHS hearing calendar](https://dhhs.ne.gov/Pages/Upcoming-Public-Hearings.aspx), heading January 14, 2027, as corroboration. Hearing 10 AM CST in Lincoln; written comments due no later than hearing day. First public availability not established; recovery December 15 is not a new rulemaking event. No final repeal order or regulatory effective date recovered.
+- DHHS proposes repealing all of 183 NAC 6 on the ground that LB1072 repealed §71-17,116. Its notice does not discuss surviving §§71-17,110, 111 and 114. This is a scope reconciliation, not a finding that the proposed repeal is unlawful.
+- [LB1072 enacted slip](https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB1072.pdf), p. 3 §22: Treasurer to transfer residual balance of Nursing Faculty Student Loan Cash Fund to General Fund before June 30, 2026, per DAS budget administrator. [Legislative actions](https://www.nebraskalegislature.gov/bills/view_actions.php?DocumentID=62666): passed April 1, approved April 7, 2026. [Final reading](https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Final/LB1072.pdf), pp. 8, 78, 170, §§22,157,242 corroborate. §157 narrows statutory citation range; §242 repeals §§71-17,112, 113, 116, not all of the Act. [Current DHHS statutory compilation](https://dhhs.ne.gov/licensure/Documents/Nursing-Nursing%20Faculty%20Student%20Loan%20Act.pdf), printed pp. 1–2, reports July 1, 2026 operative date for these changes and identifies prior 2025 LB376 §42 repeal of §71-17,115. The bill and compilation page images were inspected.
+
+## Cash versus claims
+
+| Object | Original record | Status |
+|---|---|---|
+| Historical issuance, 2006–2009 | 19 loans of $5,000, $95,000 total | Reported issuance, not 19 unique recipients or current principal |
+| Later issuance | None since 2009 as of Dec 31, 2024 letter | No extrapolation to 2026 |
+| Fund 22590 FY26 proposed transfer | $23,467* | Jan 30, 2026 revision 00 estimate based on Dec 31, 2025 cash balance |
+| Enacted transfer | Remaining balance before June 30, 2026 | Amount and posting date null |
+| Outstanding borrower principal, forgiveness, collections, refunds | null | No account or aggregate reconciliation recovered |
+
+Sources: [DHHS annual report dated Dec 31, 2024](https://nebraskalegislature.gov/FloorDocs/108/PDF/Agencies/Health_and_Human_Services__Department_of/129_20241125-164434.pdf), p. 1 (no authorized General Funds as of report); [Jan 30 fiscal note](https://www.nebraskalegislature.gov/FloorDocs/109/PDF/FN/LB1072_20260130-123803.pdf), pp. 1,4 (asterisk definition); [Mar 13 revision 01](https://www.nebraskalegislature.gov/FloorDocs/109/PDF/FN/LB1072_20260313-135031.pdf), p. 1 lists remaining balance rather than fixed dollar amount; [Mar 20 revision 02](https://www.nebraskalegislature.gov/FloorDocs/109/PDF/FN/LB1072_20260320-120055.pdf), pp. 1–2 is incremental amendment analysis, not settlement evidence. Fiscal note and annual report page images inspected. Do not subtract fiscal cash estimate from cumulative issuance or infer the difference as loss, collections or forgiveness.
+
+## Rights-first transition
+
+[§71-17,111](https://nebraskalegislature.gov/laws/statutes.php?statute=71-17,111)(3)–(7) remains in current codification: $5,000 annual/$15,000 aggregate, two years of full-time Nebraska nursing instruction for each $5,000 forgiven; pre-completion withdrawal exposes outstanding principal at 100%, post-completion failure to start/continue service at 125%, both with simple interest referencing prime less one percentage point on contract-signature date. Exact interest base and agreement terms must be recovered before calculating any account payment. Institutions may distribute as DHHS agents. [§71-17,114](https://nebraskalegislature.gov/laws/statutes.php?statute=71-17,114) still assigns tracking, collection and conditional tax notification to DHHS. This is a distinct state program, not a federal Grad PLUS or PSLF claim, CUSIP or private refinancing facility.
+
+Deterministic integer checks (Node/JS): 19*5000=95000; 3*5000=15000; 3*2=6 service years; 15000*125/100=18750 (hypothetical maximum principal component if all outstanding and applicable trigger, before interest; not an actual liability); UTC date differences Dec 8 to Jan 14 = 37 days and Dec 15 to Jan 14 = 30 days. All six passed at review.
+
+HM87/JM76: distinguish notice, appropriation, legal transfer authorization, treasury journal posting, contract-level milestone, discharge/recourse and administrative closure. A dormant origination lane is not proof that all prior claims are extinguished. No adverse inference or borrower injury established. No identified security or private credit exposure. The fund's elimination may be ordinary cleanup of dormant funding; statutory retention of tracking and forgiveness provisions makes explicit treatment of any residual claims relevant. Do not infer existing claims from the retained text alone.
+
+Next gates: final rule package and fiscal impact statement, actual fund 22590 transfer journal (both sides, date and amount), closing trial balance, aggregate open/closed loan ledger and treatment of future receipts, service verification and correction provisions for legacy agreements. DHHS rulemaking/loan administration; DAS/State Treasurer cash reconciliation; Nebraska legislative fiscal oversight. No external submission authorized.
+
+## Separate market provenance supplement
+
+The [ALFRED December 15 H.15 vintage](https://alfred.stlouisfed.org/release?rd=2026-12-15&rid=18), DGS10 row, now directly displays December 14 observation 4.86% and one new/revised observation. This supplements the earlier stale-index caveat in [Dec 15 REFORM rollover](2026-12-15-reform-nomination-and-dgs10-rollover.md); prior retrieval state remains valid for that earlier checkpoint. [FRED](https://fred.stlouisfed.org/series/DGS10) and [Board H.15](https://www.federalreserve.gov/releases/h15/) agree; FRED update Dec 15 3:16 PM CST, exact first availability still unknown. No value change. Separate [ACM landing page](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) reachable; workbook retrieval failed, no numeric substitution. Spot files unchanged; no intraday or facility-spread inference.
