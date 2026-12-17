@@ -15,12 +15,12 @@
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 4.9,
+      "value": 4.99,
       "unit": "percent",
-      "observed": "2026-12-16",
-      "published": "2026-12-16",
-      "source": "https://www.ustreas.gov/",
-      "note": "Treasury home Data Center, Daily Treasury Par Yield Curve CMT Rates, Dec 16 10 Year 4.90%; annual Treasury indexed release header displays Dec 16 20:54 UTC. Dec 15 4.84% to Dec 16 4.90% (+6 bp). RetailInterest dated table separately transcribes both rows; direct annual/monthly table shell and original bytes unavailable. Exact first availability unknown. DGS10 remains Dec 15 observation; different vintages, not facility spread. Indicative par curve, not executable quote or borrower rate. Dec 17 check: indexed homepage still Dec 16; direct homepage returned stale March 27 panel and monthly table returned loading shell. No Dec 17 Treasury observation recovered. Dec 16 DGS10 now matches Dec 16 CMT, with distinct release dates."
+      "observed": "2026-12-17",
+      "published": "2026-12-17",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+      "note": "Treasury indexed December table, Dec 17 row / 10 Yr 4.99%, Dec 16 4.90%; displayed publication Dec 17 20:50 UTC. Treasury homepage indexed panel agrees; RetailInterest Dec 17 table independently reproduces Treasury values (displayed check 5:40 PM ET). Direct Treasury table returned loading shell; original row bytes and exact first availability unknown. +9 bp from previous Treasury observation. DGS10 latest released observation remains Dec 16, 4.90%; different observation vintages, not facility spread. Indicative par curve, not executable quote, borrower rate or causal Treasury effect."
     },
     {
       "id": "ACM10",
