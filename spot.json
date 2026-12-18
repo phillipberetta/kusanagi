@@ -15,12 +15,12 @@
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 4.99,
+      "value": 4.98,
       "unit": "percent",
-      "observed": "2026-12-17",
-      "published": "2026-12-17",
+      "observed": "2026-12-18",
+      "published": "2026-12-18",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
-      "note": "Treasury indexed December table, Dec 17 row / 10 Yr 4.99%, Dec 16 4.90%; displayed publication Dec 17 20:50 UTC. Treasury homepage indexed panel agrees; RetailInterest Dec 17 table independently reproduces Treasury values (displayed check 5:40 PM ET). Direct Treasury table returned loading shell; original row bytes and exact first availability unknown. +9 bp from previous Treasury observation. Dec 18 H.15/FRED now matches Dec 17 observation (4.99%) with separate release date. Treasury homepage indexed panel still Dec 17; December 18 table retrieval returned loading shell, no new Treasury row recovered. Retained dated observation, not forward-filled. Neither series difference nor release lag is a facility spread. Indicative par curve, not executable quote, borrower rate or causal Treasury effect."
+      "note": "Treasury December table indexed row Dec 18 / 10 Yr 4.98%, Dec 17 4.99%; displayed release Dec 18 20:50 UTC. Treasury homepage indexed Data Center panel and independent distributor ARCANE (read Dec 18 4:30 PM ET) corroborate. Direct table rendered loading shell; original row bytes and exact first availability unknown. -1 bp from prior Treasury observation. H.15/FRED still Dec 17 observation, Dec 18 release; cross-date difference is not a facility spread. Daily indicative par curve, not intraday executable quote, borrower rate or causal Treasury effect."
     },
     {
       "id": "ACM10",
