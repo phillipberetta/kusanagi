@@ -1,16 +1,16 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-18",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 4.9,
+      "value": 4.99,
       "unit": "percent",
-      "observed": "2026-12-16",
-      "published": "2026-12-17",
+      "observed": "2026-12-17",
+      "published": "2026-12-18",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED displayed Dec 17 update at 3:16 PM CST (21:16 UTC); Board H.15 Dec 17 release, nominal Treasury constant maturities 10-year row, agrees. Dec 15 4.84% to Dec 16 4.90% (+6 bp). Exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
+      "note": "FRED displayed Dec 18 update at 3:16 PM CST (21:16 UTC); Board H.15 Dec 18 release, nominal Treasury constant maturities 10-year row, agrees. Dec 16 4.90% to Dec 17 4.99% (+9 bp). Exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
@@ -20,7 +20,7 @@
       "observed": "2026-12-17",
       "published": "2026-12-17",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
-      "note": "Treasury indexed December table, Dec 17 row / 10 Yr 4.99%, Dec 16 4.90%; displayed publication Dec 17 20:50 UTC. Treasury homepage indexed panel agrees; RetailInterest Dec 17 table independently reproduces Treasury values (displayed check 5:40 PM ET). Direct Treasury table returned loading shell; original row bytes and exact first availability unknown. +9 bp from previous Treasury observation. DGS10 latest released observation remains Dec 16, 4.90%; different observation vintages, not facility spread. Indicative par curve, not executable quote, borrower rate or causal Treasury effect."
+      "note": "Treasury indexed December table, Dec 17 row / 10 Yr 4.99%, Dec 16 4.90%; displayed publication Dec 17 20:50 UTC. Treasury homepage indexed panel agrees; RetailInterest Dec 17 table independently reproduces Treasury values (displayed check 5:40 PM ET). Direct Treasury table returned loading shell; original row bytes and exact first availability unknown. +9 bp from previous Treasury observation. Dec 18 H.15/FRED now matches Dec 17 observation (4.99%) with separate release date. Treasury homepage indexed panel still Dec 17; December 18 table retrieval returned loading shell, no new Treasury row recovered. Retained dated observation, not forward-filled. Neither series difference nor release lag is a facility spread. Indicative par curve, not executable quote, borrower rate or causal Treasury effect."
     },
     {
       "id": "ACM10",
@@ -30,7 +30,7 @@
       "observed": null,
       "published": null,
       "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "note": "Model estimate; NY Fed landing page and daily ACMTermPremium.xls checked separately Dec 17; workbook inaccessible, latest numerical observation, workbook vintage and release time not recovered."
+      "note": "Model estimate; NY Fed landing page and daily ACMTermPremium.xls separately checked Dec 18; landing page did not expose data, workbook inaccessible. Numerical observation, workbook vintage and release time not recovered. No secondary proxy substituted."
     },
     {
       "id": "FACILITY-SPREAD",
