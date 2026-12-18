@@ -1,0 +1,36 @@
+# SLM 2006-5 — guarantor concentration and narrative vintages
+
+Reviewed 2026-12-18. Historical recovery, not a new December transaction. Parent 4fdc9a56133979c621785e9a1074a0aa48159d94. Extends [2004-10 comparator](2026-12-17-slm-2004-10-guarantor-identifier-vintages.md) and [reserve provenance](2026-12-16-slm-ascendium-reserve-ratio-provenance.md). No earlier claims overwritten.
+
+## Source chronology
+
+- [July preliminary Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1358239/000114036126028542/ef20078005_ex99-1.htm), accession 0001140361-26-028542, Annex A-12 and A-13, May 31 statistical vintage; direct corresponding 8-K retrieval failed. [October 14 8-K](https://www.sec.gov/Archives/edgar/data/1358239/000114036126039581/ef20083685_8k.htm) Item 8.01 records administrator delivery to remarketing agents; [Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1358239/000114036126039581/ef20083685_ex99-1.htm), accession 0001140361-26-039581, Annex A-12/A-13/A-17 and cover, August 31 statistical vintage. Exact investor delivery, EDGAR first availability and source hashes unknown.
+- Independent institutional corroboration: [ECMC lender transition page](https://www.ecmc.org/lenders/updates-to-services-and-processes/), April 1 announcement and May 12 communication locators; [August 10 ECMC announcement](https://dev.www.ecmc.org/who-we-are/news/2026/ecmc-assumes-responsibility-for-loans-guaranteed-by-ascendium-education-solutions-inc/) reports effective August 1 guarantor designation. [FSA VFA registry](https://fsapartners.ed.gov/knowledge-center/topics/financial-partners/voluntary-flexible-agreements), last modified Oct 7, lists nine current signatories including ECMC, not Ascendium. These records do not establish loan-level assignment or claim settlement.
+- [October 21 8-K](https://www.sec.gov/Archives/edgar/data/1358239/000114036126040375/ef20084142_8k.htm), accession 0001140361-26-040375, Item 8.01, declares failed remarketing; required holder retention at October 26 reset, SOFR Rate plus 75 bp, next reset Jan 25, 2027. [June 20 2023 benchmark notice](https://images.navient.com/Investors/debtasset/Benchmark-Replacement-Legacy.pdf), PDF page 7 image checked, identifies A-6B 83149EAJ6 and A-6C 83149EAK3, adjusted 90-day Average SOFR. October cover displays $80,509,512.41 each, total $161,019,024.82 (cover rounded $161,019,025), not a new sale. Current actual payments and January outcome unknown.
+
+## Original table values (loan counts / signed USD / printed share)
+
+| Cutoff | Pool | ECMC | Great Lakes Higher Education Corporation | Florida OSFA |
+|---|---:|---:|---:|---:|
+| 2026-05-31 | 18,342 / 351,049,224 | 6,604 / 119,964,691 / 34.2% | 6,828 / 149,043,711 / 42.5% | 2 / -226 / * |
+| 2026-08-31 | 17,608 / 342,499,824 | 12,920 / 262,559,865 / 76.7% | 2 / -400 / * | 2 / -226 / * |
+
+Count sums agree; July disclosed balance rows reconcile exactly, October rows sum $1 above total, within rounding. Negative rows are marked with footnote defining strictly positive share below 0.05%; preserve original signs, counts and symbol. ECMC reported concentration increases 42.5 percentage points. ECMC balance increases $142,595,174, legacy Great Lakes decreases $149,044,111, combined signed decline $6,448,937, pool decline $8,549,400. Stock changes, not assignment principal, cash, loss, or proof of guarantee coverage for any particular loan.
+
+October A-13 still describes Ascendium in present-tense guarantor/continuing-responsibility terms despite the August 1 designation and current Annex A-12 distribution. A-17 ECMC reserve/assets narrative uses September and December 2019 observations; dated historical measures are not necessarily erroneous, but cannot establish post-transfer reserves or current guarantor capacity. Significant-guarantor information is expressly described as not independently audited or verified by the listed transaction parties. Possible explanations include inherited legacy guarantee obligations, unchanged template, reporting cutoff/mapping or remaining claim adjustments. No conclusion that text is materially false, or that residuals are errors, absent executed agreements and data lineage. Not evidence of fraud, scienter, reliance, purchase/sale, loss causation or borrower harm.
+
+## Reproduction
+
+```js
+// Each row: count and signed whole dollars, in original order.
+const m=[[2387,39828766],[26,426296],[6604,119964691],[2,-226],[6828,149043711],[271,3659100],[117,2332761],[92,1429567],[100,1937067],[475,7449890],[1440,24977601]],n=[[2284,38892121],[26,424849],[12920,262559865],[2,-226],[2,-400],[262,3529867],[107,2266534],[87,1378635],[96,1940363],[463,7229408],[1359,24278809]],sum=(x,i)=>x.reduce((s,v)=>s+v[i],0);
+const checks=[sum(m,0)===18342,sum(m,1)===351049224,sum(n,0)===17608,sum(n,1)-342499824===1,n[2][1]-m[2][1]===142595174,n[4][1]-m[4][1]===-149044111,n[2][1]+n[4][1]-m[2][1]-m[4][1]===-6448937,342499824-351049224===-8549400,Math.round(m[2][1]/351049224*1000)===342,Math.round(n[2][1]/342499824*1000)===767,n[3][1]===m[3][1],8050951241*2===16101902482];
+if(!checks.every(Boolean))throw Error("reconciliation");
+```
+Twelve assertions executed and passed. No application code changed.
+
+## Next evidence gate
+
+ED/FSA and OIG: executed transfer and guarantee agreements, cutoff and actual 755-to-951 mapping, legacy claim/refund reconciliation, current reserve and VFA compensation, dated written collection authorization, borrower-level notice and remedy. SEC/issuer/trustee: source-extract and current narrative review, actual investor dissemination/correction if any, actual tender/retention and distributions. Separate trust collateral, note obligations, guarantee, federal reinsurance, ownership and agency operating funds. No automatic finding of materiality from concentration alone; total mix includes transfer announcements, dated figures and disclaimers. HPK–GER / HM87 / JM76 / GH83/Î_N / rights-first Delta Bingo / Round 7: preserve lawful contingent claims, market claims and operational receipts separately, no imputed capitalization or retrospective authorization, theta uncertainty and gamma allocation distinct from operative law. Unknown actual performance remains null. No private records or external action.
+
+Coverage: README, major-answers corrections, spot JSON/HTML, evidence directory, related ECMC and SLM records and recent commits inspected. Targeted Supreme Court, circuit, Havens, Missouri, DOJ, ED/FSA, OIG/GAO, SEC, advocacy and individual six-state searches did not verify a further urgent change; not full docket or filing-index coverage. Havens direct RECAP inaccessible; November 18 order recovered via GovInfo. Maryland hearing and D.D.C. briefing close remain Dec 18 according to Oregon DOJ and NASFAA, previously recorded. Missouri Dec 16 order text unresolved. [FRED](https://fred.stlouisfed.org/graph/?g=1EcF8) confirms Dec 16 4.90%, Dec 17 15:16 CST update, [Board H.15](https://www.federalreserve.gov/releases/H15/default.htm) agrees. Treasury Dec 17 separate observation already recorded. [NY Fed ACM landing](https://www.newyorkfed.org/research/data-indicators/term-premia-tabs) and daily workbook independently attempted; workbook inaccessible, primary numeric vintage unknown. No spot change or independent monitoring changes.
