@@ -1,0 +1,43 @@
+# NAVRL 2025-C — AUP identification and exception-schedule completeness
+
+Reviewed December 19, 2026; base bc037eb61339e1a4eb3cbfc4883f1fac149c7af3. Historical discovery, not a new filing or rating event. Extends [NAVRL instruction vintages](2026-12-08-navrl-instruction-vintages.md), [first-sale clock](2026-12-14-navrl-first-sale-disclosure-clock.md) and [successor identity](2026-12-18-navient-successor-identity-aup-governance.md); no earlier record overwritten.
+
+## Original records and dates
+
+- [2025-C ABS-15G index, accession 0000929638-25-003707](https://www.sec.gov/Archives/edgar/data/2057701/000092963825003707/0000929638-25-003707-index.htm): filed October 1, 2025; accepted 16:43:03 as displayed. Three documents, including cover, Exhibit 99.1 and logo. [Signed cover](https://www.sec.gov/Archives/edgar/data/2057701/000092963825003707/navsl2025c_abs15g.htm), Item 2.01, identifies C and the October 1 report; Navient Refinance Funding LLC signs as securitizer.
+- [C Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/2057701/000092963825003707/exhibit99-1.htm), pp.1–5 and B-1–3: heading identifies series 2025-B, while first paragraph identifies C, cutoff September 1, tape delivery September 3, population 6,342 intended loans. Earnest delivered ID mapping September 11 on behalf of Responsible Party. Sample 332. Report dated October 1. Original heading and inferred C attribution retained separately.
+- [Complete submission text](https://www.sec.gov/Archives/edgar/data/2057701/000092963825003707/0000929638-25-003707.txt), sequence 2, retrieved lines 939 and 3716–3729: report p.4 refers to exceptions in Exhibit C; HTML and complete submission both end the report at B-3, immediately before the separate logo document. No C exception table recovered in either representation of this filing. The raw markup even contains a page-number reset for C. These are not independent measurements, but rule out a mere truncation of the rendered page in this retrieval. Unknown exception count, including possibility that no exceptions existed and reference was boilerplate; do not encode zero. No corrected exhibit recovered by targeted search. Original signed complete report and any separate or corrected delivery unknown.
+- [Actual B report, accession 0000929638-25-003279](https://www.sec.gov/Archives/edgar/data/2057701/000092963825003279/exhibit99-1.htm), pp.1,6, Exhibit C-1: cutoff July 28, delivery August 4, population 7,858, sample 333, report August 22. Two reported frequency exceptions, monthly tape versus biweekly source. [B cover](https://www.sec.gov/Archives/edgar/data/2057701/000092963825003279/navsl2025b_abs15g.htm) signed August 28. B's schedule cannot be substituted for C's.
+
+## Procedure and downstream boundary
+
+C Exhibit B specifies alternative indicators for monthly/biweekly frequency, OR-based active status, prioritized current principal comparisons then reconstruction including applicable fee/capitalized interest, retroprocessing, post-cutoff principal and payment history. The direct CARES principal fallback remains present. Term reconstruction divides days by 30.4375, with a one-month adjustment if cutoff exceeds due date. Report p.1 permits $1, two days for first payment date, one month for remaining term. These are reporting thresholds, not authority for account changes. Known conflicting frequency fields may meet both labels; actual selected route and dated posting remain unknown. P.5 states a 95% confidence/5% maximum estimated error-rate framework per attribute; it is not a legal compliance or collateral assurance opinion. Do not derive an observed rate for C from the absent schedule.
+
+[Issuer October 17, 2025 closing announcement](https://news.navient.com/news-releases/news-release-details/navient-completes-542-million-securitization-backed-refinance), pricing table, independently supports C transaction identity: rounded A/B/C faces $507.6m/$12.5m/$22.0m, coupons 4.80/5.43/5.78%, headline $542m. Rounded sum $542.1m, not a discrepancy beyond headline precision. Separate B closing September 16, announced September 18, confirmed in [issuer news archive](https://news.navient.com/press-releases?field_nir_news_date_value%5Bmax%5D=&field_nir_news_date_value%5Bmin%5D=&field_nir_news_date_value_1=&field_nir_news_date_value_2=&items_per_page=10&items_per_page_toggle=1&max=&min=&mobile=1&order=field_nir_news_title&page=15&promote=All&sort=asc&view=all). Two independent investor N-PORT indexed records, [0000940400-26-047637](https://www.sec.gov/Archives/edgar/data/1221845/000094040026047637/primary_doc.xml) and [0001003715-26-003991](https://www.sec.gov/Archives/edgar/data/875186/000100371526003991/primary_doc.xml), Part C, both identify C Class A CUSIP 638973AA5 / ISIN US638973AA57, fixed 4.80%, maturity October 15, 2055. Indexed excerpts only; no holder amounts used, exact measurement/filing dates not recovered. B/C title mismatch plausibly a retained heading, but not an issuer-confirmed erratum. No independent tape-to-final-pool or C class B/C identifier recovered.
+
+[2025 CFR Rule 15Ga-2(a) and instruction](https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/xhtml/CFR-2025-title17-vol4-sec240-15Ga-2.html) requires disclosure of obtained third-party diligence findings and conclusions before first sale (at least five business days); first binding investment commitment, not closing, is the operative anchor. October 1 to October 17 is 16 calendar days; actual first sale, first availability, scope of report obtained, exception existence, and any amendment unknown. No timeliness or disclosure violation established. The mismatch and absent schedule matter for provenance and completeness review, not evidence of fraud, loan defect or actual loss.
+
+## Deterministic reproduction
+
+```js
+const d=s=>Date.parse(s+"T00:00:00Z")/86400000;
+const b={n:7858,s:333,exceptions:2},c={n:6342,s:332,exceptions:null};
+const bi=(x,y)=>x==="B"||y==="0",mo=(x,y)=>x!=="B"||["A","J"].includes(y);
+function valid(s){let t=0;for(let i=0;i<8;i++){let v=parseInt(s[i],36)*(i%2+1);t+=Math.floor(v/10)+v%10}return (10-t%10)%10===Number(s[8])}
+const checks=[b.n-c.n===1516,b.s-c.s===1,c.exceptions===null,
+Math.abs(b.exceptions/b.s*100-0.6006006006006006)<1e-10,
+d("2025-09-03")-d("2025-09-01")===2,
+d("2025-09-11")-d("2025-09-03")===8,
+d("2025-10-01")-d("2025-09-11")===20,
+d("2025-10-17")-d("2025-10-01")===16,
+5076+125+220===5421,valid("638973AA5"),
+"US638973AA57".slice(2,11)==="638973AA5",
+bi("B","A")&&mo("B","A"),365.25/12===30.4375];
+if(!checks.every(Boolean))throw Error("fixture");
+```
+
+13 assertions passed. Synthetic frequency case illustrates literal predicates, not a real loan. B 0.601% is observed sample fraction only, not C estimate or dollar exposure. Preserve lawful entitlement → input → authorized actor → posting → trust/servicer/recourse → security representation → beneficiary and correction. GH83/Î_N, HPK–GER / HM87 pp.312–313 / JM76 Figs.2/4, rights-first Delta Bingo and Round 7 ATM/no backdating retained; no inferred capitalization or borrower burden. SEC ABS disclosure competence distinct from borrower contract and consumer-credit oversight. Most important missing records: original signed C report and any exception schedule/affirmative no-exception statement, complete correction lineage, distribution of corrections, first binding sale and final collateral and authorized posting crosswalk. No external action; no individual loan identifiers retained.
+
+## Coverage
+
+README, major-answers and corrections, recent main commits, evidence inventory and selected records, spot JSON/HTML inspected. Fresh searches of Supreme Court, district/circuit/DOJ/SG, FSA/ED, OIG/GAO, advocacy and six state AG domains did not recover an additional urgent operative change; not comprehensive direct docket or state coverage. AANP Justia docket still last retrieved Nov 12; Dec 18 reply scheduled, actual filing unrecovered. Maryland hearing and Missouri Dec 16 order not recovered. FSA index returned announcements through Dec 16. [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) and [H.15](https://www.federalreserve.gov/releases/h15/) confirm Dec 17 4.99%, Dec 18 release, FRED display 15:16 CST, next release Dec 21; no new observation. [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) and [daily workbook](https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls) checked separately; workbook inaccessible, value/release remain null. Treasury spot not changed. No raw source-byte fingerprints or full app tests. No independent task settings changed.
