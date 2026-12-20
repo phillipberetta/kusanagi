@@ -1,0 +1,43 @@
+# SLM 2003-1 — 2022 guarantor vintage and Illinois cutover
+
+Historical recovery reviewed 2026-12-19; parent 56c8600966274e47522fd8ce674ac29794d265f4. Extends the [2019 comparator](2026-12-19-slm-2003-1-2019-guarantor-vintage-reconciliation.md) and [Missouri cutover](2026-12-15-missouri-ffel-collection-transfer-reconciliation.md). Not a new enforcement event.
+
+## Original disclosure and reproducible observations
+
+Class A-5C, CUSIP 78442GFM3 (144A), corroborated by [Fitch deal page](https://www.fitchratings.com/entity/slm-student-loan-trust-2003-1-80430409). Each Exhibit 99.1, printed A-12, guarantor distribution, and A-2, pool composition; corresponding Form 8-K Item 8.01 identifies delivery of a preliminary memorandum to remarketing agent on the report date. Exact SEC acceptance time, first public availability, final memorandum and investor receipt unknown.
+
+| Cutoff | Report/delivery date | Pool | Guarantor row sum less pool | Source |
+|---|---|---:|---:|---|
+| 2022-01-31 | 2022-03-03 | 356925842 | -1 | [EX99.1](https://www.sec.gov/Archives/edgar/data/1321778/000091412122001806/sl57565396-ex99_1.htm), [8-K](https://www.sec.gov/Archives/edgar/data/1321778/000091412122001806/sl57565396-8k_20031.htm) |
+| 2022-04-30 | 2022-06-03 | 341587043 | +871540 | [EX99.1](https://www.sec.gov/Archives/edgar/data/1321778/000091412122003911/sl57873518-ex99_1.htm), [8-K](https://www.sec.gov/Archives/edgar/data/1321778/000091412122003911/sl57873518-8k_20031.htm) |
+| 2022-07-31 | 2022-09-02 | 326201893 | 0 | [EX99.1](https://www.sec.gov/Archives/edgar/data/1321778/000091412122004085/sl58201837-ex99_1.htm), [8-K](https://www.sec.gov/Archives/edgar/data/1321778/000091412122004085/sl58201837-8k_20031.htm) |
+| 2022-10-31 | 2022-12-05 | 311119251 | -1 | [EX99.1](https://www.sec.gov/Archives/edgar/data/1321778/000091412122004139/sl58137383-ex99_1.htm), [8-K](https://www.sec.gov/Archives/edgar/data/1321778/000091412122004139/sl58137383-8k_20031.htm) |
+
+All four guarantor segment counts reconcile. April American Student Assistance (ASA) repeats January's $11,717,519 despite count declining 844 to 766. April printed 3.2% is inconsistent with the actual printed balance/pool (3.4303%, rounded 3.4%). Conditional single-cell reconciliation would substitute $10,845,979, yielding 3.1752% rounded to 3.2%. This is an inferred candidate, not a recovered corrected value. Multiple erroneous cells or different cutoffs remain possible. July and October totals are subsequent controls, not evidence of dissemination of a correction. Preserve April USAF negative $543 and one segment as printed. No missing row is assigned zero. Other distribution tables not systematically checked in this record. Pool balances include stated accrued interest to be capitalized (Jan 2368503, Apr 2199176, Jul 2071029, Oct 2790941); not cash receipts or legal authorization.
+
+## Independently corroborated institutional transition
+
+- [Illinois FY2022 statewide single audit digest](https://www.auditor.illinois.gov/Audit-Reports/Performance-Special-Multi/Statewide-Single-Audit/FY22-Single-Audit-Digest.pdf), released 2023-12-21, pp. xii-xiii, finding 2022-002 (full finding pp.29-31 not recovered here). ISAC reported inability to implement required zero-interest treatment on legacy systems under GEN-21-03; requested termination July 29, 2021; ED approved September 22, 2021; responsibility continued through transition May 1, 2022. Auditors could not test material compliance requirements after the transfer and disclaimed a program compliance opinion. Transfer was identified as corrective action; not proof of completed borrower remediation.
+- [ECMC March 7, 2022 lender FAQ](https://www.ecmc.org/media/dlwbvv5s/isac-newsbreak-faq.pdf), pp.1-2: claims redirected April 1, held until conversion, older submissions payable by ISAC in April; receipt transmittals distinguish receipt from processing; April 28 system routing changes, ISAC 717 to ECMC 951; effective guarantor designation May 1. [ED FY2021 CDR guide](https://fsapartners.ed.gov/sites/default/files/2024-09/FY2021CDR3YearGALenderGuide.pdf), p.19, independently confirms transfer; same page records Missouri October 1, 2022. The guide covers FY2021, September 2024 publication cycle. Exact issue day unknown.
+- [Illinois FY2024 financial audit](https://www.auditor.illinois.gov/Audit-Reports/Compliance-Agency-List/ISAC/FY24-ISAC-Fin-Full.pdf), printed p.72, note 15: May 2022 deconversion, FY2023 annual report acceptance and completion of guarantor role, FY2024 federal fund closure and return to Treasury. Fiscal years ended June 30; individual transaction dates/amounts and exact report release not recovered. PDF pages visually checked for all four documents.
+
+April cutoff precedes legal cutover by one day although memorandum delivery follows cutover. ISAC then reports 473 segments, $12,932,917; ECMC 600 segments, $18,084,210. July ISAC row absent (not zero), ECMC 1002 segments, $29,121,418. ECMC rise $11,037,208; July ECMC less April combined perimeter = -$1,895,709 and -71 segments. Compatible with a guarantor migration and intervening amortization or other changes; not an actual transfer amount, refund, or a loss. The original government designation, executed guaranty assumption, tape membership, receipt/claim payment logs, reserve transfers, individual account corrections and actual refunds remain unrecovered.
+
+HPK–GER / HM87 / JM76 / GH83 Î_N / rights-first Delta Bingo / Round 7: entitlement and dated input precede actor authority; distinguish operational claim receipt, processing, legal guaranty transfer, trust ownership, recourse, borrower remedy and security disclosure. No attribution of ASA discrepancy to ISAC or ECMC; no demonstrated causal relation. Do not count stock differences as cumulative cash flows, injury or additional exposure; no finding of scienter, standing, reliance, loss causation or fraud. Illinois Auditor General and ED/FSA/OIG have audit/remediation oversight; SEC disclosure and Delaware trust recourse separate.
+
+## Reproduction
+
+Rows in printed order, [segments, USD], excluding total. Jan names ASA, College Assist, ECMC, Great Lakes, ISAC, Kentucky, Louisiana, Michigan, NY, Oklahoma, PHEAA, Texas; April same plus USAF; July and October same ordering except ISAC and USAF absent.
+
+```js
+const rows=[[[844,11717519],[28,603331],[634,18540723],[6725,199205772],[541,14233124],[209,5468655],[239,4886314],[259,6332513],[691,18191484],[377,8832381],[1342,39213500],[1115,29700525]],[[766,11717519],[28,603691],[600,18084210],[6249,190287709],[473,12932917],[204,5449483],[221,4569932],[232,5885227],[623,17289451],[353,8665180],[1245,38422379],[1030,28551428],[1,-543]],[[705,10267460],[23,565402],[1002,29121418],[5851,181647644],[189,5085094],[215,4505947],[220,5670570],[587,16394587],[339,8558543],[1175,36949108],[973,27436120]],[[643,9307661],[23,551896],[926,27697022],[5437,172384909],[176,4952818],[187,4310458],[207,5557220],[547,15779045],[306,7980613],[1125,35751701],[922,26845907]]];
+const totals=[356925842,341587043,326201893,311119251], counts=[13004,12025,11279,10499];
+const s=(a,i)=>a.reduce((p,r)=>p+r[i],0), diff=rows.map((a,i)=>s(a,1)-totals[i]);
+const candidate=rows[1][0][1]-diff[1];
+const checks=[...rows.map((a,i)=>s(a,0)===counts[i]),...diff.map((v,i)=>v===[-1,871540,0,-1][i]),rows[0][0][1]===rows[1][0][1],rows[0][0][0]-rows[1][0][0]===78,Math.round(1000*rows[1][0][1]/totals[1])/10===3.4,Math.round(1000*candidate/totals[1])/10===3.2,candidate===10845979,rows[2][2][1]-rows[1][2][1]===11037208,rows[2][2][1]-rows[1][2][1]-rows[1][4][1]===-1895709,rows[2][2][0]-rows[1][2][0]-rows[1][4][0]===-71];
+if(!checks.every(Boolean))throw Error("failed");
+```
+
+16 assertions passed in independent arithmetic execution; no application code change or full suite run. Original document bytes/hashes not recovered.
+
+Coverage: main README, major-answers correction ledger, evidence tree, recent commits, spot JSON and HTML inspected. Fresh targeted Supreme Court, Havens, Missouri, professional-degree, FSA, SEC, GAO/OIG, borrower-organization and institutional state searches did not verify a further urgent change. Coverage incomplete; December 18 reply/hearing outcomes and direct appellate docket not recovered. DGS10 Dec 17 4.99%, Dec 18 release, next Dec 21 per [FRED](https://fred.stlouisfed.org/series/DGS10); [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) landing page recovered, daily XLS inaccessible, no observation or release substituted. No spot changes or independent monitoring changes. SoFi original federal exhibit still unavailable; no claim of full six-state coverage.
