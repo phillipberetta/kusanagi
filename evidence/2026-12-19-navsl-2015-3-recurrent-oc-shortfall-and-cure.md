@@ -1,0 +1,34 @@
+# NAVSL 2015-3 — recurrent OC target shortfall and observed intervening restoration
+
+Reviewed 2026-12-19. Historical recovery, not a new rating event or default. Extends the distinct [2015-2 comparator](2026-12-18-navient-2015-2-available-funds-oc-reconciliation.md) and [2014-7 comparator](2026-12-10-navsl-2014-7-principal-shortfall-bridge.md); do not combine gaps across trusts or periods as loss. Parent d4c5f992564b29d8534175ecb041cacd70c7bf3f.
+
+## Primary records and dates
+
+- SEC Ex99.1, CIK 1641623, [accession 0001140361-26-031601](https://www.sec.gov/Archives/edgar/data/1641623/000114036126031601/ef20078676_ex99-1.htm), June 1–30 collection; July 27 distribution; Sections I, VI, VIII.
+- [0001140361-26-035747](https://www.sec.gov/Archives/edgar/data/1641623/000114036126035747/ef20081002_ex99-1.htm), July 1–31 collection; August 25 distribution; same sections.
+- [0001140361-26-042330](https://www.sec.gov/Archives/edgar/data/1641623/000114036126042330/ef20084286_ex99-1.htm), September 1–30 collection; October 26 distribution; [index](https://www.sec.gov/Archives/edgar/data/1641623/000114036126042330/0001140361-26-042330-index.htm) filing Nov 6, accepted 11:06:25 as displayed (timezone not specified on rendered index).
+- [0001140361-26-047348](https://www.sec.gov/Archives/edgar/data/1641623/000114036126047348/ef20086397_ex99-1.htm), October 1–31 collection; November 25 distribution; Sections I, II, IV, VI–VIII. [Signed 10-D](https://www.sec.gov/Archives/edgar/data/1641623/000114036126047348/ef20086397_10d.htm), Dec 8, Item 1 reports distribution and delivery to trustee, Item 4 no senior default; index inaccessible. Except as noted acceptance times, original bytes, first availability and independent cash settlement unknown.
+- [2015 prospectus supplement 424B5, 0000929638-15-000585](https://www.sec.gov/Archives/edgar/data/1641623/000092963815000585/a69288_424b5.htm), cover, S-8–9, S-46–50, glossary and base prospectus p.83; original issuance June 18, 2015; [indenture reproduction](https://contracts.justia.com/companies/navient-student-loan-trust-2015-3-5211/contract/485704/) Appendix A definitions (executed SEC exhibit and conformed amendments not independently recovered in this run).
+
+## Distribution bridge (USD)
+
+| Distribution | Opening notes | Adjusted pool | Specified OC | Principal target | Reported paid | Inferred gap |
+|---|---:|---:|---:|---:|---:|---:|
+| Jul 27 | 193524922.05 | 194652490.48 | 3000000.00 | 1872431.57 | 1789393.35 | 83038.22 |
+| Aug 25 | 191735528.70 | 193177995.86 | 3000000.00 | 1557532.84 | 1557532.84 | 0.00 |
+| Oct 26 | 189719527.03 | 190417768.59 | 3000000.00 | 2301758.44 | 2301758.44 | 0.00 |
+| Nov 25 | 187417768.59 | 190250832.36 | 3000000.00 | 166936.23 | 86513.37 | 80422.86 |
+
+Formula target = max(0, opening notes - adjusted pool + max(1.5% adjusted pool, $3m)), subject to maturity and balance constraints. The floor binds on these dates. July closing OC $2,916,961.78; August restores $3m with reported residual $84,675.99 to excess distribution certificateholder. October residual $5,877.06; closing OC $3m. November closing OC $2,919,577.14. November reported gap matches inferred $80,422.86, not an additive loss with July. September distribution (August collection) not recovered; do not imply continuous coverage or final restoration after November.
+
+November cash: principal receipts $770,285.60, interest $244,482.24, investment $10,990.22 less ED consolidation rebate $87,950.81 and floor-income allocation $66,345.22 = $871,462.03 available. Less servicing $37,504.12, administration $6,667.00, A2 interest $649,071.71 and B interest $91,705.83 leaves $86,513.37 for A2 principal; trustee fee and reinstatement rows printed dash, not observed zero. Both interest amounts reported paid in full. Reserve $752,636.00 beginning/end; utilized and reinstated numeric 0.00. Original terms restrict ordinary reserve draws to higher-priority fees and interest, with separate maturity, termination and ED floor-income routes. No inference reserve is freely available for intermediate principal or that gap triggers default. Original maturity A2 June 26 2056; B October 25 2058. Current conformed terms/actual instructions remain open.
+
+GH83 / Î_N: principal opening $188,144,905.48 minus receipts $770,285.60 plus $488,483.58 net noncash (sign inferred from printed parenthesized activity) = closing $187,863,103.46. Gross capitalization $494,705.06, losses $6,139.91: difference from net noncash after subtracting losses $81.57, unresolved classification, not inferred correction. Separate expected-to-capitalize stock $2,387,728.90 yields closing pool $190,250,832.36. Floor rebate account $161,851.67 + $66,345.22 = $228,196.89, not proof of ED remittance. Borrower/guarantor/consolidation principal receipts respectively $359,474.23/$244,566.90/$166,244.47. Other principal rows printed dash. No claim of lawful borrower capitalization or causal attribution to SAVE.
+
+## Securities and rating context
+
+Delaware statutory trust, FFEL collateral held through Wells Fargo eligible lender trustee; Wells Fargo indenture trustee, Navient Funding depositor and residual certificateholder, Navient Solutions LLC administrator (report's master-servicer label is not proof of current consumer-facing servicing actor). A2 63939LAB3 ending $167,331,255.22; B 63939LAC1 $20m. SOFR plus 65/150 bp per November report. Separate security claims from guarantees, borrower liabilities, reserve and residual. [Fitch Dec 18 16:12 ET](https://www.fitchratings.com/research/structured-finance/fitch-takes-various-rating-actions-on-29-navient-ffelp-slabs-18-12-2026), security table and assumption changes, independently confirms identifiers and AA+sf/BBBsf affirmations; 2015-3 sCPR assumption 12% to 10%. Already-known rating event, not new downgrade. Neither affirmed rating nor earlier cure establishes subsequent performance. No causality between rating decision and specific cash gap proven.
+
+Materiality: recurrent target gap and demonstrated earlier restoration are both relevant; no proven loss, misstatement, scienter, purchase/sale, reliance, causation or borrower injury. Next gate November collection report/December distribution, trustee actual cash settlement, operative conformed administration/indenture, capitalization authority, guarantee claim and floor rebate reconciliation. SEC structured finance disclosure competence distinct from Delaware trust recourse and ED/guarantor servicing authority. Preserve lawful contingent claims, market claims and cash independently; no change to HPK–GER, rights-first Delta Bingo or Round 7. No spot update.
+
+Verification: 17 exact integer-cent assertions (including formula, two-period cure, November waterfall, stock/flow and security balance; percent-floor comparisons); no application code changed, full suite not run.
