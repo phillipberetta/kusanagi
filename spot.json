@@ -1,16 +1,16 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-22",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 4.98,
+      "value": 5.02,
       "unit": "percent",
-      "observed": "2026-12-18",
-      "published": "2026-12-21",
+      "observed": "2026-12-21",
+      "published": "2026-12-22",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED displayed Dec 21 update at 3:17 PM CST (21:17 UTC); Board H.15 Dec 21 release, nominal Treasury constant maturities 10-year row, agrees. Dec 17 4.99% to Dec 18 4.98% (-1 bp). Same observation date and value as separately published Dec 18 Treasury CMT. Exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
+      "note": "FRED displayed Dec 22 update at 3:16 PM CST (21:16 UTC); Board H.15 Dec 22 release, nominal Treasury constant maturities 10-year row, agrees. Dec 18 4.98% to Dec 21 5.02% (+4 bp). Same observation date and value as separately published Dec 21 Treasury CMT; not independent measurement. Exact first availability unverified. Daily released observation, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
@@ -20,7 +20,7 @@
       "observed": "2026-12-21",
       "published": "2026-12-21",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
-      "note": "Treasury December table indexed primary-source rendering (TextView?type=daily_t), 10 Yr row Dec 21 5.02%, Dec 18 4.98%; displayed publication Dec 21 20:49 UTC. GlobalCharts daily Treasury table independently retrieved and agrees (secondary distribution, not independent measurement). Direct full-month URL still renders loading shell; XML inaccessible; original bytes and first availability unknown. +4 bp same-series observation change. H.15/FRED Dec 21 release remains Dec 18 observation 4.98%; cross-date difference is not a facility spread. Daily indicative par curve, not executable quote, borrower rate or causal Treasury effect."
+      "note": "Treasury December table indexed primary-source rendering (TextView?type=daily_t), 10 Yr row Dec 21 5.02%, Dec 18 4.98%; displayed publication Dec 21 20:49 UTC. GlobalCharts daily Treasury table independently retrieved and agrees (secondary distribution, not independent measurement). Direct full-month URL still renders loading shell; XML inaccessible; original bytes and first availability unknown. +4 bp same-series observation change. H.15/FRED Dec 21 release remains Dec 18 observation 4.98%; cross-date difference is not a facility spread. Daily indicative par curve, not executable quote, borrower rate or causal Treasury effect. Dec 22 review: no newer Treasury numeric row recovered; prior observation remains dated Dec 21, now also matches H.15/FRED Dec 22 release for Dec 21. No separate new Treasury value inferred."
     },
     {
       "id": "ACM10",
@@ -30,7 +30,7 @@
       "observed": null,
       "published": null,
       "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "note": "Model estimate; NY Fed landing page and daily ACMTermPremium.xls separately checked Dec 21; landing page did not expose numerical data, workbook inaccessible. Numerical observation, workbook vintage and release time not recovered. No secondary proxy substituted."
+      "note": "Model estimate; NY Fed landing page and daily ACMTermPremium.xls separately checked Dec 22; landing page did not expose numerical data, workbook inaccessible. Numerical observation, workbook vintage and release time not recovered. No secondary proxy substituted."
     },
     {
       "id": "FACILITY-SPREAD",
