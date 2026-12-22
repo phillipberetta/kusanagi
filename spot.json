@@ -15,12 +15,12 @@
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 4.98,
+      "value": 5.02,
       "unit": "percent",
-      "observed": "2026-12-18",
-      "published": "2026-12-18",
-      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
-      "note": "Treasury December table indexed row Dec 18 / 10 Yr 4.98%, Dec 17 4.99%; displayed release Dec 18 20:50 UTC. Treasury homepage indexed Data Center panel and independent distributor ARCANE (read Dec 18 4:30 PM ET) corroborate. Direct table rendered loading shell; original row bytes and exact first availability unknown. -1 bp from prior Treasury observation. H.15/FRED still Dec 17 observation, Dec 18 release; cross-date difference is not a facility spread. Daily indicative par curve, not intraday executable quote, borrower rate or causal Treasury effect."
+      "observed": "2026-12-21",
+      "published": "2026-12-21",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "note": "Treasury December table indexed primary-source rendering (TextView?type=daily_t), 10 Yr row Dec 21 5.02%, Dec 18 4.98%; displayed publication Dec 21 20:49 UTC. GlobalCharts daily Treasury table independently retrieved and agrees (secondary distribution, not independent measurement). Direct full-month URL still renders loading shell; XML inaccessible; original bytes and first availability unknown. +4 bp same-series observation change. H.15/FRED Dec 21 release remains Dec 18 observation 4.98%; cross-date difference is not a facility spread. Daily indicative par curve, not executable quote, borrower rate or causal Treasury effect."
     },
     {
       "id": "ACM10",
