@@ -1,0 +1,20 @@
+# Treasury CMT10 — December 22 separate observation rollover
+
+Review 2026-12-22. Expected parent dab89ca9d51ac906b39caf4018016920096f60e4. Extends [Dec 21 source recovery](2026-12-21-treasury-cmt10-source-row-recovery.md) and [Dec 22 DGS10 release](2026-12-22-dgs10-release-2026-12-21.md); prior values preserved in parent spot files.
+
+## Original rows and availability
+
+- [Treasury indexed primary table](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_v=&page=4), December 21 and 22 rows, 2 Yr and 10 Yr columns: 4.86%, 5.02%; 4.85%, 5.02%, respectively. [Separate indexed primary rendering](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date=2026-05-15&page=29&type=daily_treasury_yield_curve) displays effective Dec 22, published Dec 22 20:48 UTC, 16 December rows. Query parameters are not measurement dates; the displayed table is the locator. Direct [Treasury table](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) still exposes loading shell, not numeric rows. Original bytes, fingerprint and exact first availability unavailable.
+- [GlobalCharts US 10-year daily par yield](https://globalcharts.com/q/us-10-year/) reports 5.02%, +0.0 bp, Dec 22 16:06 ET (21:06 UTC) update. Independent retrieval of secondary distribution, not independent measurement. Its broad bonds table still displays Dec 21; not a contradiction or fresh observation. Do not substitute intraday reports.
+- [FRED DGS10](https://fred.stlouisfed.org/series/DGS10), Dec 21 observation 5.02%, Dec 22 15:16 CST update, next release Dec 23; [Board H.15](https://www.federalreserve.gov/releases/h15/) Dec 22 nominal 10-year row agrees. DGS10 retained unchanged, not re-dated to Dec 22.
+- [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) and [daily workbook](https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls) separately checked; workbook inaccessible, model estimate value, observation and publication remain null.
+
+## Deterministic comparison
+
+Integer bp: 502 - 502 = 0 (10-year same-series change); 502 - 485 = 17 (Dec 22 10y-2y); 502 - 486 = 16 (Dec 21); curve steepened 1 bp by this measure. Neither curve slope nor cross-date H.15 comparison is a facility spread. New dated observation is not a forward-fill. No inference about actual financing, borrower cash flow, capitalized interest, legal entitlement, security liability, Treasury causal effect or monetary incidence. Preserve HPK–GER, HM87/JM76, GH83/Î_N, rights-first Delta Bingo and Round 7 contemporaneous authorization.
+
+## Coverage and deduplication
+
+README, major-answers and corrections, spot JSON/HTML, evidence inventory and recent commits inspected. Today's [Gillibrand reporting](https://pubt.io/view/A1BCD66BDD5CECC85361840C122BB41FF07F7943) repeats the Dec 17 Kaine/Van Hollen oversight request; [Dec 18 reconciliation](2026-12-18-pslf-congressional-response-date-reconciliation.md) already records conflicting Jan 17 summary and Jan 18 signed-letter requested dates. No new deadline inferred. Today's Sweet reporting refers to Dec 10 hearing already recorded; no new order recovered. [Havens ECF 36](https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00816/290158/36/) Nov 18 remains last recovered disposition; dismissal reserved. Targeted Supreme Court, circuit/district, DOJ/SG, ED/FSA, GAO/OIG, SEC/issuer, advocacy and six state AG searches incomplete; no new urgent operative change verified. Missing direct current dockets, primary ACM workbook, and executed relief/correction evidence remain open. No historical discovery claimed.
+
+Nine deterministic preflight assertions passed: prior parity checked separately, new parity, unchanged HTML outside data, unchanged policy and other market rows, three integer calculations, date equality and ACM null. No application logic changes; no browser execution or full suite implied. No external action or other task changes.
