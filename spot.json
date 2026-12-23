@@ -19,8 +19,8 @@
       "unit": "percent",
       "observed": "2026-12-23",
       "published": "2026-12-23",
-      "source": "https://home.treasury.gov/",
-      "note": "Treasury homepage indexed Data Center daily par curve panel explicitly dated Dec 23, 10 Year 5.03%; Dec 22 prior snapshot 5.02% (+1 bp). Indexed annual table header reports Dec 23 publication 20:46 UTC; direct table rendered loading shell, exact row bytes and first availability unknown. Intraday market reporting supports direction only, not exact CMT measurement. Dec 23 H.15 release covers Dec 22, not a simultaneous spread."
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_v=&page=4",
+      "note": "Treasury indexed daily par curve table, Dec 22 10 Yr 5.02% and Dec 23 10 Yr 5.03% (+1 bp), now recovered alongside dated homepage panel; indexed annual table header reports Dec 23 publication 20:46 UTC. Same publisher/distribution, not independent measurement; direct source bytes and exact first availability unknown. Dec 23 H.15 release covers Dec 22, not a simultaneous spread."
     },
     {
       "id": "ACM10",
