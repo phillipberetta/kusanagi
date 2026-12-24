@@ -58,3 +58,7 @@ The [servicing survival record](../evidence/2026-12-20-slm-bank-servicing-surviv
 ## Correction ledger — 2026-12-23: spot embedded-data vintage
 
 The [December 23 rollover](../evidence/2026-12-23-dgs10-and-treasury-release-rollover.md) at [f557ee5](https://github.com/phillipberetta/kusanagi/commit/f557ee59d6e2f360e873956b5d967aab7905b28e) updated the page heading and standalone JSON but not the embedded market data consumed by the HTML renderer. The [data parity correction](../evidence/2026-12-23-spot-embedded-vintage-correction.md) restores full JSON parity and records the recovered Treasury indexed table row. No numerical market input or policy changed. Future spot rollovers should assert full parsed JSON equality, not only heading or source-text checks.
+
+## Coverage correction — 2026-12-23: professional-degree docket vintage
+
+The [ECF 71 coverage record](../evidence/2026-12-23-professional-degree-ecf71-coverage.md) supplements December 22 reply attribution and brings the spot policy docket display up to the latest recovered public-feed metadata. December 23 ECF 71 is an indexed reply, not an adjudication; party, underlying motion, text and effect remain unknown. Keep the November 12 Justia vintage and December 18 scheduled reply date distinct from subsequent indexed filings. No policy classification or market-input change. Full parsed spot JSON parity verified.
