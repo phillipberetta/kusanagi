@@ -19,3 +19,11 @@ Separate research and draft enforcement support from authorized filing, referral
 ## Coverage and escalation
 
 A checkpoint is not continuous market data, a complete docket service, a guarantee against missed deadlines, or a full record of computer activity. Record any failed or unavailable acquisition and distinguish unverified from no change. Human review controls legal submissions and other consequential actions. The project is independent of any single institutional gatekeeper and welcomes independently reproducible public evidence under the existing contribution protocol.
+
+## AutoPay access and rate application · added December 24, 2026
+
+At every checkpoint, check for material changes to the [1% AutoPay terms and access requirements](../evidence/2026-12-24-aidvantage-autopay-processing-window.md). Follow extensions, corrections and carryover after the deadline. Preserve the prior wording, source, retrieval time and first known effective date separately.
+
+For new enrollment, compare the cutoff to the first time the servicer made enrollment available. Separate borrower submission from servicer receipt, processing, plan display, access and acceptance. For existing enrollment, test continuity, suspension and cancellation separately. Track the actual rate applied, any independent rate ceiling, accrued interest, additions to principal, RAP assistance and corrections as separate quantities.
+
+For each proposed administrative step identify its authority, availability and deadline. Distinguish an offered remedy, a required step, a request, a decision and actual performance. Do not infer exhaustion or nonexhaustion from an account view or an absent public record. Use public evidence only.

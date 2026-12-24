@@ -62,3 +62,7 @@ The [December 23 rollover](../evidence/2026-12-23-dgs10-and-treasury-release-rol
 ## Coverage correction — 2026-12-23: professional-degree docket vintage
 
 The [ECF 71 coverage record](../evidence/2026-12-23-professional-degree-ecf71-coverage.md) supplements December 22 reply attribution and brings the spot policy docket display up to the latest recovered public-feed metadata. December 23 ECF 71 is an indexed reply, not an adjudication; party, underlying motion, text and effect remain unknown. Keep the November 12 Justia vintage and December 18 scheduled reply date distinct from subsequent indexed filings. No policy classification or market-input change. Full parsed spot JSON parity verified.
+
+## Source locator correction · December 24, 2026
+
+The [December 23 servicer comparison](../evidence/2026-12-23-autopay-servicer-enrollment-and-cancellation-gates.md) located the Aidvantage AutoPay answer under Choosing Your Plan. The [rendered production FAQ](../evidence/2026-12-24-aidvantage-autopay-processing-window.md) places it under Your Balance, Your Bill, and AutoPay. The newly verified processing estimate, delay warning and prior-enrollment instructions qualify the timing analysis. The published cutoff is unchanged.
