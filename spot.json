@@ -1,6 +1,6 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "market": [
     {
       "id": "DGS10",
@@ -10,17 +10,17 @@
       "observed": "2026-12-22",
       "published": "2026-12-23",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED displayed Dec 23 update 3:16 PM CST (21:16 UTC); Board H.15 Dec 23 release nominal Treasury constant maturities 10-year row confirms Dec 21 and 22 both 5.02%. New observation, 0 bp change, not forward-fill. FRED next release listed Dec 28; exact first availability unknown. Daily released observation, not intraday quote or borrower rate."
+      "note": "FRED checked Dec 24; displayed Dec 22 observation 5.02%, Dec 23 update 3:16 PM CST (21:16 UTC), next release Dec 28. Board H.15 Dec 23 release previously corroborated Dec 21 and 22 both 5.02%. No new H.15 observation recovered; exact first availability unknown. Daily released observation, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 5.03,
+      "value": 5.04,
       "unit": "percent",
-      "observed": "2026-12-23",
-      "published": "2026-12-23",
-      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_v=&page=4",
-      "note": "Treasury indexed daily par curve table, Dec 22 10 Yr 5.02% and Dec 23 10 Yr 5.03% (+1 bp), now recovered alongside dated homepage panel; indexed annual table header reports Dec 23 publication 20:46 UTC. Same publisher/distribution, not independent measurement; direct source bytes and exact first availability unknown. Dec 23 H.15 release covers Dec 22, not a simultaneous spread."
+      "observed": "2026-12-24",
+      "published": "2026-12-24",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_t",
+      "note": "Treasury indexed December table: Dec 23 5.03%, Dec 24 5.04% (+1 bp), header publication Dec 24 19:48 UTC; dated Treasury homepage panel corroborates; 500metrics reproduces same daily values (not independent measurement). Direct dynamic table renders loading shell; raw bytes and exact first availability unknown. Separate from H.15 and intraday yields."
     },
     {
       "id": "ACM10",
@@ -30,7 +30,7 @@
       "observed": null,
       "published": null,
       "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "note": "NY Fed landing page and daily ACMTermPremium.xls separately checked Dec 23; landing page exposed no numerical data and workbook inaccessible. Primary value, observation date, vintage and publication time remain unknown. No secondary proxy substituted."
+      "note": "NY Fed landing page and daily ACMTermPremium.xls separately retried Dec 24; landing page exposed no numerical data and workbook inaccessible. Primary value, observation date, vintage and publication time remain unknown. No secondary proxy substituted."
     },
     {
       "id": "FACILITY-SPREAD",
