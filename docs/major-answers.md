@@ -66,3 +66,7 @@ The [ECF 71 coverage record](../evidence/2026-12-23-professional-degree-ecf71-co
 ## Source locator correction · December 24, 2026
 
 The [December 23 servicer comparison](../evidence/2026-12-23-autopay-servicer-enrollment-and-cancellation-gates.md) located the Aidvantage AutoPay answer under Choosing Your Plan. The [rendered production FAQ](../evidence/2026-12-24-aidvantage-autopay-processing-window.md) places it under Your Balance, Your Bill, and AutoPay. The newly verified processing estimate, delay warning and prior-enrollment instructions qualify the timing analysis. The published cutoff is unchanged.
+
+## Coverage correction — 2026-12-24: ECF 71 motion attribution
+
+The [December 23 coverage record](../evidence/2026-12-23-professional-degree-ecf71-coverage.md) left the side and motion linkage of ECF 71 unknown. The [December 24 attribution record](../evidence/2026-12-24-professional-degree-supplemental-complaint-reply-attribution.md) recovers PACERMonitor's docket reproduction identifying ECF 71 as the plaintiff associations' reply on ECF 64 (leave to file a supplemental complaint), distinct from ED's December 17 merits reply on ECF 57–58. Two feed indexes corroborate the date and entry type, not the complete text. No new merits or leave disposition verified. The previous record is preserved; only spot policy coverage and its rendered text are updated, not market inputs or legal classifications.
