@@ -39,3 +39,9 @@ Open [spot.html](spot.html) for the dated market-input and court-dependent profe
 
 [December 8 coalition memo](evidence/2026-12-08-kansas-good-basis-point-accountability.md) extends the existing MOHELA and payment-routing records with the eleven-state SAVE / nineteen-state Good overlap, claim-specific recourse, and the 25 + 75 = 100 bp reconciliation. [Structured evidence and scenario arithmetic](evidence/2026-12-08-kansas-good-basis-point-accountability.json) retain unknown outcomes as null and distinguish annual rate bp from cumulative value bp. [Authored-file fingerprints](evidence/2026-12-08-kansas-good-basis-point-accountability.sha256) cover this memo and JSON, not original source documents.
 
+
+## Typed metric validation
+
+The local workstation now includes a **Metrics** bench for validating, appending and comparing typed records. Ledger import checks units, provenance, measurement scope and vintage before accepting new metrics. The seven original seed metrics remain view-only; new metrics must be typed. Neither original observations nor correction history is overwritten. Both standalone HTML copies embed the same deterministic engine and require no network to validate.
+
+Read [the metric contract](docs/metric-contract.md), then run `node metric-test.js` and `node metric-cli.js fixtures/typed-metrics.json` (Node 18+). The CLI is read-only and rejects malformed ledgers with a nonzero exit code. The sidecar contains public-source research fixtures, including mixed printed units and explicitly unknown TROR values, not personal account data or fresh source verification. Existing BERSERKER 0.2 imports the unchanged ledger envelope and linked source records; private annotations and actual delivery/settlement evidence remain separate.

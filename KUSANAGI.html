@@ -22,10 +22,139 @@ function check(t){
  return {id:t.id,subtotal,gap,tolerance,missing,countSum,countGap,missingCount,amountStatus,countStatus,percentFlags,status};
 }
 function stable(x){if(Array.isArray(x))return '['+x.map(stable).join(',')+']';if(x!==null&&typeof x==='object')return '{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+stable(x[k])).join(',')+'}';return JSON.stringify(x)}
+/* Typed quantitative evidence. Units retain their economic dimensions and source strings. */
+const metricUnits=Object.freeze({
+ 'USD':['amount','USD cent',2], 'USD cent':['amount','USD cent',0],
+ 'USD thousand':['amount','USD cent',5], 'USD million':['amount','USD cent',8], 'USD billion':['amount','USD cent',11],
+ 'people':['count','people',0], 'borrowers':['count','borrowers',0], 'loans':['count','loans',0],
+ 'loan segments':['count','loan segments',0], 'accounts':['count','accounts',0], 'securities':['count','securities',0], 'responses':['count','responses',0], 'count':['count','count',0],
+ 'percent':['rate|share','bp',2], 'ratio':['rate|share|factor','bp',4],
+ 'bp':['rate|rate_change|share','bp',0], 'pp':['rate_change','bp',2],
+ 'days':['duration','days',0], 'months':['duration','months',0], 'years':['duration','years',0],
+ 'minutes':['duration','minutes',0], 'hours':['duration','minutes',0,60],
+ 'USD per response':['intensity','USD cent per response',2], 'USD cent per response':['intensity','USD cent per response',0],
+ 'minutes per response':['intensity','minutes per response',0], 'hours per response':['intensity','minutes per response',0,60]
+});
+const metricBases=new Set(['stock','flow','period_average','annual_rate','period_rate','cumulative','point_in_time','calendar_duration','business_duration','work_duration','per_response','annual_estimate']);
+const metricPeriodBases=new Set(['flow','period_average','period_rate','cumulative']);
+const metricKindBases=Object.freeze({
+ amount:['stock','flow','period_average','point_in_time','cumulative','annual_estimate'],
+ count:['stock','flow','period_average','point_in_time','cumulative','annual_estimate'],
+ rate:['annual_rate','period_rate','point_in_time'],
+ rate_change:['annual_rate','period_rate','cumulative','point_in_time'],
+ share:['stock','period_average','cumulative','point_in_time','period_rate'],
+ factor:['stock','point_in_time'],
+ duration:['calendar_duration','business_duration','work_duration','flow','period_average','cumulative','annual_estimate'],
+ intensity:['per_response']
+});
+const metricQualifiers=new Set(['exact','reported','approximately','greater than','less than','at least','at most','rounded','unknown','estimated','below reporting threshold','not reported']);
+const metricMissingQualifiers=new Set(['unknown','below reporting threshold','not reported']);
+const metricMax=BigInt(Number.MAX_SAFE_INTEGER);
+const metricPow10=n=>10n**BigInt(n);
+function metricDate(x){return typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&x.slice(0,4)!=='0000'&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;}
+function metricTrim(d){let {n,s}=d;while(s>0&&n%10n===0n){n/=10n;s--;}return {n,s};}
+// The shortest decimal representation of the supplied JS number is the recorded value.
+// No floating-point multiplication: all rescaling is performed with decimal integers.
+function metricDecimal(v){
+ const match=String(v).match(/^(-?)(\d+)(?:\.(\d+))?(?:e([+-]?\d+))?$/i);
+ if(!match)throw Error('Invalid decimal value');
+ let n=BigInt((match[1]||'')+match[2]+(match[3]||''));
+ let s=(match[3]||'').length-Number(match[4]||0);
+ if(s<0){n*=metricPow10(-s);s=0;}
+ return metricTrim({n,s});
+}
+function metricGuard(d){
+ // Lossless decimal operands: guard the significant integer as well as magnitude.
+ // Twelve fractional canonical places covers reported pool factors while rejecting
+ // hidden floating point artifacts such as 0.1 + 0.2.
+ if(d.s>12||d.n>metricMax||d.n < -metricMax)throw Error('Metric exceeds safe decimal precision');
+ return d;
+}
+function metricShift(d,shift){const s=d.s-shift;return metricTrim(s<0?{n:d.n*metricPow10(-s),s:0}:{n:d.n,s});}
+function metricString({n,s}){let a=(n<0n?-n:n).toString().padStart(s+1,'0');return (n<0n?'-':'')+(s?a.slice(0,-s)+'.'+a.slice(-s):a);}
+function metricCanonical(m){
+ const spec=metricUnits[m.unit], canonicalUnit=m.kind==='factor'?'ratio':spec[1];
+ const shift=m.kind==='factor'?0:spec[2], family=m.kind+':'+canonicalUnit;
+ if(m.value===null)return {canonicalUnit,canonicalValue:null,family};
+ let d=metricGuard(metricDecimal(m.value)); d=metricShift(d,shift); if(spec[3])d=metricTrim({n:d.n*BigInt(spec[3]),s:d.s}); d=metricGuard(d);
+ if((m.kind==='amount'||m.kind==='count')&&d.s!==0)throw Error('Metric must resolve to whole cents or whole count');
+ if((m.kind==='count'||m.kind==='duration'||m.kind==='share')&&d.n<0n)throw Error('Metric must be nonnegative');
+ if(m.kind==='share'&&d.n>10000n*metricPow10(d.s))throw Error('Share exceeds 100 percent');
+ return {canonicalUnit,canonicalValue:metricString(d),family};
+}
+function validateMetric(m,sourceIds){
+ if(!m||typeof m!=='object'||Array.isArray(m))throw Error('Invalid metric record');
+ const fail=message=>{throw Error('Metric '+(typeof m.id==='string'?m.id:'(missing ID)')+': '+message)};
+ for(const k of ['id','label','kind','concept','scope','basis','source','locator','status','qualifier','unit'])if(!text(m[k]))fail('missing or invalid '+k);
+ if(!(sourceIds instanceof Set||Array.isArray(sourceIds))||!(sourceIds instanceof Set?sourceIds.has(m.source):sourceIds.includes(m.source)))fail('requires linked source ID');
+ if(!Object.prototype.hasOwnProperty.call(metricUnits,m.unit)||!metricUnits[m.unit][0].split('|').includes(m.kind))fail('unit incompatible with kind');
+ if(!metricBases.has(m.basis)||!metricKindBases[m.kind].includes(m.basis))fail('invalid basis for kind');
+ if(m.asOf!==null&&!metricDate(m.asOf))fail('asOf must be an ISO calendar date or null');
+ const hasStart=m.periodStart!==undefined,hasEnd=m.periodEnd!==undefined;
+ if(metricPeriodBases.has(m.basis)||hasStart||hasEnd){
+  if(!hasStart||!hasEnd||!metricDate(m.periodStart)||!metricDate(m.periodEnd)||m.periodStart>m.periodEnd)fail('requires valid periodStart and periodEnd');
+ }
+ for(const k of ['canonicalUnit','canonicalValue','family'])if(Object.prototype.hasOwnProperty.call(m,k))fail(k+' is derived; submit original evidence only');
+ if(!['observed','inferred','missing'].includes(m.status)||!metricQualifiers.has(m.qualifier))fail('invalid status or qualifier');
+ if(m.status==='missing'){
+  if(m.value!==null||!metricMissingQualifiers.has(m.qualifier))fail('missing metric requires null and a missing qualifier');
+ }else{
+  if(typeof m.value!=='number'||!Number.isFinite(m.value)||Math.abs(m.value)>Number.MAX_SAFE_INTEGER)fail('value must be finite safe number');
+  if(metricMissingQualifiers.has(m.qualifier))fail('numeric value requires a nonmissing qualifier; use an explicit bound qualifier for a known threshold');
+ }
+ if(m.basis==='annual_estimate'&&m.status!=='missing'&&!['estimated','approximately','rounded','greater than','less than','at least','at most'].includes(m.qualifier))fail('annual_estimate requires an estimate or bound qualifier');
+ if(m.raw!==undefined&&!text(m.raw))fail('raw must be a nonempty source string');
+ if(m.supersedes!==undefined&&!text(m.supersedes))fail('supersedes must be a nonempty record ID');
+ for(const k of ['published','publicationDate','eventDate','effectiveDate','observed','observedDate','recorded','recordedDate'])if(m[k]!==undefined&&m[k]!==null&&!metricDate(m[k]))fail(k+' must be an ISO calendar date or null');
+ try{metricCanonical(m)}catch(e){fail(e.message)};
+ return m;
+}
+function normalizeMetric(m,sourceIds){validateMetric(m,sourceIds);return {...m,...metricCanonical(m)};}
+function compareMetrics(a,b,sourceIds){
+ const x=normalizeMetric(a,sourceIds),y=normalizeMetric(b,sourceIds);
+ for(const k of ['kind','concept','scope','basis','asOf','periodStart','periodEnd','family'])if(x[k]!==y[k])throw Error('Incompatible metrics: '+k);
+ if(x.asOf===null||x.canonicalValue===null||y.canonicalValue===null)throw Error('Metric comparison requires known date and values');
+ if([x,y].some(m=>m.status!=='observed'||!['exact','reported'].includes(m.qualifier)))throw Error('Metric comparison requires observed exact or unqualified reported values');
+ const p=metricDecimal(x.canonicalValue),q=metricDecimal(y.canonicalValue),s=Math.max(p.s,q.s);
+ const result=metricGuard(metricTrim({n:q.n*metricPow10(s-q.s)-p.n*metricPow10(s-p.s),s}));
+ return {difference:metricString(result),unit:x.canonicalUnit,kind:x.kind,resultKind:['rate','share'].includes(x.kind)?'rate_change':'difference',concept:x.concept,scope:x.scope,basis:x.basis,asOf:x.asOf,periodStart:x.periodStart,periodEnd:x.periodEnd,interpretation:'difference of displayed source values (right minus left)'};
+}
+
+
+// Exactly the original v0.1 seed metrics are grandfathered: view only, never arithmetic.
+// This preserves old exports and BERSERKER's envelope without a permissive legacy bypass.
+const legacyMetrics = [{"label":"Federal portfolio","value":1700000000000,"unit":"USD","qualifier":"greater than","source":"FSA-26-74","asOf":"2026-09-30","scope":"All federal loans; parent scope"},{"label":"Federally managed portfolio","value":1670000000000,"unit":"USD","qualifier":"approximately","source":"FSA-26-74","asOf":"2026-09-30","scope":"Subset of federal portfolio"},{"label":"Recipients","value":42800000,"unit":"people","qualifier":"approximately","source":"FSA-26-74","asOf":"2026-09-30","scope":"All federal loans"},{"label":"Defaulted balances","value":250000000000,"unit":"USD","qualifier":"greater than","source":"FSA-26-74","asOf":"2026-09-30","scope":"Federally managed; subset"},{"label":"FY2026 nondefaulted borrower payments","value":66800000000,"unit":"USD","qualifier":"reported","source":"FSA-26-74","asOf":"2026-09-30","scope":"Flow during FY2026; not stock"},{"label":"Forbearance balances","value":414000000000,"unit":"USD","qualifier":"approximately","source":"FSA-26-74","asOf":"2026-09-30","scope":"Federally managed; subset"},{"label":"Repayment balances","value":687000000000,"unit":"USD","qualifier":"approximately","source":"FSA-26-74","asOf":"2026-09-30","scope":"Federally managed; subset"}];
+const legacyMetricKeys = new Set(legacyMetrics.map(stable));
+function isLegacyMetric(m){return !!m&&typeof m==='object'&&!Array.isArray(m)&&m.id===undefined&&legacyMetricKeys.has(stable(m));}
+function validateMetricLedger(metrics, sourceIds){
+ const byId=new Map(), legacySeen=new Set();
+ for(const m of metrics){
+  if(isLegacyMetric(m)){
+   const key=stable(m);if(legacySeen.has(key)||!sourceIds.has(m.source))throw Error('Duplicate or unlinked legacy metric: '+m.label);
+   legacySeen.add(key);continue;
+  }
+  validateMetric(m,sourceIds);
+  if(byId.has(m.id))throw Error('Duplicate or invalid ID in metrics: '+m.id);
+  byId.set(m.id,m);
+ }
+ // Correction links are append-only, local to the ledger, and cannot form cycles.
+ for(const m of byId.values()){
+  let next=m, visited=new Set();
+  while(next.supersedes!==undefined){
+   if(visited.has(next.id))throw Error('Metric correction cycle: '+m.id);
+   visited.add(next.id);
+   const prior=byId.get(next.supersedes);
+   if(!prior)throw Error('Unknown metric supersedes reference: '+next.supersedes);
+   next=prior;
+  }
+ }
+}
+
 const sections=['sources','tables','metrics','findings','queue','attachments','events'];
 function validate(d){if(!d||d.schema!=='kusanagi/0.1')throw Error('Unsupported schema');for(const k of sections)if(!Array.isArray(d[k]))throw Error('Missing '+k);
  for(const k of ['sources','tables','findings','attachments','events']){let ids=new Set();for(const r of d[k]){if(!r||!text(r.id)||ids.has(r.id))throw Error('Duplicate or invalid ID in '+k);ids.add(r.id)}}
  let ids=new Set(d.sources.map(x=>x.id));for(const s of d.sources){if(!text(s.title)||!text(s.url)||!/^https:\/\//i.test(s.url))throw Error('Invalid source '+s.id)}
+ validateMetricLedger(d.metrics,ids);
  for(const t of d.tables){if(!ids.has(t.source)||!text(t.entity)||!text(t.kind)||t.unit!=='USD')throw Error('Table requires linked source and integer USD');check(t)}
  for(const f of d.findings){if(!text(f.title)||!text(f.observation)||!Array.isArray(f.sourceIds)||!f.sourceIds.length||f.sourceIds.some(x=>!ids.has(x)))throw Error('Finding requires source links: '+f.id)}
  for(const a of d.attachments){if(!ids.has(a.sourceId)||!(/^[0-9a-f]{64}$/.test(a.sha256))||!isInt(a.bytes))throw Error('Invalid attachment record')}
@@ -33,7 +162,7 @@ function validate(d){if(!d||d.schema!=='kusanagi/0.1')throw Error('Unsupported s
 function merge(a,b){validate(a);validate(b);let d=JSON.parse(JSON.stringify(a));for(const k of sections){for(const r of b[k]){const key=r.id;const old=key?d[k].find(x=>x.id===key):undefined;if(old){if(stable(old)!==stable(r))throw Error('Conflicting ID '+key+'; use a new ID for a correction');}else if(!d[k].some(x=>stable(x)===stable(r)))d[k].push(r)}}return validate(d)}
 function money(x){return x===null||x===undefined?'Unknown':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(x)}
 function packet(d,f){validate(d);const s=d.sources.filter(x=>f.sourceIds.includes(x.id));const lines=['# KUSANAGI | Evidence review (draft, not submitted)','',f.title,'',`Record: ${f.id} | ${f.status}`,`Entity / asset: ${f.entity||'Unresolved'} / ${f.asset||'Unresolved'}`,`Event: ${f.eventDate||'Unverified'} | Publication: ${f.publicationDate||'Unverified'} | Effective: ${f.effectiveDate||'Not established'}`,'','## Observation',f.observation,'','## Inference and boundaries',f.inference||'Unresolved','','## Missing evidence',f.missing||'Unresolved','','## Proposed remedy / review channel',f.remedy||'Unresolved',`Route: ${f.route||'Unresolved'}`,'','## Linked reconciliation (overlapping tables; do not add differences)'];for(const t of d.tables.filter(x=>f.sourceIds.includes(x.source))){const r=check(t);lines.push(`- ${t.id} ${t.kind}: reported ${money(t.total)}; populated sum ${money(r.subtotal)}; difference ${money(r.gap)}; ${r.amountStatus}; missing rows ${r.missing}; percentage flags ${r.percentFlags.length}.`)}lines.push('','## Sources',...s.map(x=>`- ${x.id}: ${x.title} — ${x.url} | ${x.locator||''} | checked ${x.verified||'unverified'}`),'','No finding of fraud, liability, completed transaction, or borrower loss is inferred solely from reconciliation. This is a draft for human review.');return lines.join('\n')}
-return {check,validate,merge,stable,money,packet};});
+return {check,validate,merge,stable,money,packet,validateMetric,normalizeMetric,compareMetrics,isLegacyMetric};});
 </script><script id="seed" type="application/json">{
   "schema": "kusanagi/0.1",
   "created": "2026-12-07",
@@ -704,14 +833,47 @@ function download(name,data,type='application/json'){const a=document.createElem
 function stamp(action,detail){db.events.push({id:'EV-'+Date.now()+'-'+Math.random().toString(36).slice(2,9),time:new Date().toISOString(),action,detail})}
 function newId(prefix){return prefix+'-'+Date.now()+'-'+Math.random().toString(36).slice(2,8)}
 function table(headers,rows,numeric=[]){const outer=el('div',undefined,'scroll'),t=el('table'),th=el('thead'),tr=el('tr');headers.forEach((h,i)=>tr.append(el('th',h,numeric.includes(i)?'num':'')));th.append(tr);t.append(th);let body=el('tbody');for(const r of rows){let tr=el('tr');r.forEach((v,i)=>{let cell=el('td',undefined,numeric.includes(i)?'num':'');if(v instanceof Node)cell.append(v);else cell.textContent=v??'Unknown';tr.append(cell)});body.append(tr)}t.append(body);return add(outer,t)}
-const pages=['Overview','Reconciliation','Findings','Sources','Coverage','Journal'];function nav(){let n=$('nav');n.replaceChildren();pages.forEach(p=>{let b=button(p,()=>{page=p;search='';statusFilter='all';render()});b.className=page===p?'active':'';b.setAttribute('aria-pressed',page===p);n.append(b)})}
+const pages=['Overview','Reconciliation','Metrics','Findings','Sources','Coverage','Journal'];function nav(){let n=$('nav');n.replaceChildren();pages.forEach(p=>{let b=button(p,()=>{page=p;search='';statusFilter='all';render()});b.className=page===p?'active':'';b.setAttribute('aria-pressed',page===p);n.append(b)})}
 function top(title,desc){let n=el('div');return add(n,el('h2',title),el('p',desc,'muted'))}function metric(label,val,detail){return add(card(),el('small',label),el('div',val,'metric'),el('small',detail))}
-function overview(){let n=top('Portfolio overview','Baseline and evidence coverage · figures from FSA GENERAL-26-74, measured September 30, 2026.');let grid=el('div',undefined,'grid');for(const [l,v,d] of [['Federal portfolio','>$1.70T','Parent scope; do not sum with subsets'],['Managed portfolio','≈$1.67T','Subset of federal portfolio'],['Defaulted balance','>$250B','Subset of federally managed'],['Recipients','42.8M','People, not accounts or securities']])grid.append(metric(l,v,d));n.append(grid);const results=db.tables.map(K.check);let c=card();add(c,el('h3','Reconciliation bench'),el('p',`${results.filter(r=>r.status==='REVIEW').length} tables require review; ${results.filter(r=>r.status==='RECONCILES').length} reconcile.`, 'metric'),el('p','These are separate distributions of shared collateral, not independent exposures. Differences are not losses. Missing entries remain unknown.'),button('Inspect published tables',()=>{page='Reconciliation';render()},'primary'));n.append(c);let m=card();add(m,el('h3','Scope and incidence'),table(['Measure','Value','Qualification / population'],db.metrics.map(x=>[x.label,x.qualifier+' '+(x.unit==='USD'?money(x.value):num(x.value)),x.scope]),[1]));n.append(m);let s=card();add(s,el('h3','Rights-first controls'),el('p','Γ: source authority and legal constraints; γ: operational assignment, processing and reporting; θ: unresolved contingent rights or uncertainty. Separate lawful cash flows from operational collections; null is not zero.'),el('p',`${db.sources.length} source records · ${db.findings.length} findings · ${db.attachments.length} local file fingerprint records.`),el('small',saveState));n.append(s);return n}
+function overview(){let n=top('Portfolio overview','Baseline and evidence coverage · figures from FSA GENERAL-26-74, measured September 30, 2026.');let grid=el('div',undefined,'grid');for(const [l,v,d] of [['Federal portfolio','>$1.70T','Parent scope; do not sum with subsets'],['Managed portfolio','≈$1.67T','Subset of federal portfolio'],['Defaulted balance','>$250B','Subset of federally managed'],['Recipients','42.8M','People, not accounts or securities']])grid.append(metric(l,v,d));n.append(grid);const results=db.tables.map(K.check);let c=card();add(c,el('h3','Reconciliation bench'),el('p',`${results.filter(r=>r.status==='REVIEW').length} tables require review; ${results.filter(r=>r.status==='RECONCILES').length} reconcile.`, 'metric'),el('p','These are separate distributions of shared collateral, not independent exposures. Differences are not losses. Missing entries remain unknown.'),button('Inspect published tables',()=>{page='Reconciliation';render()},'primary'));n.append(c);let m=card();add(m,el('h3','Scope and incidence'),table(['Measure','Value','Qualification / population'],db.metrics.map(x=>[x.label,formatMetric(x),x.scope]),[1]));n.append(m);let s=card();add(s,el('h3','Rights-first controls'),el('p','Γ: source authority and legal constraints; γ: operational assignment, processing and reporting; θ: unresolved contingent rights or uncertainty. Separate lawful cash flows from operational collections; null is not zero.'),el('p',`${db.sources.length} source records · ${db.findings.length} findings · ${db.attachments.length} local file fingerprint records.`),el('small',saveState));n.append(s);return n}
+
+function formatMetric(x){return x.value===null?'Unknown · '+x.qualifier:x.qualifier+' '+(K.isLegacyMetric(x)?num(x.value):String(x.value))+' '+x.unit}
+function metrics(){
+ let n=top('Typed metrics','Check original values, units, source and measurement perimeter before a record enters the ledger. Original seed metrics remain view-only.');
+ const ids=new Set(db.sources.map(s=>s.id)), typed=db.metrics.filter(m=>!K.isLegacyMetric(m));
+ n.append(table(['Metric / source','Original value','Type / basis','Measurement / scope','Canonical display'],db.metrics.map(m=>{
+  let old=K.isLegacyMetric(m), z=old?null:K.normalizeMetric(m,ids);
+  return [m.label+' · '+m.source+(m.id?' · '+m.id:''),formatMetric(m),old?'Legacy baseline':m.kind+' / '+m.basis+' / '+m.status,day(m.asOf)+' · '+m.scope,z&&z.canonicalValue!==null?z.canonicalValue+' '+z.canonicalUnit:old?'View only':'Unknown'];
+ }),[1,4]));
+ let c=card();add(c,el('h3','Validate or append metric JSON'),el('p','Use an existing source ID and an exact locator. Unknown values are null; reported units are never silently relabeled. The validator does not establish factual truth or completed performance.','muted'));
+ let area=el('textarea');area.id='metric-json';area.rows=13;area.setAttribute('aria-label','Typed metric JSON');
+ area.value=JSON.stringify({id:'NEW-METRIC-ID',label:'Describe the measure',value:null,unit:'USD',kind:'amount',concept:'distinct_measure_concept',scope:'Specify entity, asset/cohort and denominator',basis:'stock',asOf:null,source:db.sources[0]?.id||'SOURCE-ID',locator:'Exact document/table/row',status:'missing',qualifier:'unknown'},null,2);
+ let output=el('pre',undefined,'mono');output.id='metric-result';output.style.whiteSpace='pre-wrap';output.style.overflowWrap='anywhere';output.setAttribute('role','status');
+ function inspect(append){
+  try{
+   const m=JSON.parse(area.value), normalized=K.normalizeMetric(m,ids), next=structuredClone(db);
+   const prior=next.metrics.find(x=>x.id===m.id);
+   if(prior&&K.stable(prior)!==K.stable(m))throw Error('Conflicting ID '+m.id+'; use a new ID for a correction');
+   if(!prior)next.metrics.push(m);K.validate(next);
+   if(append&&!prior){db=next;stamp('append metric',m.id);persist();msg('Metric appended; original value and unit preserved.');render();return;}
+   output.textContent=(prior?'Existing identical record. ':'Valid. ')+JSON.stringify(normalized,null,2);
+  }catch(e){output.textContent='Rejected: '+e.message;}
+ }
+ add(c,area,button('Validate metric',()=>inspect(false),'primary'),button('Append validated metric',()=>inspect(true)),output);n.append(c);
+ let p=card();add(p,el('h3','Compare matching typed records'),el('p','Difference of displayed source values (right minus left). Scope, concept, kind, basis, date, period and unit family must match; unknown and qualified values are not operands.','muted'));
+ if(typed.length<2){p.append(el('p','Append two compatible typed records to compare.'));}else{
+  const a=el('select'),b=el('select');a.setAttribute('aria-label','Left metric');b.setAttribute('aria-label','Right metric');for(const m of typed){for(const select of [a,b]){const o=el('option',m.id+' · '+m.label);o.value=m.id;select.append(o);}}b.selectedIndex=1;
+  const result=el('pre',undefined,'mono');result.style.whiteSpace='pre-wrap';result.setAttribute('role','status');
+  add(p,a,b,button('Compare',()=>{try{result.textContent=JSON.stringify(K.compareMetrics(typed.find(m=>m.id===a.value),typed.find(m=>m.id===b.value),ids),null,2);}catch(e){result.textContent='Rejected: '+e.message;}}),result);
+ }
+ n.append(p);return n;
+}
+
 function reconcile(){let n=top('Reconciliation','Integer-dollar sums, exact count checks, displayed-percentage tolerance; conservative whole-dollar rounding envelope. No inference of underlying legal correctness.');let filter=el('select');[['all','All tables'],['REVIEW','Review only'],['RECONCILES','Reconciled only'],['INCOMPLETE','Incomplete only']].forEach(([v,l])=>{let opt=el('option',l);opt.value=v;filter.append(opt)});filter.value=statusFilter;filter.onchange=()=>{statusFilter=filter.value;render()};n.append(filter);let block=el('div');block.style.marginTop='15px';n.append(block);for(const t of db.tables){let r=K.check(t);if(statusFilter!=='all'&&statusFilter!==r.status)continue;let c=el('details');c.open=r.status==='REVIEW';let sm=el('summary');add(sm,el('strong',`${t.id} · ${t.entity} — ${t.kind}`),el('span','  '+r.status,r.status==='REVIEW'?'warn':'good'));c.append(sm);let g=el('div',undefined,'grid');g.style.marginTop='15px';g.append(metric('Published total',money(t.total),t.asOf),metric('Populated sum',money(r.subtotal),`${r.missing} blank amount entries`),metric('Difference',money(r.gap),r.amountStatus));c.append(g);add(c,el('small',`Count: ${num(r.countSum)} vs ${num(t.totalCount)} · ${r.countStatus}. Rounding envelope ±${money(r.tolerance)} (exact ${r.tolerance} USD). Percentage mismatches: ${r.percentFlags.length}.`));let flags=new Set(r.percentFlags.map(x=>x.label));c.append(table(['Category','Count','Published USD','Published %','Implied %'],t.rows.map(x=>[x.label,num(x.count),money(x.amount),x.percent===null?'Blank':x.percent.toFixed(t.percentDigits),x.amount===null?'Unknown':((x.amount/t.total*100).toFixed(2))+(flags.has(x.label)?' !':'')]),[1,2,3,4]));let src=db.sources.find(x=>x.id===t.source);add(c,el('p',t.scope,'muted'),link(src.title,src.url),el('small',' · '+t.locator));block.append(c)}return n}
 function findings(){let n=top('Findings and referral workbench','Review facts, inference, missing evidence and remedy separately. Export drafts only; no transmission or filing.');let box=el('input');box.placeholder='Filter by title, entity, category or status';box.value=search;box.oninput=()=>{search=box.value;populate()};n.append(box);let out=el('div');out.style.marginTop='14px';n.append(out);function populate(){out.replaceChildren();for(const f of db.findings.filter(x=>JSON.stringify(x).toLowerCase().includes(search.toLowerCase()))){let c=card();add(c,el('div',`${f.id} · ${f.category} · ${f.status}`,'tag'),el('h3',f.title),el('p',`${f.entity||'Unknown'} · ${f.asset||'Unknown'}`,'muted'),el('small',`Event ${day(f.eventDate)} | Published ${day(f.publicationDate)} | Effective ${day(f.effectiveDate)}`));for(const [l,k] of [['Observation','observation'],['Inference / limits','inference'],['Missing evidence','missing'],['Remedy','remedy']]){add(c,el('h3',l),el('p',f[k]||'Unresolved'))}let sourceRow=el('p');f.sourceIds.forEach(id=>{let s=db.sources.find(x=>x.id===id);add(sourceRow,link(id,s.url),document.createTextNode('  '))});add(c,sourceRow,button('Export draft review packet · '+(f.route||'Unassigned'),()=>download(f.id+'-review.md',K.packet(db,f),'text/markdown')));out.append(c)}}populate();let d=el('details');d.append(el('summary','Append a source-linked finding or correction'));let form=el('form');let controls={};for(const [k,l] of [['title','Finding title'],['entity','Entity'],['asset','Asset / cohort / security'],['category','Category'],['status','Status (allegation, observed, inference, finding, adjudication)'],['eventDate','Event date (YYYY-MM-DD or blank)'],['publicationDate','Publication date or blank'],['effectiveDate','Effective date or blank'],['sourceIds','Existing source IDs, comma separated'],['observation','Observation'],['inference','Inference / limits'],['missing','Missing evidence'],['remedy','Remedy'],['route','Review channel']]){let input=el(['observation','inference','missing','remedy'].includes(k)?'textarea':'input');input.id='f-'+k;if(['title','observation','sourceIds'].includes(k))input.required=true;let label=el('label',l);label.htmlFor=input.id;controls[k]=input;add(form,label,input)}let submit=el('button','Append finding','primary');submit.type='submit';form.append(submit);form.onsubmit=e=>{e.preventDefault();try{let f={id:newId('F'),lawfulCashFlow:null,operationalCashFlow:null};for(let k in controls)f[k]=controls[k].value.trim()||null;f.sourceIds=(f.sourceIds||'').split(',').map(x=>x.trim()).filter(Boolean);let next=structuredClone(db);next.findings.push(f);db=K.validate(next);stamp('append finding',f.id);persist();msg('Appended '+f.id+'; earlier records preserved.');render()}catch(e){msg(e.message)}};d.append(form);n.append(d);return n}
 function sources(){let n=top('Source registry','Primary-source locators and separately recorded local file fingerprints. Seed values are transcribed observations; original document bytes have not been bundled.');n.append(table(['ID / document','Published / checked','Locator'],db.sources.map(s=>[add(el('div'),el('strong',s.id),el('div'),link(s.title,s.url)),`${day(s.publication)} / ${day(s.verified)}`,s.locator||'Unspecified'])));let d=el('details');d.append(el('summary','Append source record'));let f=el('form'),a={};for(const [k,l] of [['id','Unique ID'],['title','Title'],['url','HTTPS original source URL'],['publication','Publication / filing date'],['verified','Date directly reviewed (blank if not reviewed)'],['locator','Document locator / scope']]){let i=el('input');i.id='s-'+k;i.required=['id','title','url'].includes(k);let label=el('label',l);label.htmlFor=i.id;a[k]=i;add(f,label,i)}let sb=el('button','Append source','primary');sb.type='submit';f.append(sb);f.onsubmit=e=>{e.preventDefault();try{let next=structuredClone(db),s={};for(let k in a)s[k]=a[k].value.trim()||null;next.sources.push(s);db=K.validate(next);stamp('append source',s.id);persist();msg('Source appended.');render()}catch(e){msg(e.message)}};d.append(f);n.append(d);let c=card();add(c,el('h3','Fingerprint a local source copy'),el('p','Select an existing source, then select its original saved file. SHA-256 is calculated locally; only filename, byte size and digest are retained. The original file remains your responsibility. A hash proves identity of bytes, not truth or acquisition time.'));let sel=el('select');for(let s of db.sources){let o=el('option',s.id+' · '+s.title);o.value=s.id;sel.append(o)}let file=el('input');file.type='file';add(c,sel,file,button('Record SHA-256',async()=>{try{if(!file.files.length)throw Error('Choose a local file');if(!globalThis.crypto?.subtle)throw Error('Web Crypto unavailable in this browser context. Use localhost or shasum -a 256 externally.');let f=file.files[0];let hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer()))).map(x=>x.toString(16).padStart(2,'0')).join('');db.attachments.push({id:newId('A'),sourceId:sel.value,name:f.name,bytes:f.size,sha256:hash,recorded:new Date().toISOString()});stamp('fingerprint',sel.value+' '+hash);persist();msg('SHA-256 recorded.');render()}catch(e){msg(e.message)}}));if(db.attachments.length)c.append(table(['Source','File / bytes','SHA-256'],db.attachments.map(x=>[x.sourceId,x.name+' / '+num(x.bytes),x.sha256])));n.append(c);return n}
 function coverage(){let n=top('Coverage and competence','Open research lanes. Links are starting points, not proof that their latest records have been inspected.');n.append(table(['Lane','Scope','Retrieval target','State'],db.queue.map(q=>[link(q.lane,q.source),q.scope,q.need,q.state])));let c=card();add(c,el('h3','Routing by institutional competence'),table(['Review channel','Question / evidence'],[['ED / FSA','Authority, eligibility, servicing, implementation, corrections'],['OIG / GAO','Program integrity, contracting, audit controls and performance'],['SEC','Specific securities representations, transaction nexus, corrections'],['CFPB / state regulators','Consumer servicing and disclosure within applicable jurisdiction'],['Courts / borrower counsel','Preserved claims, standing, operative relief, deadlines and scope'],['Congress / public-interest organizations','Source-backed systemic oversight; no automatic submissions']]));n.append(c);return n}
 function journal(){let n=top('Local event journal','Append-oriented activity record; not cryptographically immutable. Import conflicts are rejected, rather than silently replacing records.');n.append(table(['Recorded time','Action','Detail'],db.events.map(x=>[x.time,x.action,x.detail])));n.append(el('p',saveState,'muted'));return n}
-function render(){nav();$('view').replaceChildren(({Overview:overview,Reconciliation:reconcile,Findings:findings,Sources:sources,Coverage:coverage,Journal:journal}[page])())}
+function render(){nav();$('view').replaceChildren(({Overview:overview,Reconciliation:reconcile,Metrics:metrics,Findings:findings,Sources:sources,Coverage:coverage,Journal:journal}[page])())}
 $('export').onclick=()=>{stamp('export','Full ledger');persist();download('kusanagi-ledger-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify(db,null,2));msg('Ledger exported; retain this file as an independent backup.');if(page==='Journal')render()};$('import').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{try{if(!e.target.files.length)return;let incoming=JSON.parse(await e.target.files[0].text());db=K.merge(db,incoming);stamp('merge',e.target.files[0].name);persist();msg('Ledger merged; existing records unchanged.');render()}catch(e){msg('Import rejected: '+e.message)}finally{e.target.value=''}};render();
 </script></body></html>
