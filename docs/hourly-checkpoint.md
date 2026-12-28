@@ -10,6 +10,12 @@ Established 2026-12-07. KUSANAGI is a portfolio-scale public-record research and
 4. Commit verified public-source evidence or reproducible improvements only. Use dated records under `evidence/` and update dated spot inputs when source releases change. Never backdate knowledge. Check branch head, reject conflicts and verify writes. Nontrivial code changes require reviewable branches and tests. No force pushes or destructive rewrites.
 5. Notify only for material evidence, substantial reproducible milestones, verified deadlines or serious coverage/access failures requiring attention. Explain the affected cohort/security, operative posture, practical effect, source and outstanding inference. No repetitive no-change notices.
 
+## Traceability annex · December 28, 2026
+
+At each checkpoint inspect [the annex](traceability.md) at the current main commit. Run `node trace/check.js --json` with the matching [ledger](../trace/ledger.json) and view. If execution or coverage fails, identify the unchecked parts in the private run record. Never label an unavailable test a pass.
+
+Compare the new public evidence with the specific open steps. Distinguish who sent what, who received it and when, who held authority then and what actually changed for the beneficiary. Prioritize new material evidence, then rotate the unresolved questions. Follow the [revision and testing procedure](../trace/README.md) when evidence changes a finding. Preserve distinct reporting, action and correction dates. Do not write a fresh record merely because a check ran.
+
 ## Publication and authority
 
 No personal correspondence, medical information, individual account records, secrets, private-person monitoring or unverified accusations enter this repository. Public records are not indiscriminately copied; use necessary public evidence and appropriate redaction. Preserve original records and corrections separately. Git history is not immutable by itself and hashes do not authenticate source claims.
