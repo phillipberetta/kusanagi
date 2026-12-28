@@ -1,0 +1,1225 @@
+{
+  "schema": "kusanagi/traceability/1",
+  "reviewed": "2026-12-28",
+  "sources": [
+    {
+      "id": "VFA",
+      "title": "ED and ECMC · 2026 Voluntary Flexible Agreement",
+      "url": "https://fsapartners.ed.gov/sites/default/files/2026-10/EducationalCreditManagementCorporation%28ECMC%29Redacted2026.pdf",
+      "pin": "PDF pp. 1–3, 5, 8 · §§3, 4(e), 5(a)–(b), 8(f), signatures. ECMC signed July 28 and ED signed July 31.",
+      "permits": [
+        "term"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": "2026-08-01",
+      "available": null,
+      "origin": "VFA",
+      "appliesTo": [
+        "FEE",
+        "DISPUTE"
+      ]
+    },
+    {
+      "id": "BLACK",
+      "title": "Black v. ECMC · 459 F.3d 796 (7th Cir.)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/459/796/489611/",
+      "pin": "Part I, proof-of-claim paragraph and parenthetical on correction after mandate. Opinion reprint.",
+      "permits": [
+        "direction",
+        "report"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": "2006-08-16",
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "BLACK",
+      "appliesTo": [
+        "MANDATE"
+      ]
+    },
+    {
+      "id": "FSA",
+      "title": "Federal Student Aid · SAVE questions",
+      "url": "https://studentaid.gov/articles/save/",
+      "pin": "Questions 2–3, receipt example, final notice and plan placement.",
+      "permits": [
+        "guidance"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "FSA",
+      "appliesTo": [
+        "NOTICE"
+      ]
+    },
+    {
+      "id": "AID",
+      "title": "Aidvantage · Federal Loan Repayment Center",
+      "url": "https://aidvantage.studentaid.gov/federal-loan-repayment-center",
+      "pin": "FAQ on the deadline for choosing a new plan. Indexed production wording, direct page requires scripting.",
+      "permits": [
+        "guidance"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "AID",
+      "appliesTo": [
+        "NOTICE"
+      ]
+    },
+    {
+      "id": "BUY",
+      "title": "Department of Education · response to Senate inquiry",
+      "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/ed_response.pdf",
+      "pin": "Printed p. 3, May buyback flows and mid-June cumulative applications. Letter date on p. 1.",
+      "permits": [
+        "intake",
+        "processing"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": "2025-07-21",
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "ED-BUYBACK",
+      "appliesTo": [
+        "BUYBACK"
+      ]
+    },
+    {
+      "id": "TOP",
+      "title": "Fiscal Service · TOP public FAQ",
+      "url": "https://fiscal.treasury.gov/debt-management/treasury-offset-program-top/faqs-for-the-public",
+      "pin": "Missing collections and FedWire Payments Getting Blocked. Page last updated March 6, 2026.",
+      "permits": [
+        "guidance"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "TOP",
+      "appliesTo": [
+        "OFFSET"
+      ]
+    },
+    {
+      "id": "CFR",
+      "title": "31 CFR §285.5 · centralized offset",
+      "url": "https://www.law.cornell.edu/cfr/text/31/285.5",
+      "pin": "(a), (d)(6)–(10), (f), (h)–(j). LII reproduction. Payment-specific rules and exceptions matter.",
+      "permits": [
+        "term"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "CFR",
+      "appliesTo": [
+        "OFFSET"
+      ]
+    },
+    {
+      "id": "USDS",
+      "title": "Nelnet Servicing · 91003123D0005, P00020",
+      "url": "https://www.sec.gov/Archives/edgar/data/1258602/000125860224000050/exhibit102servicingamend.htm",
+      "pin": "SEC 0001258602-24-000050, Ex. 10.2, signed March 26, 2024. Conformed pp. 33, 81–82, records management xvii and EDAR clause.",
+      "permits": [
+        "term"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "USDS",
+      "appliesTo": [
+        "CONTRACT"
+      ]
+    },
+    {
+      "id": "EDAR",
+      "title": "EDAR 3452.201-70 · contracting officer’s representative",
+      "url": "https://www.acquisition.gov/node/58929/printable/print",
+      "pin": "Paragraphs (a)–(b), inspection, recommendation and changes. Same clause as the conformed instrument.",
+      "permits": [
+        "term"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "USDS",
+      "appliesTo": [
+        "CONTRACT"
+      ]
+    },
+    {
+      "id": "SLM",
+      "title": "SLM Student Loan Trust 2012-2 · servicing report",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540960/000114036126047355/ef20086405_ex99-1.htm",
+      "pin": "SEC 0001140361-26-047355, Ex. 99.1, pp. 1–3 and 5, I.B, II.A and noncash activity. Distribution November 25, 2026.",
+      "permits": [
+        "report",
+        "reported-receipt",
+        "reported-posting"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "SLM-10D",
+      "appliesTo": [
+        "TRUST"
+      ]
+    },
+    {
+      "id": "TEN",
+      "title": "SLM 2012-2 · Form 10-D",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540960/000114036126047355/ef20086405_10d.htm",
+      "pin": "Item 1 and signatures, signed December 8, 2026. Same reporting package as Exhibit 99.1.",
+      "permits": [
+        "report"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "SLM-10D",
+      "appliesTo": [
+        "TRUST"
+      ]
+    },
+    {
+      "id": "DUTY",
+      "title": "Missouri §173.385 · distribution power and schedule",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=173.385",
+      "pin": "Subsections 1(9) and 2, including conditions for delay.",
+      "permits": [
+        "authority"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": "2007-08-28",
+      "available": null,
+      "origin": "DUTY",
+      "appliesTo": [
+        "FUND"
+      ]
+    },
+    {
+      "id": "FUND",
+      "title": "Missouri §173.392 · fund administration",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=173.392",
+      "pin": "Subsections 1 and 3, state treasurer, Office of Administration and interest credit.",
+      "permits": [
+        "authority"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": "2007-08-28",
+      "available": null,
+      "origin": "FUND",
+      "appliesTo": [
+        "FUND"
+      ]
+    },
+    {
+      "id": "AUDIT",
+      "title": "Missouri State Auditor · 2010-87",
+      "url": "https://auditor.mo.gov/press/2010-87.pdf#page=10",
+      "pin": "July 2010, printed pp. 5–6. Narrative payment date and December 2007 row, transfer and accrued interest columns. Exact release day unknown.",
+      "permits": [
+        "reported-transfer",
+        "reported-credit",
+        "report"
+      ],
+      "reviewed": "2026-12-28",
+      "issued": null,
+      "published": null,
+      "filed": null,
+      "effective": null,
+      "available": null,
+      "origin": "AUDIT",
+      "appliesTo": [
+        "FUND"
+      ]
+    }
+  ],
+  "traces": [
+    {
+      "id": "FEE",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Who could authorize collection costs?",
+      "scope": "ECMC · defaulted FFEL loans under the August 2026 agreement",
+      "actor": "The Secretary directs collection in writing. ECMC assesses the charge as guaranty agency.",
+      "benefit": "The borrower bears a valid charge. A separate account-maintenance fee runs from ED to ECMC.",
+      "basis": [
+        "VFA"
+      ],
+      "rule": "Section 5(a) conditions reasonable costs on the Secretary providing written authorization to initiate collections. Section 3 excludes bankruptcy and active-judgment loans, including later entry.",
+      "limit": "An executed agreement identifies a condition. It cannot supply a missing direction or establish a particular assessment.",
+      "next": "Find the signed direction, operative dates, scope and evidence of provision to ECMC. Match the cost calculation to the charge, collection and any reversal.",
+      "memo": "2026-12-07-ecmc-vfa-authority-bridge.md",
+      "checks": [
+        {
+          "id": "terms",
+          "kind": "term",
+          "test": "Executed agreement",
+          "proof": {
+            "trace": "FEE",
+            "step": "terms",
+            "kind": "term",
+            "source": "VFA",
+            "finding": "Section 5(a) states the prerequisite. Section 4(e) separately addresses involuntary action.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "eligible",
+          "kind": "scope",
+          "test": "Covered default and exclusions at the action date",
+          "proof": null
+        },
+        {
+          "id": "writing",
+          "kind": "authority",
+          "test": "Written direction covering this action",
+          "proof": null
+        },
+        {
+          "id": "delivery",
+          "kind": "receipt",
+          "test": "ECMC receipt record for that direction",
+          "proof": null
+        },
+        {
+          "id": "charge",
+          "kind": "posting",
+          "test": "Dated reasonable-cost assessment",
+          "proof": null
+        },
+        {
+          "id": "paid",
+          "kind": "settlement",
+          "test": "Actual collection and allocation",
+          "proof": null
+        },
+        {
+          "id": "cure",
+          "kind": "correction",
+          "test": "Reversal or refund delivered if owed",
+          "proof": null
+        }
+      ],
+      "measures": [],
+      "relations": []
+    },
+    {
+      "id": "DISPUTE",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Which receipt starts the decision period?",
+      "scope": "ECMC · dispute over a payment due from the Secretary to the guaranty agency",
+      "actor": "The Secretary gives an initial determination and decides the dispute. ECMC may submit a written response.",
+      "benefit": "ECMC is the possible payee. The Secretary is the possible payer.",
+      "basis": [
+        "VFA"
+      ],
+      "rule": "Under §8(f), the Secretary has 30 days from receipt of the agency’s submission to issue a final decision.",
+      "limit": "This period concerns the agency’s payment dispute only. No calendar deadline can be assigned from signatures, mailing or the agreement date.",
+      "next": "Match the initial determination and written submission to the Secretary’s dated intake. Obtain the decision and separate payment evidence.",
+      "memo": "2026-12-07-ecmc-vfa-authority-bridge.md",
+      "checks": [
+        {
+          "id": "terms",
+          "kind": "term",
+          "test": "Decision period",
+          "proof": {
+            "trace": "DISPUTE",
+            "step": "terms",
+            "kind": "term",
+            "source": "VFA",
+            "finding": "Section 8(f) designates the decision maker and the event that starts the period.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "initial",
+          "kind": "decision",
+          "test": "Initial determination communicated",
+          "proof": null
+        },
+        {
+          "id": "submitted",
+          "kind": "dispatch",
+          "test": "ECMC written submission sent",
+          "proof": null
+        },
+        {
+          "id": "received",
+          "kind": "receipt",
+          "test": "Secretary received that submission",
+          "proof": null
+        },
+        {
+          "id": "decided",
+          "kind": "decision",
+          "test": "Final decision issued",
+          "proof": null
+        },
+        {
+          "id": "paid",
+          "kind": "settlement",
+          "test": "Resulting amount delivered if due",
+          "proof": null
+        }
+      ],
+      "measures": [],
+      "relations": []
+    },
+    {
+      "id": "MANDATE",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Did the district court make the correction?",
+      "scope": "Black v. ECMC · historical court record, August 2006",
+      "actor": "Seventh Circuit identified the mismatch. The district court was to correct its figure after receiving the mandate.",
+      "benefit": "The correction concerns a court statement. No payment consequence is established.",
+      "basis": [
+        "BLACK"
+      ],
+      "rule": "The appellate opinion distinguishes the proof of claim from the figure recited below.",
+      "limit": "A difference in stated costs cannot establish overcollection. The 2006 decision supplies no evidence of a 2026 direction.",
+      "next": "Recover the district docket entry for receipt of the mandate and a corrected opinion or order with the revised amount.",
+      "memo": null,
+      "checks": [
+        {
+          "id": "opinion",
+          "kind": "direction",
+          "test": "Appellate instruction",
+          "proof": {
+            "trace": "MANDATE",
+            "step": "opinion",
+            "kind": "direction",
+            "source": "BLACK",
+            "finding": "The panel identified the correction to make after mandate receipt.",
+            "event": "2006-08-16",
+            "period": null
+          }
+        },
+        {
+          "id": "amounts",
+          "kind": "report",
+          "test": "Amounts reproduced in the opinion",
+          "proof": {
+            "trace": "MANDATE",
+            "step": "amounts",
+            "kind": "report",
+            "source": "BLACK",
+            "finding": "Proof of claim $1,393.13. District opinion $1,394.08.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "issued",
+          "kind": "dispatch",
+          "test": "Mandate issued",
+          "proof": null
+        },
+        {
+          "id": "received",
+          "kind": "receipt",
+          "test": "District court received mandate",
+          "proof": null
+        },
+        {
+          "id": "amended",
+          "kind": "correction",
+          "test": "Corrected document entered",
+          "proof": null
+        }
+      ],
+      "measures": [
+        {
+          "id": "district",
+          "step": "amounts",
+          "unit": "USD-cent",
+          "value": 139408,
+          "basis": "claim-figure"
+        },
+        {
+          "id": "claim",
+          "step": "amounts",
+          "unit": "USD-cent",
+          "value": 139313,
+          "basis": "claim-figure"
+        }
+      ],
+      "relations": [
+        {
+          "label": "Difference in court figures",
+          "terms": [
+            "district",
+            "-claim"
+          ],
+          "equals": null
+        }
+      ]
+    },
+    {
+      "id": "NOTICE",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "When did the servicer’s notice reach the borrower?",
+      "scope": "SAVE · initial notice, final notice and actual plan placement",
+      "actor": "The servicer sends the notice. The borrower is its intended recipient. Authority for a specific assignment must be shown separately.",
+      "benefit": "The borrower needs an ascertainable response window and an accurate plan record.",
+      "basis": [
+        "FSA",
+        "AID"
+      ],
+      "rule": "FSA uses receipt of the servicer notice for its 90-day example and describes a further final notice. Aidvantage uses the sending date for the 90 days.",
+      "limit": "Keep the two dates and any printed deadline side by side. Neither public page proves dispatch, receipt, a binding deadline or a valid assignment.",
+      "next": "Recover both notice versions with dispatch, delivery and access evidence. Identify the controlling instrument, authorized decision maker, effective date and account posting.",
+      "memo": "2026-12-07-save-notice-pslf-remedy-bridge.md",
+      "checks": [
+        {
+          "id": "fsa",
+          "kind": "guidance",
+          "test": "FSA timing description",
+          "proof": {
+            "trace": "NOTICE",
+            "step": "fsa",
+            "kind": "guidance",
+            "source": "FSA",
+            "finding": "Its example runs July 1 to September 29, 2026. FSA outreach and the servicer notice are distinct.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "aid",
+          "kind": "guidance",
+          "test": "Servicer timing description",
+          "proof": {
+            "trace": "NOTICE",
+            "step": "aid",
+            "kind": "guidance",
+            "source": "AID",
+            "finding": "The indexed FAQ measures from the date sent.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "created",
+          "kind": "creation",
+          "test": "Initial notice version created",
+          "proof": null
+        },
+        {
+          "id": "sent",
+          "kind": "dispatch",
+          "test": "Servicer dispatched this version",
+          "proof": null
+        },
+        {
+          "id": "delivered",
+          "kind": "delivery",
+          "test": "Delivery to the chosen channel",
+          "proof": null
+        },
+        {
+          "id": "received",
+          "kind": "receipt",
+          "test": "Borrower receipt of initial notice",
+          "proof": null
+        },
+        {
+          "id": "access",
+          "kind": "access",
+          "test": "First usable access",
+          "proof": null
+        },
+        {
+          "id": "final",
+          "kind": "dispatch",
+          "test": "Separate final notice and stated deadline",
+          "proof": null
+        },
+        {
+          "id": "final-received",
+          "kind": "receipt",
+          "test": "Borrower receipt of final notice",
+          "proof": null
+        },
+        {
+          "id": "order",
+          "kind": "authority",
+          "test": "Operative authority for the actual assignment",
+          "proof": null
+        },
+        {
+          "id": "assigned",
+          "kind": "decision",
+          "test": "Dated assignment decision",
+          "proof": null
+        },
+        {
+          "id": "posted",
+          "kind": "posting",
+          "test": "Effective plan reflected in ledger",
+          "proof": null
+        },
+        {
+          "id": "fixed",
+          "kind": "correction",
+          "test": "Corrected record and delivery if necessary",
+          "proof": null
+        }
+      ],
+      "measures": [],
+      "relations": []
+    },
+    {
+      "id": "BUYBACK",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Which requests ended in discharge?",
+      "scope": "PSLF buyback · May 2025 aggregate flows",
+      "actor": "FSA reports intake and processing. ED’s response does not identify the decision for any given case.",
+      "benefit": "Borrowers seek qualifying credit and discharge. Conditions of an individual agreement remain open.",
+      "basis": [
+        "BUY"
+      ],
+      "rule": "The two monthly counts describe different events. Both come from one ED response.",
+      "limit": "Subtraction describes flows only. It cannot measure a matched cohort, approval rate, queue growth, payment or discharge.",
+      "next": "Link request to decision, agreement, amount due, actual allocation, qualifying credit, discharge and any later reversal for the same case.",
+      "memo": "2026-12-26-pslf-buyback-2025-throughput-vintages.md",
+      "checks": [
+        {
+          "id": "received",
+          "kind": "intake",
+          "test": "Reported cases received",
+          "proof": {
+            "trace": "BUYBACK",
+            "step": "received",
+            "kind": "intake",
+            "source": "BUY",
+            "finding": "FSA reported 8,713 cases received in May.",
+            "event": null,
+            "period": [
+              "2025-05-01",
+              "2025-05-31"
+            ]
+          }
+        },
+        {
+          "id": "processed",
+          "kind": "processing",
+          "test": "Reported cases processed",
+          "proof": {
+            "trace": "BUYBACK",
+            "step": "processed",
+            "kind": "processing",
+            "source": "BUY",
+            "finding": "FSA reported 6,875 cases processed in May.",
+            "event": null,
+            "period": [
+              "2025-05-01",
+              "2025-05-31"
+            ]
+          }
+        },
+        {
+          "id": "matched",
+          "kind": "receipt",
+          "test": "Dated receipt for a matched request",
+          "proof": null
+        },
+        {
+          "id": "approved",
+          "kind": "authority",
+          "test": "Applicable terms and approval authority",
+          "proof": null
+        },
+        {
+          "id": "agreement",
+          "kind": "decision",
+          "test": "Agreement issued to that applicant",
+          "proof": null
+        },
+        {
+          "id": "paid",
+          "kind": "settlement",
+          "test": "Required payment received and allocated if due",
+          "proof": null
+        },
+        {
+          "id": "credited",
+          "kind": "credit",
+          "test": "Qualifying credit posted",
+          "proof": null
+        },
+        {
+          "id": "discharged",
+          "kind": "performance",
+          "test": "Discharge implemented and verified",
+          "proof": null
+        }
+      ],
+      "measures": [
+        {
+          "id": "received",
+          "step": "received",
+          "unit": "case",
+          "value": 8713,
+          "basis": "case-flow"
+        },
+        {
+          "id": "processed",
+          "step": "processed",
+          "unit": "case",
+          "value": 6875,
+          "basis": "case-flow"
+        }
+      ],
+      "relations": [
+        {
+          "label": "Intake less processing",
+          "terms": [
+            "received",
+            "-processed"
+          ],
+          "equals": null
+        }
+      ]
+    },
+    {
+      "id": "OFFSET",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Did a blocked payment generate a credit?",
+      "scope": "Treasury Offset Program · centralized collection of a referred nontax debt",
+      "actor": "The creditor agency certifies the debt. A disbursing official executes any offset. Fiscal Service transmits collections. The creditor records the credit.",
+      "benefit": "The payee and creditor need the same payment traced through deductions, fees, returns and corrections.",
+      "basis": [
+        "CFR",
+        "TOP"
+      ],
+      "rule": "Section 285.5 separates certification, actual collection and disposition. A FedWire block may precede reissue via another channel.",
+      "limit": "A blocked amount is no measure of offset. Fees may be netted or billed separately. Even a documented offset can precede creditor receipt and posting.",
+      "next": "Match the certified debt, payment reference, offset notice, fee treatment, remittance, creditor receipt, ledger and any adjustment.",
+      "memo": "2026-12-27-top-payment-rail-block-and-posting.md",
+      "checks": [
+        {
+          "id": "conditions",
+          "kind": "term",
+          "test": "Certification and transfer rules",
+          "proof": {
+            "trace": "OFFSET",
+            "step": "conditions",
+            "kind": "term",
+            "source": "CFR",
+            "finding": "See (d)(6)–(10) for certification and updates, (h)–(j) for notices, funds and fees.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "block",
+          "kind": "guidance",
+          "test": "Payment channel mechanics",
+          "proof": {
+            "trace": "OFFSET",
+            "step": "block",
+            "kind": "guidance",
+            "source": "TOP",
+            "finding": "The FAQ distinguishes a full FedWire block from an offset on a replacement ACH payment.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "cert",
+          "kind": "authority",
+          "test": "Applicable creditor certification and updates",
+          "proof": null
+        },
+        {
+          "id": "referred",
+          "kind": "dispatch",
+          "test": "Debt referred for offset",
+          "proof": null
+        },
+        {
+          "id": "accepted",
+          "kind": "receipt",
+          "test": "Referral accepted by Fiscal Service",
+          "proof": null
+        },
+        {
+          "id": "offset",
+          "kind": "performance",
+          "test": "Actual offset against eligible payment",
+          "proof": null
+        },
+        {
+          "id": "remitted",
+          "kind": "settlement",
+          "test": "Amount transmitted and fee basis",
+          "proof": null
+        },
+        {
+          "id": "received",
+          "kind": "receipt",
+          "test": "Creditor received funds",
+          "proof": null
+        },
+        {
+          "id": "posted",
+          "kind": "credit",
+          "test": "Creditor applied the credit",
+          "proof": null
+        },
+        {
+          "id": "refund",
+          "kind": "correction",
+          "test": "Reversal or refund confirmed if due",
+          "proof": null
+        }
+      ],
+      "measures": [],
+      "relations": []
+    },
+    {
+      "id": "CONTRACT",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Who may change a servicing contract?",
+      "scope": "Nelnet Servicing · USDS modification P00020, 2024 text",
+      "actor": "A designated servicer official attests to training. The representative inspects and recommends. The contracting officer authorizes changes to contract terms.",
+      "benefit": "FSA receives the evidence. The contractor remains responsible for the required work under the applicable instrument.",
+      "basis": [
+        "USDS",
+        "EDAR"
+      ],
+      "rule": "Annual training runs 60 calendar days from materials receipt. A change affecting terms, conditions or price needs written contracting officer authorization.",
+      "limit": "Do not make a recommendation, a certificate or an attestation stand in for the change instrument. Procurement authority does not resolve borrower entitlement.",
+      "next": "For the training duty, recover materials receipt, completion and attestation. For any claimed change, find the applicable version and written approval.",
+      "memo": "2026-12-27-usds-training-attestation-and-co-authority.md",
+      "checks": [
+        {
+          "id": "training",
+          "kind": "term",
+          "test": "Annual training clause",
+          "proof": {
+            "trace": "CONTRACT",
+            "step": "training",
+            "kind": "term",
+            "source": "USDS",
+            "finding": "Conformed xvii separates materials receipt, completion certificates and official attestation.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "change",
+          "kind": "term",
+          "test": "Contract change clause",
+          "proof": {
+            "trace": "CONTRACT",
+            "step": "change",
+            "kind": "term",
+            "source": "EDAR",
+            "finding": "The representative’s technical role excludes authorization of changes to terms, conditions or price.",
+            "event": null,
+            "period": null
+          }
+        },
+        {
+          "id": "materials",
+          "kind": "receipt",
+          "test": "Training materials received",
+          "proof": null
+        },
+        {
+          "id": "trained",
+          "kind": "performance",
+          "test": "Annual training completed",
+          "proof": null
+        },
+        {
+          "id": "attested",
+          "kind": "dispatch",
+          "test": "Authorized official sent attestation",
+          "proof": null
+        },
+        {
+          "id": "ack",
+          "kind": "receipt",
+          "test": "Attestation received",
+          "proof": null
+        },
+        {
+          "id": "authorization",
+          "kind": "authority",
+          "test": "Written contracting officer approval of any claimed change",
+          "proof": null
+        }
+      ],
+      "measures": [],
+      "relations": []
+    },
+    {
+      "id": "TRUST",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "Who paid the reported guarantor principal?",
+      "scope": "SLM Student Loan Trust 2012-2 · October 2026 · Class A 78446YAA1 and Class B 78446YAB9",
+      "actor": "Navient Solutions is named master servicer and administrator. The aggregate row does not identify the paying guarantor.",
+      "benefit": "The trust reports collections. The classes identify securities only. Claim liability, support, recourse and final investor receipt require separate instruments and records.",
+      "basis": [
+        "SLM",
+        "TEN"
+      ],
+      "rule": "Exhibit 99.1 distinguishes principal receipts, a noncash capitalization flow and a balance awaiting capitalization.",
+      "limit": "No ECMC attribution, cash value for printed dashes, individual authority to capitalize, account credit or holder settlement follows from this report.",
+      "next": "Obtain the claim and party keys, applicable guarantee and servicing agreements, approval, remittance advice, bank and loan postings, and distribution evidence.",
+      "memo": "2026-12-16-slm-2012-2-guarantor-receipts-capitalization-bridge.md",
+      "checks": [
+        {
+          "id": "report",
+          "kind": "reported-receipt",
+          "test": "Principal receipts in II.A",
+          "proof": {
+            "trace": "TRUST",
+            "step": "report",
+            "kind": "reported-receipt",
+            "source": "SLM",
+            "finding": "Borrower $221,524.06, guarantor $379,686.86 and consolidation $227,691.27. Other listed components display dashes.",
+            "event": null,
+            "period": [
+              "2026-10-01",
+              "2026-10-31"
+            ]
+          }
+        },
+        {
+          "id": "noncash",
+          "kind": "reported-posting",
+          "test": "Noncash principal activity",
+          "proof": {
+            "trace": "TRUST",
+            "step": "noncash",
+            "kind": "reported-posting",
+            "source": "SLM",
+            "finding": "Capitalized interest was $376,434.46 for the month.",
+            "event": null,
+            "period": [
+              "2026-10-01",
+              "2026-10-31"
+            ]
+          }
+        },
+        {
+          "id": "stock",
+          "kind": "report",
+          "test": "Balance awaiting capitalization",
+          "proof": {
+            "trace": "TRUST",
+            "step": "stock",
+            "kind": "report",
+            "source": "SLM",
+            "finding": "The end-of-period stock was $2,032,685.39.",
+            "event": "2026-10-31",
+            "period": null
+          }
+        },
+        {
+          "id": "identity",
+          "kind": "scope",
+          "test": "Paying guarantor and matched claim",
+          "proof": null
+        },
+        {
+          "id": "authorization",
+          "kind": "authority",
+          "test": "Approval under applicable instrument",
+          "proof": null
+        },
+        {
+          "id": "receipt",
+          "kind": "receipt",
+          "test": "Dated trust receipt matched to sender",
+          "proof": null
+        },
+        {
+          "id": "settlement",
+          "kind": "settlement",
+          "test": "Bank reconciliation",
+          "proof": null
+        },
+        {
+          "id": "account",
+          "kind": "credit",
+          "test": "Loan-level application",
+          "proof": null
+        },
+        {
+          "id": "cap",
+          "kind": "authority",
+          "test": "Separate authority for each capitalization",
+          "proof": null
+        },
+        {
+          "id": "delivered",
+          "kind": "performance",
+          "test": "Holder distribution confirmed",
+          "proof": null
+        }
+      ],
+      "measures": [
+        {
+          "id": "borrower",
+          "step": "report",
+          "unit": "USD-cent",
+          "value": 22152406,
+          "basis": "principal-receipts"
+        },
+        {
+          "id": "guarantor",
+          "step": "report",
+          "unit": "USD-cent",
+          "value": 37968686,
+          "basis": "principal-receipts"
+        },
+        {
+          "id": "consolidation",
+          "step": "report",
+          "unit": "USD-cent",
+          "value": 22769127,
+          "basis": "principal-receipts"
+        },
+        {
+          "id": "total",
+          "step": "report",
+          "unit": "USD-cent",
+          "value": 82890219,
+          "basis": "principal-receipts"
+        },
+        {
+          "id": "capitalized",
+          "step": "noncash",
+          "unit": "USD-cent",
+          "value": 37643446,
+          "basis": "noncash-flow"
+        },
+        {
+          "id": "awaiting",
+          "step": "stock",
+          "unit": "USD-cent",
+          "value": 203268539,
+          "basis": "stock"
+        }
+      ],
+      "relations": [
+        {
+          "label": "Sum of populated components",
+          "terms": [
+            "borrower",
+            "guarantor",
+            "consolidation"
+          ],
+          "equals": "total"
+        }
+      ]
+    },
+    {
+      "id": "FUND",
+      "prior": null,
+      "reviewed": "2026-12-28",
+      "title": "How much of the installment moved in cash?",
+      "scope": "MOHELA · Lewis and Clark Discovery Fund, December 2007 installment",
+      "actor": "Missouri law authorizes the transfer. The state treasurer deposits funds and the Office of Administration administers them.",
+      "benefit": "MOHELA receives credit for qualifying interest. Appropriations and downstream project payments are separate events.",
+      "basis": [
+        "DUTY",
+        "FUND",
+        "AUDIT"
+      ],
+      "rule": "The schedule called for $5 million by December 31, subject to statutory delay provisions. Fund investment earnings reduce the distribution.",
+      "limit": "The auditor’s full installment includes interest. Do not book the interest as a second cash transfer or extend this result to a current balance.",
+      "next": "For settlement and end use, trace the deposit, appropriation and project-level vouchers. The installment arithmetic can already be reconciled.",
+      "memo": "2026-12-13-mohela-lcdi-audited-receipt-and-access-bridge.md",
+      "checks": [
+        {
+          "id": "power",
+          "kind": "authority",
+          "test": "Statutory transfer authority",
+          "proof": {
+            "trace": "FUND",
+            "step": "power",
+            "kind": "authority",
+            "source": "DUTY",
+            "finding": "Section 173.385 authorizes the fund transfer and specifies the installment schedule.",
+            "event": "2007-12-31",
+            "period": null
+          }
+        },
+        {
+          "id": "offset",
+          "kind": "authority",
+          "test": "Authority for interest credit",
+          "proof": {
+            "trace": "FUND",
+            "step": "offset",
+            "kind": "authority",
+            "source": "FUND",
+            "finding": "Section 173.392(3) directs the reduction for interest earned.",
+            "event": "2007-12-31",
+            "period": null
+          }
+        },
+        {
+          "id": "transfer",
+          "kind": "reported-transfer",
+          "test": "Audited transfer",
+          "proof": {
+            "trace": "FUND",
+            "step": "transfer",
+            "kind": "reported-transfer",
+            "source": "AUDIT",
+            "finding": "The auditor dates the $2,898,622 transfer to December 31, 2007.",
+            "event": null,
+            "period": [
+              "2007-12-01",
+              "2007-12-31"
+            ]
+          }
+        },
+        {
+          "id": "interest",
+          "kind": "reported-credit",
+          "test": "Audited interest applied",
+          "proof": {
+            "trace": "FUND",
+            "step": "interest",
+            "kind": "reported-credit",
+            "source": "AUDIT",
+            "finding": "The state auditor reports a $2,101,378 interest credit.",
+            "event": null,
+            "period": [
+              "2007-12-01",
+              "2007-12-31"
+            ]
+          }
+        },
+        {
+          "id": "installment",
+          "kind": "report",
+          "test": "Audited installment",
+          "proof": {
+            "trace": "FUND",
+            "step": "installment",
+            "kind": "report",
+            "source": "AUDIT",
+            "finding": "The auditor reports $5,000,000 in total payment including the credit, with $0 shortfall for this row.",
+            "event": null,
+            "period": [
+              "2007-12-01",
+              "2007-12-31"
+            ]
+          }
+        },
+        {
+          "id": "bank",
+          "kind": "receipt",
+          "test": "Independent settlement record",
+          "proof": null
+        },
+        {
+          "id": "use",
+          "kind": "performance",
+          "test": "Actual delivery to an appropriated project",
+          "proof": null
+        }
+      ],
+      "measures": [
+        {
+          "id": "transfer",
+          "step": "transfer",
+          "unit": "USD",
+          "value": 2898622,
+          "basis": "credited-installment"
+        },
+        {
+          "id": "interest",
+          "step": "interest",
+          "unit": "USD",
+          "value": 2101378,
+          "basis": "credited-installment"
+        },
+        {
+          "id": "installment",
+          "step": "installment",
+          "unit": "USD",
+          "value": 5000000,
+          "basis": "credited-installment"
+        },
+        {
+          "id": "shortfall",
+          "step": "installment",
+          "unit": "USD",
+          "value": 0,
+          "basis": "shortfall"
+        }
+      ],
+      "relations": [
+        {
+          "label": "Cash plus interest credit",
+          "terms": [
+            "transfer",
+            "interest"
+          ],
+          "equals": "installment"
+        }
+      ]
+    }
+  ]
+}

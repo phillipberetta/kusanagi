@@ -7,6 +7,10 @@ This is the evidentiary research layer. Private refinancing, Rule 10b-5 material
 
 December 7, 2026. Local, public-record workstation. Open `KUSANAGI.html` in a modern browser; no installation, account, API key or network required for core functions. Source links require internet and open only on selection. The app uses browser storage when available; export JSON backups explicitly. An existing ID cannot be overwritten by merging an imported ledger. Corrections require new IDs and references to earlier records. This is an append-oriented workflow, not an immutable or signed audit log. No automated submission, telemetry or private account collection is configured. The separate hourly factfinding task is documented in [the checkpoint protocol](docs/hourly-checkpoint.md).
 
+## Traceability annex
+
+[Review the evidence by arrangement](docs/traceability.md) or [run the offline checks](trace/README.md). Each trace distinguishes the governing instrument, actual receipt, authorized action, settlement, posting and corrective performance. Unresolved steps stay open. Run `node trace/check.js` and `node --test trace/test.js` from the repository root.
+
 ## Contents
 - `KUSANAGI.html`: standalone interface, embedded deterministic engine and source-transcribed seed.
 - `seed.json`: source registry, five complete or explicitly incomplete published table transcriptions, portfolio metrics, four findings and seven coverage lanes.
