@@ -15,12 +15,12 @@
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 5.04,
+      "value": 5.07,
       "unit": "percent",
-      "observed": "2026-12-28",
-      "published": "2026-12-28",
+      "observed": "2026-12-29",
+      "published": "2026-12-29",
       "source": "https://home.treasury.gov/",
-      "note": "Treasury indexed Data Center panel dated Dec 28 displays 5.04%, unchanged from Dec 24; Dorworth Dec 28 Treasury series reproduction corroborates date and figure, not an independent measurement. Dynamic table did not expose numerical rows or publication timestamp. First availability unknown. Separate from H.15 release and intraday quotes."
+      "note": "Treasury indexed Data Center panel dated Dec 29: 5.07%; indexed Treasury December table metadata reports Dec 29 20:48 UTC publication, but direct rendered table returned no numerical rows. 500metrics Dec 29 reproduction corroborates 5.07% vs Dec 28 5.04% (same Treasury series, not independent measurement). Exact first availability unverified. Daily par curve, not intraday quote; H.15 remains Dec 28 observation."
     },
     {
       "id": "ACM10",
