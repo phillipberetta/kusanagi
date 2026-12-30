@@ -1,26 +1,26 @@
 {
   "schema": "kusanagi/spot/0.1",
-  "reviewed": "2026-12-29",
+  "reviewed": "2026-12-30",
   "market": [
     {
       "id": "DGS10",
       "label": "10-year Treasury constant maturity yield (H.15)",
-      "value": 5.04,
+      "value": 5.07,
       "unit": "percent",
-      "observed": "2026-12-28",
-      "published": "2026-12-29",
+      "observed": "2026-12-29",
+      "published": "2026-12-30",
       "source": "https://fred.stlouisfed.org/series/DGS10",
-      "note": "FRED production page Dec 29 3:16 PM CST (21:16 UTC): Dec 28 5.04%, Dec 24 5.04%; Dec 25 blank (markets closed). Board H.15 Dec 29 release, nominal 10-year row, confirms both observations. Next FRED release Dec 30. First availability not independently timestamped. Newly released daily observation, unchanged level; not intraday quote or borrower rate."
+      "note": "FRED production page updated Dec 30 3:16 PM CST (21:16 UTC): Dec 29 5.07%, Dec 28 5.04%, Dec 25 blank. Board H.15 Dec 30 release, nominal 10-year row, confirms both observations. Next FRED release Dec 31. First availability not independently timestamped. Daily observation, not intraday quote or borrower rate."
     },
     {
       "id": "TREASURY-CMT10",
       "label": "Treasury daily 10-year par curve (CMT; separate release)",
-      "value": 5.07,
+      "value": 5.06,
       "unit": "percent",
-      "observed": "2026-12-29",
-      "published": "2026-12-29",
-      "source": "https://home.treasury.gov/",
-      "note": "Treasury indexed Data Center panel dated Dec 29: 5.07%; indexed Treasury December table metadata reports Dec 29 20:48 UTC publication, but direct rendered table returned no numerical rows. 500metrics Dec 29 reproduction corroborates 5.07% vs Dec 28 5.04% (same Treasury series, not independent measurement). Exact first availability unverified. Daily par curve, not intraday quote; H.15 remains Dec 28 observation."
+      "observed": "2026-12-30",
+      "published": "2026-12-30",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve",
+      "note": "Treasury indexed December table, Dec 30 row 10 Yr 5.06%, Dec 29 5.07%; indexed publication metadata 20:44 UTC Dec 30. GlobalCharts daily Treasury curve reproduction corroborates the row; same source, not independent measurement. Direct rendered table returned no numerical rows. First availability unverified. Daily par curve, not intraday quote."
     },
     {
       "id": "ACM10",
@@ -30,7 +30,7 @@
       "observed": null,
       "published": null,
       "source": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "note": "NY Fed landing page and workbook URL retried Dec 29; numerical primary data inaccessible. No proxy substituted. Primary value, observation date, vintage and publication time remain unknown."
+      "note": "NY Fed landing page and workbook URL retried Dec 30; numerical primary data inaccessible. No proxy substituted. Primary value, observation date, vintage and publication time remain unknown."
     },
     {
       "id": "FACILITY-SPREAD",
