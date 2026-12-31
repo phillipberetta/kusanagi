@@ -51,7 +51,7 @@ function calculations(t, steps) {
     label(r.label);
     assert(Array.isArray(r.terms) && r.terms.length >= 2, 'missing operands');
     const used = new Set();
-    let unit, sum = 0, interval, basis;
+    let unit, sum = 0, interval, basis, firstStep;
     for (const name of [...r.terms, ...(r.equals === null ? [] : [r.equals])]) {
       const id = name.replace(/^-/,'');
       assert(!used.has(id), 'duplicate operand');
@@ -60,8 +60,10 @@ function calculations(t, steps) {
       assert(m, 'unknown operand: ' + id);
       const p = steps.get(m.step).proof;
       const clock = JSON.stringify([p.event,p.period]);
-      if (unit === undefined) { unit = m.unit; interval = clock; basis = m.basis; }
+      if (unit === undefined) { unit = m.unit; interval = clock; basis = m.basis; firstStep = m.step; }
       assert(unit === m.unit && clock === interval && basis === m.basis, 'unit, period or basis mismatch');
+      assert(m.step === firstStep || p.event !== null || p.period !== null,
+        'comparisons across steps require dated observations');
       if (name === r.equals) {
         assert(name === id && m.value === sum, 'reported total mismatch');
       } else {
@@ -82,6 +84,7 @@ function check(data) {
     shape(s,'id title url pin permits reviewed issued published filed effective available origin appliesTo');
     assert(Array.isArray(s.appliesTo) && s.appliesTo.length && s.appliesTo.every(id => traces.get(id)?.prior === null), 'unrecognized source scope');
     [s.title,s.pin,s.origin].forEach(label);
+    assert(typeof s.url === 'string', 'invalid public URL');
     const url = new URL(s.url);
     assert(url.protocol === 'https:' && !url.username && !url.password, 'invalid public URL');
     assert(Array.isArray(s.permits) && s.permits.length && s.permits.every(k => kinds.has(k)), 'source types');
@@ -102,7 +105,7 @@ function check(data) {
     }
     const root = t.prior === null ? t.id : roots.get(t.prior);
     roots.set(t.id,root);
-    if (t.memo !== null) assert(/^[a-z0-9-]+\.md$/.test(t.memo), 'invalid memo path');
+    if (t.memo !== null) assert(typeof t.memo === 'string' && /^[a-z0-9-]+\.md$/.test(t.memo), 'invalid memo path');
     assert(Array.isArray(t.basis) && t.basis.length && new Set(t.basis).size === t.basis.length, 'invalid basis');
     for (const id of t.basis) {
       assert(sources.get(id)?.reviewed <= t.reviewed, 'unknown or later source');

@@ -76,6 +76,29 @@ test('unknown, cash, stocks, noncash flows and periods remain distinct',()=>{
   reject(d=>{trace(d,'TRUST').relations[0].terms.push('borrower')},/duplicate operand/);
   reject(d=>{trace(d,'BUYBACK').relations[0].terms[1]='unknown'},/unknown operand/);
 });
+test('undated measures can be compared only within the same observation',()=>{
+  assert.equal(state(seed,'MANDATE').calculations[0].value,95);
+  for (const reverse of [false,true]) reject(d=>{
+    for (const id of ['received','processed']) step(d,'BUYBACK',id).proof.period=null;
+    if (reverse) trace(d,'BUYBACK').relations[0].terms.reverse();
+  },/dated observations/);
+  reject(d=>{
+    // The control total alone comes from a second undated step.
+    metric(d,'FUND','interest').step='transfer';
+    for (const id of ['transfer','installment']) step(d,'FUND',id).proof.period=null;
+  },/dated observations/);
+  const d=structuredClone(seed);
+  for (const id of ['received','processed']) {
+    const p=step(d,'BUYBACK',id).proof;
+    p.event=p.period[1];
+    p.period=null;
+  }
+  assert.equal(state(d,'BUYBACK').calculations[0].value,1838);
+});
+test('URL and memo fields reject arrays that coerce to valid strings',()=>{
+  reject(d=>{source(d,'VFA').url=[source(d,'VFA').url]},/invalid public URL/);
+  reject(d=>{trace(d,'FEE').memo=[trace(d,'FEE').memo]},/invalid memo path/);
+});
 test('append a revision, preserve original, reject competing changes and overwrites',()=>{
   const next=structuredClone(seed), revised=structuredClone(trace(next,'FEE'));
   revised.id='FEE-2'; revised.prior='FEE'; revised.checks[0].proof.trace=revised.id;
